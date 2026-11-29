@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:23:31.069Z",
+ "updated": "2026-11-29T21:06:20.705Z",
  "season": 2026,
  "record": "4-7",
  "divisionPlace": "3rd in AFC West",
@@ -161,7 +161,7 @@
      "name": "Saints",
      "location": "New Orleans",
      "abbr": "NO",
-     "record": "3-7"
+     "record": "3-8"
     },
     "tv": "CBS",
     "state": "post",
@@ -557,23 +557,23 @@
    {
     "id": "401873093",
     "date": "2026-11-29T21:05Z",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": "11/29 - 4:05 PM EST",
+    "detail": "15:00 - 1st",
     "postponed": false,
     "away": {
      "id": "17",
      "abbr": "NE",
-     "score": null,
+     "score": 0,
      "winner": false
     },
     "home": {
      "id": "24",
      "abbr": "LAC",
-     "score": null,
+     "score": 0,
      "winner": false
     },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers"
+    "link": null
    },
    {
     "id": "401873086",
@@ -655,13 +655,24 @@
     "us": false
    },
    {
+    "id": "4",
+    "name": "Cincinnati",
+    "w": 8,
+    "l": 3,
+    "t": 0,
+    "pct": ".727",
+    "seed": 2,
+    "diff": "+93",
+    "us": false
+   },
+   {
     "id": "7",
     "name": "Denver",
     "w": 8,
     "l": 3,
     "t": 0,
     "pct": ".727",
-    "seed": 2,
+    "seed": 3,
     "diff": "+4",
     "us": false
    },
@@ -672,19 +683,8 @@
     "l": 3,
     "t": 0,
     "pct": ".700",
-    "seed": 3,
-    "diff": "+120",
-    "us": false
-   },
-   {
-    "id": "4",
-    "name": "Cincinnati",
-    "w": 7,
-    "l": 3,
-    "t": 0,
-    "pct": ".700",
     "seed": 4,
-    "diff": "+83",
+    "diff": "+120",
     "us": false
    },
    {
@@ -1024,67 +1024,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-29T16:23:31.069Z"
+   "at": "2026-11-29T21:06:20.705Z"
   }
  },
  "nflverseTried": "2026-11-29T12:37:07.741Z"
