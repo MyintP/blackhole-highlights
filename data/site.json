@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:06:20.705Z",
+ "updated": "2026-11-29T21:16:46.410Z",
  "season": 2026,
  "record": "4-7",
  "divisionPlace": "3rd in AFC West",
@@ -452,7 +452,7 @@
      "name": "Titans",
      "location": "Tennessee",
      "abbr": "TEN",
-     "record": "1-9"
+     "record": "1-10"
     },
     "tv": "Fox",
     "state": "pre",
@@ -559,7 +559,7 @@
     "date": "2026-11-29T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "15:00 - 1st",
+    "detail": "10:57 - 1st",
     "postponed": false,
     "away": {
      "id": "17",
@@ -655,13 +655,24 @@
     "us": false
    },
    {
+    "id": "30",
+    "name": "Jacksonville",
+    "w": 8,
+    "l": 3,
+    "t": 0,
+    "pct": ".727",
+    "seed": 2,
+    "diff": "+137",
+    "us": false
+   },
+   {
     "id": "4",
     "name": "Cincinnati",
     "w": 8,
     "l": 3,
     "t": 0,
     "pct": ".727",
-    "seed": 2,
+    "seed": 3,
     "diff": "+93",
     "us": false
    },
@@ -672,19 +683,8 @@
     "l": 3,
     "t": 0,
     "pct": ".727",
-    "seed": 3,
-    "diff": "+4",
-    "us": false
-   },
-   {
-    "id": "30",
-    "name": "Jacksonville",
-    "w": 7,
-    "l": 3,
-    "t": 0,
-    "pct": ".700",
     "seed": 4,
-    "diff": "+120",
+    "diff": "+4",
     "us": false
    },
    {
@@ -779,22 +779,11 @@
     "id": "11",
     "name": "Indianapolis",
     "w": 3,
-    "l": 8,
-    "t": 0,
-    "pct": ".273",
-    "seed": 13,
-    "diff": "-86",
-    "us": false
-   },
-   {
-    "id": "24",
-    "name": "LA Chargers",
-    "w": 1,
     "l": 9,
     "t": 0,
-    "pct": ".100",
-    "seed": 14,
-    "diff": "-98",
+    "pct": ".250",
+    "seed": 13,
+    "diff": "-90",
     "us": false
    },
    {
@@ -804,19 +793,30 @@
     "l": 9,
     "t": 0,
     "pct": ".100",
-    "seed": 15,
+    "seed": 14,
     "diff": "-93",
+    "us": false
+   },
+   {
+    "id": "24",
+    "name": "LA Chargers",
+    "w": 1,
+    "l": 9,
+    "t": 0,
+    "pct": ".100",
+    "seed": 15,
+    "diff": "-98",
     "us": false
    },
    {
     "id": "10",
     "name": "Tennessee",
     "w": 1,
-    "l": 9,
+    "l": 10,
     "t": 0,
-    "pct": ".100",
+    "pct": ".091",
     "seed": 16,
-    "diff": "-93",
+    "diff": "-110",
     "us": false
    }
   ]
@@ -889,11 +889,11 @@
     "label": "Points allowed",
     "us": {
      "v": 29.727272727272727,
-     "rank": "32nd"
+     "rank": "T-31st"
     },
     "them": {
      "v": 22,
-     "rank": "14th"
+     "rank": "13th"
     },
     "higher": false
    }
@@ -1024,67 +1024,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-29T21:06:20.705Z"
+   "at": "2026-11-29T21:16:46.410Z"
   }
  },
  "nflverseTried": "2026-11-29T12:37:07.741Z"
