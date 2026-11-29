@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:22:49.965Z",
+ "updated": "2026-11-29T16:23:31.069Z",
  "season": 2026,
  "record": "4-7",
  "divisionPlace": "3rd in AFC West",
@@ -938,6 +938,13 @@
     "ret": "2027-01-03"
    },
    {
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-11-29"
+   },
+   {
     "name": "Patrick Johnson",
     "pos": "DE",
     "injury": "Neck",
@@ -948,13 +955,6 @@
     "name": "JJ Pegues",
     "pos": "DT",
     "injury": "Elbow",
-    "status": "Questionable",
-    "ret": "2026-11-29"
-   },
-   {
-    "name": "Brock Bowers",
-    "pos": "TE",
-    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-11-29"
    }
@@ -1024,67 +1024,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-29T14:22:49.965Z"
+   "at": "2026-11-29T16:23:31.069Z"
   }
  },
  "nflverseTried": "2026-11-29T12:37:07.741Z"
