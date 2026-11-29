@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:16:46.410Z",
+ "updated": "2026-11-29T21:27:04.454Z",
  "season": 2026,
  "record": "4-7",
  "divisionPlace": "3rd in AFC West",
@@ -111,7 +111,7 @@
      "name": "Dolphins",
      "location": "Miami",
      "abbr": "MIA",
-     "record": "1-9"
+     "record": "1-10"
     },
     "tv": "Fox",
     "state": "post",
@@ -286,7 +286,7 @@
      "name": "Jets",
      "location": "New York",
      "abbr": "NYJ",
-     "record": "3-8"
+     "record": "4-8"
     },
     "tv": "Fox",
     "state": "post",
@@ -559,7 +559,7 @@
     "date": "2026-11-29T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "10:57 - 1st",
+    "detail": "8:14 - 1st",
     "postponed": false,
     "away": {
      "id": "17",
@@ -734,12 +734,12 @@
    {
     "id": "34",
     "name": "Houston",
-    "w": 4,
+    "w": 5,
     "l": 6,
     "t": 0,
-    "pct": ".400",
+    "pct": ".455",
     "seed": 9,
-    "diff": "+37",
+    "diff": "+40",
     "us": false
    },
    {
@@ -754,25 +754,25 @@
     "us": true
    },
    {
-    "id": "33",
-    "name": "Baltimore",
+    "id": "20",
+    "name": "NY Jets",
     "w": 4,
-    "l": 7,
+    "l": 8,
     "t": 0,
-    "pct": ".364",
+    "pct": ".333",
     "seed": 11,
-    "diff": "-52",
+    "diff": "-46",
     "us": false
    },
    {
-    "id": "20",
-    "name": "NY Jets",
-    "w": 3,
+    "id": "33",
+    "name": "Baltimore",
+    "w": 4,
     "l": 8,
     "t": 0,
-    "pct": ".273",
+    "pct": ".333",
     "seed": 12,
-    "diff": "-57",
+    "diff": "-55",
     "us": false
    },
    {
@@ -787,25 +787,25 @@
     "us": false
    },
    {
-    "id": "15",
-    "name": "Miami",
-    "w": 1,
-    "l": 9,
-    "t": 0,
-    "pct": ".100",
-    "seed": 14,
-    "diff": "-93",
-    "us": false
-   },
-   {
     "id": "24",
     "name": "LA Chargers",
     "w": 1,
     "l": 9,
     "t": 0,
     "pct": ".100",
-    "seed": 15,
+    "seed": 14,
     "diff": "-98",
+    "us": false
+   },
+   {
+    "id": "15",
+    "name": "Miami",
+    "w": 1,
+    "l": 10,
+    "t": 0,
+    "pct": ".091",
+    "seed": 15,
+    "diff": "-104",
     "us": false
    },
    {
@@ -1024,67 +1024,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-29T21:16:46.410Z"
+   "at": "2026-11-29T21:27:04.454Z"
   }
  },
  "nflverseTried": "2026-11-29T12:37:07.741Z"
