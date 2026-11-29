@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T21:58:02.717Z",
+ "updated": "2026-11-29T22:08:24.692Z",
  "current": {
   "gameId": "401873086",
   "week": 12,
-  "asOf": "2026-11-29T21:58:02.717Z",
+  "asOf": "2026-11-29T22:08:24.692Z",
   "book": "DraftKings",
   "us": {
    "spread": "+6",
@@ -129,9 +129,9 @@
    "spread": "+6",
    "ml": "+209",
    "total": 38.5,
-   "asOf": "2026-11-29T21:58:02.717Z",
+   "asOf": "2026-11-29T22:08:24.692Z",
    "book": "DraftKings",
-   "captures": 14
+   "captures": 15
   }
  },
  "record": {
@@ -1092,6 +1092,15 @@
    },
    {
     "asOf": "2026-11-29T21:58:02.717Z",
+    "spread": "+6",
+    "spreadOdds": "-110",
+    "ml": "+209",
+    "oppMl": "-253",
+    "total": 38.5,
+    "book": "DraftKings"
+   },
+   {
+    "asOf": "2026-11-29T22:08:24.692Z",
     "spread": "+6",
     "spreadOdds": "-110",
     "ml": "+209",
