@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:35:44.462Z",
+ "updated": "2026-11-30T02:46:04.512Z",
  "season": 2026,
  "record": "4-7",
  "divisionPlace": "3rd in AFC West",
@@ -19,7 +19,7 @@
   "tv": "NBC",
   "state": "in",
   "final": false,
-  "detail": "1:08 - 2nd",
+  "detail": "0:09 - 2nd",
   "postponed": false,
   "score": {
    "us": 3,
@@ -394,7 +394,7 @@
     "tv": "NBC",
     "state": "in",
     "final": false,
-    "detail": "1:08 - 2nd",
+    "detail": "0:09 - 2nd",
     "postponed": false,
     "score": {
      "us": 3,
@@ -586,7 +586,7 @@
     "date": "2026-11-30T01:20Z",
     "state": "in",
     "final": false,
-    "detail": "1:08 - 2nd",
+    "detail": "0:09 - 2nd",
     "postponed": false,
     "away": {
      "id": "13",
@@ -958,6 +958,20 @@
     "injury": "Knee",
     "status": "Injured Reserve",
     "ret": "2027-01-03"
+   },
+   {
+    "name": "Ian Thomas",
+    "pos": "TE",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-11-29"
+   },
+   {
+    "name": "Jermod McCoy",
+    "pos": "CB",
+    "injury": "Knee",
+    "status": "Questionable",
+    "ret": "2026-11-29"
    }
   ],
   "them": [
@@ -1046,67 +1060,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-30T02:35:44.462Z"
+   "at": "2026-11-30T02:46:04.512Z"
   }
  },
  "nflverseTried": "2026-11-30T00:41:58.530Z"
