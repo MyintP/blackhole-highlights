@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:37:07.741Z",
+ "updated": "2026-11-30T00:41:58.530Z",
  "season": 2026,
  "team": [
   {
@@ -1476,7 +1476,7 @@
  "advanced": {
   "throughWeek": 12,
   "teams": 32,
-  "qualifiedQbs": 37,
+  "qualifiedQbs": 38,
   "minDropbacks": 100,
   "metrics": [
    {
@@ -1485,8 +1485,8 @@
     "side": "off",
     "higher": true,
     "v": 0.008,
-    "rank": 16,
-    "nfl": 0.018
+    "rank": 17,
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1494,7 +1494,7 @@
     "side": "off",
     "higher": true,
     "v": 0.433,
-    "rank": 19,
+    "rank": 20,
     "nfl": 0.446
    },
    {
@@ -1512,7 +1512,7 @@
     "side": "off",
     "higher": true,
     "v": -0.144,
-    "rank": 31,
+    "rank": 30,
     "nfl": -0.046
    },
    {
@@ -1521,8 +1521,8 @@
     "side": "def",
     "higher": false,
     "v": 0.084,
-    "rank": 28,
-    "nfl": 0.018
+    "rank": 29,
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1539,7 +1539,7 @@
     "side": "def",
     "higher": false,
     "v": 0.159,
-    "rank": 28,
+    "rank": 29,
     "nfl": 0.058
    },
    {
@@ -1548,7 +1548,7 @@
     "side": "def",
     "higher": false,
     "v": -0.013,
-    "rank": 26,
+    "rank": 29,
     "nfl": -0.046
    }
   ],
@@ -1562,10 +1562,10 @@
     "cpoeRank": null
    }
   ],
-  "fetched": "2026-11-29T12:37:07.741Z"
+  "fetched": "2026-11-30T00:41:58.530Z"
  },
  "tendencies": {
-  "charted": 0.995,
+  "charted": 0.966,
   "rows": [
    {
     "key": "passRate",
@@ -1574,7 +1574,7 @@
     "fmt": "pct",
     "v": 0.642,
     "rank": 8,
-    "nfl": 0.611
+    "nfl": 0.61
    },
    {
     "key": "earlyPass",
@@ -1583,7 +1583,7 @@
     "fmt": "pct",
     "v": 0.593,
     "rank": 8,
-    "nfl": 0.557
+    "nfl": 0.555
    },
    {
     "key": "shotgun",
@@ -1600,8 +1600,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.598,
-    "rank": 12,
-    "nfl": 0.585
+    "rank": 11,
+    "nfl": 0.583
    },
    {
     "key": "playAction",
@@ -1610,7 +1610,7 @@
     "fmt": "pct",
     "v": 0.237,
     "rank": 13,
-    "nfl": 0.226
+    "nfl": 0.225
    },
    {
     "key": "screen",
@@ -1637,7 +1637,7 @@
     "fmt": "pct",
     "v": 0.083,
     "rank": 8,
-    "nfl": 0.068
+    "nfl": 0.069
    },
    {
     "key": "adot",
@@ -1646,7 +1646,7 @@
     "fmt": "num",
     "v": 8,
     "rank": 11,
-    "nfl": 7.901
+    "nfl": 7.903
    },
    {
     "key": "blitz",
@@ -1654,7 +1654,7 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.285,
-    "rank": 17,
+    "rank": 18,
     "nfl": 0.311
    },
    {
@@ -1664,7 +1664,7 @@
     "fmt": "num",
     "v": 4.322,
     "rank": 22,
-    "nfl": 4.391
+    "nfl": 4.392
    },
    {
     "key": "box8",
@@ -1673,7 +1673,7 @@
     "fmt": "pct",
     "v": 0.026,
     "rank": 27,
-    "nfl": 0.08
+    "nfl": 0.081
    },
    {
     "key": "box",
@@ -1681,8 +1681,8 @@
     "side": "def",
     "fmt": "num",
     "v": 6.357,
-    "rank": 19,
-    "nfl": 6.384
+    "rank": 18,
+    "nfl": 6.381
    },
    {
     "key": "sackRate",
@@ -1690,7 +1690,7 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.061,
-    "rank": 16,
+    "rank": 17,
     "nfl": 0.065
    },
    {
