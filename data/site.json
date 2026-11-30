@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:41:58.530Z",
+ "updated": "2026-11-30T00:52:19.414Z",
  "season": 2026,
  "record": "4-7",
  "divisionPlace": "3rd in AFC West",
@@ -903,16 +903,16 @@
   "gameId": "401873086",
   "us": [
    {
-    "name": "Dont'e Thornton Jr.",
-    "pos": "WR",
-    "injury": "Coach's Decision",
+    "name": "JJ Pegues",
+    "pos": "DT",
+    "injury": "Elbow",
     "status": "Out",
     "ret": "2026-12-13"
    },
    {
-    "name": "JJ Pegues",
-    "pos": "DT",
-    "injury": "Elbow",
+    "name": "Dont'e Thornton Jr.",
+    "pos": "WR",
+    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2026-12-13"
    },
@@ -1059,103 +1059,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-30T00:41:58.530Z"
+   "at": "2026-11-30T00:52:19.414Z"
   }
  },
  "nflverseTried": "2026-11-30T00:41:58.530Z"
