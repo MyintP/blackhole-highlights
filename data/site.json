@@ -1,9 +1,36 @@
 {
- "updated": "2026-11-30T04:19:08.314Z",
+ "updated": "2026-11-30T04:29:26.821Z",
  "season": 2026,
- "record": "4-7",
+ "record": "5-7",
  "divisionPlace": "3rd in AFC West",
  "next": {
+  "id": "401873118",
+  "week": 14,
+  "date": "2026-12-13T21:05Z",
+  "timeTBD": false,
+  "home": true,
+  "opp": {
+   "id": "24",
+   "name": "Chargers",
+   "location": "Los Angeles",
+   "abbr": "LAC",
+   "record": "1-10"
+  },
+  "tv": "CBS",
+  "state": "pre",
+  "final": false,
+  "detail": null,
+  "postponed": false,
+  "score": null,
+  "win": null,
+  "tie": false,
+  "oppRecord": "1-10",
+  "venue": {
+   "name": "Allegiant Stadium",
+   "city": "Las Vegas"
+  }
+ },
+ "last": {
   "id": "401873086",
   "week": 12,
   "date": "2026-11-30T01:20Z",
@@ -14,74 +41,44 @@
    "name": "Browns",
    "location": "Cleveland",
    "abbr": "CLE",
-   "record": "6-4"
+   "record": "6-5"
   },
   "tv": "NBC",
-  "state": "in",
-  "final": false,
-  "detail": "1:15 - 4th",
-  "postponed": false,
-  "score": {
-   "us": 16,
-   "them": 13
-  },
-  "win": null,
-  "tie": false,
-  "oppRecord": "6-4",
-  "venue": {
-   "name": "Huntington Bank Field",
-   "city": "Cleveland"
-  }
- },
- "last": {
-  "id": "401873075",
-  "week": 11,
-  "date": "2026-11-22T21:25Z",
-  "timeTBD": false,
-  "home": false,
-  "opp": {
-   "id": "7",
-   "name": "Broncos",
-   "location": "Denver",
-   "abbr": "DEN",
-   "record": "8-3"
-  },
-  "tv": "CBS",
   "state": "post",
   "final": true,
   "detail": null,
   "postponed": false,
   "score": {
-   "us": 24,
-   "them": 38
+   "us": 16,
+   "them": 13
   },
-  "win": false,
+  "win": true,
   "tie": false,
   "leaders": [
    {
     "cat": "Passing Yards",
     "name": "Fernando Mendoza",
-    "value": "267",
+    "value": "174",
     "unit": "YDS",
-    "line": "18/37, 3 TD, 1 INT"
+    "line": "11/15, 1 TD"
    },
    {
     "cat": "Rushing Yards",
     "name": "Ashton Jeanty",
-    "value": "79",
+    "value": "42",
     "unit": "YDS",
-    "line": "11 CAR"
+    "line": "15 CAR"
    },
    {
     "cat": "Receiving Yards",
-    "name": "Ashton Jeanty",
-    "value": "90",
+    "name": "Michael Mayer",
+    "value": "73",
     "unit": "YDS",
     "line": "5 REC, 1 TD"
    },
    {
     "cat": "Sacks",
-    "name": "Nakobe Dean",
+    "name": "Chris Williams",
     "value": "1",
     "unit": "SACKS",
     "line": "1"
@@ -89,16 +86,12 @@
    {
     "cat": "Tackles",
     "name": "Nakobe Dean",
-    "value": "12",
+    "value": "10",
     "unit": "TOT",
-    "line": "6 SOLO"
+    "line": "5 SOLO"
    }
   ],
-  "recap": {
-   "title": "Jonah Coleman powers Broncos past Raiders 38-24 as Denver honors the late Tom Jackson",
-   "link": "https://www.espn.com/nfl/recap?gameId=401873075",
-   "desc": "— Forty years after his retirement from football and 48 hours after his death at age 75, the Denver Broncos set aside a game ball for Tom Jackson..."
-  }
+  "recap": null
  },
  "schedule": {
   "bye": 13,
@@ -389,18 +382,18 @@
      "name": "Browns",
      "location": "Cleveland",
      "abbr": "CLE",
-     "record": "6-4"
+     "record": "6-5"
     },
     "tv": "NBC",
-    "state": "in",
-    "final": false,
-    "detail": "1:15 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": null,
     "postponed": false,
     "score": {
      "us": 16,
      "them": 13
     },
-    "win": null,
+    "win": true,
     "tie": false
    },
    {
@@ -584,15 +577,15 @@
    {
     "id": "401873086",
     "date": "2026-11-30T01:20Z",
-    "state": "in",
-    "final": false,
-    "detail": "1:15 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "13",
      "abbr": "LV",
      "score": 16,
-     "winner": false
+     "winner": true
     },
     "home": {
      "id": "5",
@@ -600,7 +593,7 @@
      "score": 13,
      "winner": false
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns"
    }
   ],
   "byes": []
@@ -630,11 +623,11 @@
    {
     "id": "13",
     "name": "Las Vegas",
-    "w": 4,
+    "w": 5,
     "l": 7,
     "t": 0,
-    "pct": ".364",
-    "diff": "-52",
+    "pct": ".417",
+    "diff": "-49",
     "us": true
    },
    {
@@ -716,25 +709,25 @@
     "us": false
    },
    {
-    "id": "5",
-    "name": "Cleveland",
-    "w": 6,
-    "l": 4,
-    "t": 0,
-    "pct": ".600",
-    "seed": 7,
-    "diff": "-32",
-    "us": false
-   },
-   {
     "id": "17",
     "name": "New England",
     "w": 6,
     "l": 5,
     "t": 0,
     "pct": ".545",
-    "seed": 8,
+    "seed": 7,
     "diff": "+4",
+    "us": false
+   },
+   {
+    "id": "5",
+    "name": "Cleveland",
+    "w": 6,
+    "l": 5,
+    "t": 0,
+    "pct": ".545",
+    "seed": 8,
+    "diff": "-35",
     "us": false
    },
    {
@@ -751,12 +744,12 @@
    {
     "id": "13",
     "name": "Las Vegas",
-    "w": 4,
+    "w": 5,
     "l": 7,
     "t": 0,
-    "pct": ".364",
+    "pct": ".417",
     "seed": 10,
-    "diff": "-52",
+    "diff": "-49",
     "us": true
    },
    {
@@ -828,8 +821,8 @@
   ]
  },
  "matchup": {
-  "gameId": "401873086",
-  "opp": "Browns",
+  "gameId": "401873118",
+  "opp": "Chargers",
   "rows": [
    {
     "label": "Points / game",
@@ -838,8 +831,8 @@
      "rank": "11th"
     },
     "them": {
-     "v": 18.8,
-     "rank": "27th"
+     "v": 16.8,
+     "rank": "31st"
     },
     "higher": true
    },
@@ -850,8 +843,8 @@
      "rank": "21st"
     },
     "them": {
-     "v": 339.2,
-     "rank": "19th"
+     "v": 310.9,
+     "rank": "25th"
     },
     "higher": true
    },
@@ -862,8 +855,8 @@
      "rank": "11th"
     },
     "them": {
-     "v": 241.7,
-     "rank": "14th"
+     "v": 187.5,
+     "rank": "29th"
     },
     "higher": true
    },
@@ -874,27 +867,39 @@
      "rank": "31st"
     },
     "them": {
-     "v": 97.5,
-     "rank": "24th"
+     "v": 123.4,
+     "rank": "10th"
     },
     "higher": true
    },
    {
-    "label": "Points allowed",
+    "label": "Yards allowed",
     "us": {
-     "v": 29.727272727272727,
-     "rank": "T-31st"
+     "v": 395.2,
+     "rank": null
     },
     "them": {
-     "v": 22,
-     "rank": "13th"
+     "v": 351.8,
+     "rank": null
+    },
+    "higher": false
+   },
+   {
+    "label": "Points allowed",
+    "us": {
+     "v": 28.333333333333332,
+     "rank": "29th"
+    },
+    "them": {
+     "v": 27.363636363636363,
+     "rank": "27th"
     },
     "higher": false
    }
   ]
  },
  "injuries": {
-  "gameId": "401873086",
+  "gameId": "401873118",
   "us": [
    {
     "name": "JJ Pegues",
@@ -976,165 +981,190 @@
   ],
   "them": [
    {
-    "name": "Dillon Gabriel",
-    "pos": "QB",
-    "injury": "Coach's Decision",
+    "name": "Akheem Mesidor",
+    "pos": "LB",
+    "injury": "Ankle",
     "status": "Out",
     "ret": "2026-12-06"
    },
    {
-    "name": "Denzel Boston",
-    "pos": "WR",
-    "injury": "Quadriceps",
-    "status": "Out",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Noah Igbinoghene",
+    "name": "Tarheeb Still",
     "pos": "CB",
-    "injury": "Coach's Decision",
+    "injury": "Ankle",
     "status": "Out",
     "ret": "2026-12-06"
    },
    {
-    "name": "Jamree Kromah",
-    "pos": "DE",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Taylen Green",
-    "pos": "QB",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Derek Barnett",
-    "pos": "DE",
+    "name": "Brenen Thompson",
+    "pos": "WR",
     "injury": "Hamstring",
     "status": "Out",
     "ret": "2026-12-06"
    },
    {
-    "name": "Parker Brailsford",
-    "pos": "C",
-    "injury": "Coach's Decision",
+    "name": "Keaton Mitchell",
+    "pos": "RB",
+    "injury": "Knee",
     "status": "Out",
     "ret": "2026-12-06"
    },
    {
-    "name": "Malachi Corley",
-    "pos": "WR",
-    "injury": "Thigh",
+    "name": "Daiyan Henley",
+    "pos": "LB",
+    "injury": "Knee",
+    "status": "Out",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "injury": "Concussion",
+    "status": "Out",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Isas Waxter",
+    "pos": "CB",
+    "injury": "Personal",
+    "status": "Out",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Deane Leonard",
+    "pos": "CB",
+    "injury": "Groin",
+    "status": "Injured Reserve",
+    "ret": "2026-12-27"
+   },
+   {
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "injury": "Knee",
     "status": "Questionable",
-    "ret": "2026-11-29"
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Derius Davis",
+    "pos": "WR",
+    "injury": "Concussion",
+    "status": "Questionable",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Logan Taylor",
+    "pos": "G",
+    "injury": "Concussion",
+    "status": "Questionable",
+    "ret": "2026-12-06"
    }
   ],
-  "opp": "Browns"
+  "opp": "Chargers"
  },
  "leaders": [
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "174",
+   "value": "458",
    "unit": "YDS",
-   "line": "11/15, 1 TD"
+   "line": "41/74, 3 TD, 1 INT"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "42",
+   "value": "459",
    "unit": "YDS",
-   "line": "15 CAR"
+   "line": "134 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
-   "name": "Michael Mayer",
-   "value": "73",
+   "name": "Brock Bowers",
+   "value": "676",
    "unit": "YDS",
-   "line": "5 REC, 1 TD"
+   "line": "50 REC, 6 TD"
   },
   {
    "cat": "Sacks",
-   "name": "Chris Williams",
-   "value": "1",
+   "name": "Maxx Crosby",
+   "value": "5",
    "unit": "SACKS",
-   "line": "1"
+   "line": "5"
   },
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "10",
+   "value": "119",
    "unit": "TOT",
-   "line": "5 SOLO"
+   "line": "119"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
+  },
+  "game 12": {
+   "ok": true,
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-30T04:19:08.314Z"
+   "at": "2026-11-30T04:29:26.821Z"
   }
  },
  "nflverseTried": "2026-11-30T00:41:58.530Z"
