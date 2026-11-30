@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:52:19.414Z",
+ "updated": "2026-11-30T01:33:32.701Z",
  "season": 2026,
  "record": "4-7",
  "divisionPlace": "3rd in AFC West",
@@ -17,11 +17,14 @@
    "record": "6-4"
   },
   "tv": "NBC",
-  "state": "pre",
+  "state": "in",
   "final": false,
-  "detail": null,
+  "detail": "10:09 - 1st",
   "postponed": false,
-  "score": null,
+  "score": {
+   "us": 0,
+   "them": 0
+  },
   "win": null,
   "tie": false,
   "oppRecord": "6-4",
@@ -389,11 +392,14 @@
      "record": "6-4"
     },
     "tv": "NBC",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": null,
+    "detail": "10:09 - 1st",
     "postponed": false,
-    "score": null,
+    "score": {
+     "us": 0,
+     "them": 0
+    },
     "win": null,
     "tie": false
    },
@@ -578,23 +584,23 @@
    {
     "id": "401873086",
     "date": "2026-11-30T01:20Z",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": "11/29 - 8:20 PM EST",
+    "detail": "10:09 - 1st",
     "postponed": false,
     "away": {
      "id": "13",
      "abbr": "LV",
-     "score": null,
+     "score": 0,
      "winner": false
     },
     "home": {
      "id": "5",
      "abbr": "CLE",
-     "score": null,
+     "score": 0,
      "winner": false
     },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns"
+    "link": null
    }
   ],
   "byes": []
@@ -874,18 +880,6 @@
     "higher": true
    },
    {
-    "label": "Yards allowed",
-    "us": {
-     "v": 395.2,
-     "rank": null
-    },
-    "them": {
-     "v": 345.6,
-     "rank": null
-    },
-    "higher": false
-   },
-   {
     "label": "Points allowed",
     "us": {
      "v": 29.727272727272727,
@@ -1023,103 +1017,96 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "458",
+   "value": "12",
    "unit": "YDS",
-   "line": "41/74, 3 TD, 1 INT"
+   "line": "3/3"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "459",
+   "value": "11",
    "unit": "YDS",
-   "line": "134 CAR, 1 TD"
+   "line": "2 CAR"
   },
   {
    "cat": "Receiving Yards",
-   "name": "Brock Bowers",
-   "value": "676",
+   "name": "Connor Heyward",
+   "value": "8",
    "unit": "YDS",
-   "line": "50 REC, 6 TD"
-  },
-  {
-   "cat": "Sacks",
-   "name": "Maxx Crosby",
-   "value": "5",
-   "unit": "SACKS",
-   "line": "5"
+   "line": "1 REC"
   },
   {
    "cat": "Tackles",
-   "name": "Nakobe Dean",
-   "value": "119",
+   "name": "Treydan Stukes",
+   "value": "2",
    "unit": "TOT",
-   "line": "119"
+   "line": "0 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-11-30T00:52:19.414Z"
+   "at": "2026-11-30T01:33:32.701Z"
   }
  },
  "nflverseTried": "2026-11-30T00:41:58.530Z"
