@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:12:54.104Z",
+ "updated": "2026-11-30T01:43:54.340Z",
  "items": [
   {
    "id": "1jz920d",
@@ -10,7 +10,17 @@
    "kind": "Official",
    "cat": "Games",
    "desc": "Follow along for live updates during the game.",
-   "author": null
+   "author": null,
+   "also": [
+    {
+     "id": "ukffq8",
+     "title": "Las Vegas Raiders-Cleveland Browns live updates",
+     "link": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/146518/las-vegas-raiders-cleveland-browns-live-updates",
+     "src": "Silver & Black Pride",
+     "date": "2026-11-30T01:31:46.000Z",
+     "kind": "Opinion"
+    }
+   ]
   },
   {
    "id": "165jvqa",
