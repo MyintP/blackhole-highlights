@@ -1,7 +1,14 @@
 {
- "updated": "2026-11-30T02:56:25.613Z",
+ "updated": "2026-11-30T07:54:09.630Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Klint Kubiak and Fernando Mendoza Postgame Presser | Week 12 vs. Browns",
+   "link": "https://www.raiders.com/audio/klint-kubiak-fernando-mendoza-postgame-presser-nfl-week-12-browns-2026-season",
+   "date": "2026-11-30T05:00:00.000Z",
+   "desc": "Head Coach Klint Kubiak and QB Fernando Mendoza address the media following the Raiders' Week 12 win against the Cleveland Browns.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Klint Kubiak and Joe DeCamillis Presser - 11.27.26",
    "link": "https://www.raiders.com/audio/klint-kubiak-joe-decamillis-presser-browns-nfl-week-12-2026-season",
@@ -78,16 +85,16 @@
    "date": "2026-11-20T20:00:00.000Z",
    "desc": "Head Coach Klint Kubiak and special teams coordinator Joe DeCamillis address the media.",
    "src": "Raiders.com"
-  },
-  {
-   "title": "Andrew Janocko and Rob Leonard Presser - 11.19.26",
-   "link": "https://www.raiders.com/audio/andrew-janocko-rob-leonard-presser-broncos-nfl-week-11-2026-season",
-   "date": "2026-11-19T22:00:00.000Z",
-   "desc": "Offensive coordinator Andrew Janocko and defensive coordinator Rob Leonard address the media.",
-   "src": "Raiders.com"
   }
  ],
  "espn": [
+  {
+   "title": "Mendoza gets first win as the Raiders beat the Browns on the road",
+   "link": "https://www.espn.com/video/clip/_/id/50641720/mendoza-gets-first-win-raiders-beat-browns-road",
+   "date": "2026-11-30T04:40:26Z",
+   "desc": "Mendoza gets first win as the Raiders beat the Browns on the road",
+   "src": "ESPN"
+  },
   {
    "title": "Fernando Mendoza credits Tom Brady for his development",
    "link": "https://www.espn.com/video/clip/_/id/50622986/fernando-mendoza-credits-tom-brady-development",
