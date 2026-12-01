@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-30T00:41:58.530Z",
+ "fetched": "2026-12-01T10:39:33.649Z",
  "throughWeek": 12,
  "games": {
   "401872928": {
@@ -4314,6 +4314,369 @@
     {
      "kicker": "M.Gay",
      "dist": 28,
+     "result": "made"
+    }
+   ]
+  },
+  "401873086": {
+   "week": 12,
+   "home": false,
+   "offense": {
+    "plays": 51,
+    "epa": -0.094,
+    "sr": 0.353,
+    "pass": {
+     "plays": 26,
+     "epa": 0.012
+    },
+    "rush": {
+     "plays": 25,
+     "epa": -0.204
+    },
+    "explosive": 8,
+    "third": [
+     4,
+     13
+    ]
+   },
+   "defense": {
+    "plays": 66,
+    "epa": 0.024,
+    "sr": 0.455,
+    "pass": {
+     "plays": 47,
+     "epa": 0.131
+    },
+    "rush": {
+     "plays": 19,
+     "epa": -0.242
+    },
+    "explosive": 6,
+    "third": [
+     4,
+     13
+    ]
+   },
+   "scoring": [
+    {
+     "qtr": 2,
+     "time": "04:53",
+     "team": "CLE",
+     "desc": "(4:53) 25-A.Szmyt 36 yard field goal is GOOD, Center-50-R.Sunahara, Holder-13-C.Bojorquez.",
+     "score": {
+      "us": 0,
+      "them": 3
+     }
+    },
+    {
+     "qtr": 2,
+     "time": "01:13",
+     "team": "LV",
+     "desc": "(1:13) 14-M.Gay 54 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",
+     "score": {
+      "us": 3,
+      "them": 3
+     }
+    },
+    {
+     "qtr": 2,
+     "time": "00:09",
+     "team": "CLE",
+     "desc": "(:09) (Shotgun) 4-D.Watson pass short right to 3-J.Jeudy for 4 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.",
+     "score": {
+      "us": 3,
+      "them": 10
+     },
+     "pat": "XP good"
+    },
+    {
+     "qtr": 3,
+     "time": "13:30",
+     "team": "LV",
+     "desc": "(13:30) (Shotgun) 15-F.Mendoza pass deep right to 87-M.Mayer for 22 yards, TOUCHDOWN.",
+     "score": {
+      "us": 10,
+      "them": 10
+     },
+     "pat": "XP good"
+    },
+    {
+     "qtr": 3,
+     "time": "04:01",
+     "team": "CLE",
+     "desc": "(4:01) 25-A.Szmyt 48 yard field goal is GOOD, Center-50-R.Sunahara, Holder-13-C.Bojorquez.",
+     "score": {
+      "us": 10,
+      "them": 13
+     }
+    },
+    {
+     "qtr": 4,
+     "time": "14:18",
+     "team": "LV",
+     "desc": "(14:18) 14-M.Gay 38 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",
+     "score": {
+      "us": 13,
+      "them": 13
+     }
+    },
+    {
+     "qtr": 4,
+     "time": "06:43",
+     "team": "LV",
+     "desc": "(6:43) 14-M.Gay 43 yard field goal is GOOD, Center-47-A.Ward, Holder-6-A.Cole.",
+     "score": {
+      "us": 16,
+      "them": 13
+     }
+    }
+   ],
+   "swings": [
+    {
+     "qtr": 4,
+     "time": "01:15",
+     "wpa": 0.212,
+     "desc": "(1:15) (Shotgun) 2-S.Sanders pass incomplete short right to 44-H.Fannin (7-Q.Walker)."
+    },
+    {
+     "qtr": 4,
+     "time": "09:33",
+     "wpa": 0.191,
+     "desc": "(9:33) (Shotgun) 15-F.Mendoza pass short middle to 2-A.Jeanty to CLE 27 for 31 yards (33-R.Hickman)."
+    },
+    {
+     "qtr": 4,
+     "time": "02:33",
+     "wpa": -0.129,
+     "desc": "(2:33) (Shotgun) 4-D.Watson pass deep right to 16-T.Wallace to CLE 33 for 24 yards (5-E.Stokes)."
+    },
+    {
+     "qtr": 3,
+     "time": "15:00",
+     "wpa": 0.124,
+     "desc": "14-M.Gay kicks 60 yards from LV 35 to CLE 5. 11-M.Corley to CLE 28 for 23 yards (27-T.McCollum). FUMBLES (27-T.McCollum), RECOVERED by LV-20-I.Pola-Mao at CLE 27."
+    },
+    {
+     "qtr": 2,
+     "time": "03:41",
+     "wpa": 0.113,
+     "desc": "(3:41) (Shotgun) 15-F.Mendoza pass short right to 2-A.Jeanty pushed ob at CLE 31 for 25 yards (26-M.Harden)."
+    }
+   ],
+   "drives": [
+    {
+     "n": 1,
+     "team": "LV",
+     "qtr": 1,
+     "start": "LV 32",
+     "plays": 6,
+     "top": "3:49",
+     "result": "Punt"
+    },
+    {
+     "n": 2,
+     "team": "CLE",
+     "qtr": 1,
+     "start": "CLE 8",
+     "plays": 7,
+     "top": "4:25",
+     "result": "Punt"
+    },
+    {
+     "n": 3,
+     "team": "LV",
+     "qtr": 1,
+     "start": "LV 21",
+     "plays": 3,
+     "top": "1:24",
+     "result": "Punt"
+    },
+    {
+     "n": 4,
+     "team": "CLE",
+     "qtr": 1,
+     "start": "CLE 37",
+     "plays": 4,
+     "top": "2:05",
+     "result": "Punt"
+    },
+    {
+     "n": 5,
+     "team": "LV",
+     "qtr": 1,
+     "start": "LV 14",
+     "plays": 8,
+     "top": "4:44",
+     "result": "Punt"
+    },
+    {
+     "n": 6,
+     "team": "CLE",
+     "qtr": 2,
+     "start": "CLE 6",
+     "plays": 8,
+     "top": "3:11",
+     "result": "Punt"
+    },
+    {
+     "n": 7,
+     "team": "LV",
+     "qtr": 2,
+     "start": "LV 21",
+     "plays": 3,
+     "top": "1:33",
+     "result": "Punt"
+    },
+    {
+     "n": 8,
+     "team": "CLE",
+     "qtr": 2,
+     "start": "CLE 30",
+     "plays": 7,
+     "top": "3:59",
+     "result": "Field goal"
+    },
+    {
+     "n": 9,
+     "team": "LV",
+     "qtr": 2,
+     "start": "LV 35",
+     "plays": 7,
+     "top": "3:42",
+     "result": "Field goal"
+    },
+    {
+     "n": 10,
+     "team": "CLE",
+     "qtr": 2,
+     "start": "CLE 31",
+     "plays": 8,
+     "top": "1:04",
+     "result": "Touchdown"
+    },
+    {
+     "n": 11,
+     "team": "LV",
+     "qtr": 2,
+     "start": "LV 35",
+     "plays": 1,
+     "top": "0:04",
+     "result": "End of half"
+    },
+    {
+     "n": 12,
+     "team": "CLE",
+     "qtr": 3,
+     "start": null,
+     "plays": 0,
+     "top": "0:07",
+     "result": "Touchdown"
+    },
+    {
+     "n": 13,
+     "team": "CLE",
+     "qtr": 3,
+     "start": "CLE 20",
+     "plays": 7,
+     "top": "4:12",
+     "result": "Punt"
+    },
+    {
+     "n": 14,
+     "team": "LV",
+     "qtr": 3,
+     "start": "LV 3",
+     "plays": 3,
+     "top": "2:02",
+     "result": "Punt"
+    },
+    {
+     "n": 15,
+     "team": "CLE",
+     "qtr": 3,
+     "start": "CLE 40",
+     "plays": 6,
+     "top": "3:10",
+     "result": "Field goal"
+    },
+    {
+     "n": 16,
+     "team": "LV",
+     "qtr": 3,
+     "start": "LV 39",
+     "plays": 8,
+     "top": "4:43",
+     "result": "Field goal"
+    },
+    {
+     "n": 17,
+     "team": "CLE",
+     "qtr": 4,
+     "start": "CLE 40",
+     "plays": 4,
+     "top": "2:40",
+     "result": "Punt"
+    },
+    {
+     "n": 18,
+     "team": "LV",
+     "qtr": 4,
+     "start": "LV 9",
+     "plays": 9,
+     "top": "4:56",
+     "result": "Field goal"
+    },
+    {
+     "n": 19,
+     "team": "CLE",
+     "qtr": 4,
+     "start": "CLE 19",
+     "plays": 3,
+     "top": "1:40",
+     "result": "Punt"
+    },
+    {
+     "n": 20,
+     "team": "LV",
+     "qtr": 4,
+     "start": "LV 40",
+     "plays": 3,
+     "top": "1:03",
+     "result": "Punt"
+    },
+    {
+     "n": 21,
+     "team": "CLE",
+     "qtr": 4,
+     "start": "CLE 8",
+     "plays": 10,
+     "top": "2:45",
+     "result": "Turnover on downs"
+    },
+    {
+     "n": 22,
+     "team": "LV",
+     "qtr": 4,
+     "start": "LV 43",
+     "plays": 3,
+     "top": "1:10",
+     "result": "End of half"
+    }
+   ],
+   "kicks": [
+    {
+     "kicker": "M.Gay",
+     "dist": 54,
+     "result": "made"
+    },
+    {
+     "kicker": "M.Gay",
+     "dist": 38,
+     "result": "made"
+    },
+    {
+     "kicker": "M.Gay",
+     "dist": 43,
      "result": "made"
     }
    ]
