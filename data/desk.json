@@ -2,6 +2,148 @@
  "_help": "The Black Hole Desk: original articles. Written by AI, checked against the site's data and the linked sources, approved before publishing. body is a list of paragraphs; an item {\"h\": \"...\"} is a subheading. ai: true marks AI-written pieces (shown on the page). topics: lower-case names/subjects the piece covers; the front page shows no wire story on the same topic. Columns by named writers use section \"Column\" and their own byline.",
  "articles": [
   {
+   "id": "cleveland-verdict",
+   "section": "The Lead",
+   "kicker": "Week 12 · Raiders 16, Browns 13",
+   "topics": [
+    "browns",
+    "cleveland",
+    "watson",
+    "gay"
+   ],
+   "headline": "The defense finally did its job. Now protect the quarterback it won for.",
+   "deck": "Thirteen points allowed, Mendoza's first win and the losing streak over. The Raiders beat Cleveland the hard way, and the one number that worried us before the game got worse.",
+   "byline": "The Black Hole Desk",
+   "ai": true,
+   "date": "2026-12-02T00:00:00Z",
+   "body": [
+    "Raiders 16, Browns 13, Sunday night in Cleveland. Fernando Mendoza has his first win as an NFL quarterback, the losing streak stops at three, and the record is 5-7 going into the bye. Before the game this desk wrote that if the Raiders won, it would be because the defense finally did its job. That is exactly how it went. We still picked the wrong team: our call was Browns 23-20.",
+    "Thirteen points is tied for the fewest the Raiders have allowed all season, level with Miami in Week 1. It is the first time they have held anyone under 20 since Week 2. In the eight games before this one they gave up 34.1 a game.",
+    {
+     "h": "How they won it"
+    },
+    "Not by moving the ball. Cleveland outgained the Raiders 325 yards to 223 and had 20 first downs to 12. But the Browns got to the red zone twice and scored a touchdown once, settled for field goals, and gave the ball away on the first play of the second half: Malachi Corley fumbled the kickoff and Isaiah Pola-Mao recovered at the Cleveland 27. Less than two minutes later Mendoza hit Michael Mayer for a 22-yard touchdown to tie it at 10.",
+    "Special teams did the rest. Matt Gay made all three field goals: a 54-yarder off the right upright before half-time, one early in the fourth quarter to tie it at 13, and a 38-yarder with 6:38 left that won it. The game-winning drive had one big play, a 31-yard screen to Ashton Jeanty. \"Defense and special teams played outstanding,\" Mendoza said afterwards. \"They essentially won us the game.\" He was right.",
+    "The game ended in a way nobody wants. With 1:15 left Deshaun Watson was hit helmet to helmet by cornerback Taron Johnson at the end of a 4-yard run, according to the AP, and left with a knee injury that Browns coach Todd Monken called significant. Shedeur Sanders came in and his fourth-and-6 pass fell incomplete. Mendoza knelt twice.",
+    {
+     "h": "What did not change"
+    },
+    "Mendoza was sacked six more times. That is 17 in three starts. When he had time he was sharp: 11 of 15 for 174 yards, a touchdown and no interceptions. The run game did not help him. The Raiders ran 33 times for 73 yards, 2.2 a carry, and converted 4 of 14 third downs.",
+    {
+     "h": "The verdict"
+    },
+    "A win the defense and the kicker earned, from a quarterback who did not lose it. Enjoy it. It is not a turning point until the protection is fixed, and the bye week is the time to fix it. The Chargers come to Allegiant Stadium on Sunday 13 December, on CBS."
+   ],
+   "sources": [
+    {
+     "label": "ESPN/AP recap: Raiders 16, Browns 13",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873086"
+    },
+    {
+     "label": "ESPN box score and team stats",
+     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086"
+    },
+    {
+     "label": "Results and scores: this site's Game Center (ESPN data)",
+     "url": "https://myintp.github.io/blackhole-highlights/games.html#results"
+    }
+   ]
+  },
+  {
+   "id": "mendoza-watch-3",
+   "section": "Analysis",
+   "kicker": "Mendoza Watch · Start 3",
+   "topics": [
+    "mendoza",
+    "mayer"
+   ],
+   "headline": "Start 3: eleven of fifteen, a first win, and six more sacks.",
+   "deck": "The rookie's most efficient night came with the same problem as the first two. After three starts, one dropback in six ends with Mendoza on the ground.",
+   "byline": "The Black Hole Desk",
+   "ai": true,
+   "date": "2026-12-01T23:50:00Z",
+   "body": [
+    "Mendoza Watch tracks every start the No. 1 pick makes for the rest of the season. Here is the record so far.",
+    {
+     "h": "Start by start"
+    },
+    "Start 1, Week 10, Seattle at home, lost 21-13: 17 of 29, 143 yards, no touchdowns. Sacked six times.",
+    "Start 2, Week 11, at Denver, lost 38-24: 18 of 37, 267 yards, three touchdowns, one interception, returned for a touchdown. Sacked five times; ESPN counted 16 pressures.",
+    "Start 3, Week 12, at Cleveland, won 16-13: 11 of 15, 174 yards, one touchdown, no interceptions. Sacked six times for 24 yards. Eight runs for 10 yards.",
+    {
+     "h": "The totals"
+    },
+    "46 of 81 (56.8%), 584 yards, 7.2 yards an attempt, four touchdowns, one interception, 17 sacks. Seventeen sacks on 98 dropbacks is one in every six. No quarterback can develop at that rate, and no coaching staff should accept it.",
+    {
+     "h": "What went right in Cleveland"
+    },
+    "No turnovers, the best completion rate of his three starts (73%), and two real throws: the 22-yard touchdown to Michael Mayer, who finished with 5 catches for 73 yards, and the 31-yard screen to Ashton Jeanty on the drive that set up the winning field goal. He did it without Brock Bowers, inactive again with an ankle injury.",
+    "Klint Kubiak pointed to the movement: \"The last few weeks, Fernando's done a great job making plays outside of the pocket. So I think it's a really big part of the offense.\" Mayer's verdict was simpler: \"Composure, comfort, he's just done a fantastic job.\"",
+    "One piece of trivia from the AP: Mendoza is the sixth quarterback taken first overall since 1966 to lose his first two starts and win his third.",
+    {
+     "h": "Start 4: what to watch"
+    },
+    "The Chargers on 13 December. The target is the one he missed last week: three sacks or fewer. And watch whether Bowers is back."
+   ],
+   "sources": [
+    {
+     "label": "ESPN/AP recap: Raiders 16, Browns 13",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873086"
+    },
+    {
+     "label": "ESPN box score and team stats",
+     "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086"
+    },
+    {
+     "label": "Results and scores: this site's Game Center (ESPN data)",
+     "url": "https://myintp.github.io/blackhole-highlights/games.html#results"
+    }
+   ]
+  },
+  {
+   "id": "hot-take-sacks",
+   "section": "Column",
+   "kicker": "Hot Take",
+   "topics": [
+    "kubiak",
+    "spytek"
+   ],
+   "headline": "Hot take: the record does not matter any more. Seventeen sacks will judge Kubiak's first year.",
+   "deck": "A 16-13 win in Cleveland buys nobody a pass. Five games are left, the season is about one player, and the only number that counts is how often he gets hit.",
+   "byline": "The Black Hole Desk",
+   "ai": true,
+   "date": "2026-12-01T23:40:00Z",
+   "body": [
+    "This is an opinion column. The facts in it are checked; the take is ours.",
+    "Here is the uncomfortable truth after the best night of the month: winning the last five games would change nothing about how this season should be judged. The Raiders traded Kirk Cousins on deadline day and handed the job to the No. 1 pick. From that moment 2026 stopped being about a record and became about one player's development. Klint Kubiak's first year as head coach will be graded on Fernando Mendoza, and right now Mendoza's development is being graded by the people tackling him.",
+    "Seventeen sacks in three starts. Six, five, six. The win in Cleveland did not move that number at all. It just made it easier to ignore.",
+    {
+     "h": "It is not just the line"
+    },
+    "The easy answer is to blame five offensive linemen. The fair answer is that it is the whole design. A run game averaging 3.0 yards a carry, last in the league, does not make defenses respect play-action. Without Brock Bowers the rookie has fewer quick answers. And an offense whose head coach praises how well his quarterback makes plays outside the pocket is an offense asking a rookie to hold the ball and extend. Sometimes that is a 22-yard touchdown. Too often it is a sack.",
+    "That is a coaching choice and a roster choice. The coach calls the plays; the front office built the line, the backfield and the receiving room around a quarterback it knew was coming. Both own a share of seventeen.",
+    {
+     "h": "The test for the last five games"
+    },
+    "So here is our line in the sand. Forget 7-10 or 8-9. If Mendoza is sacked fewer than 15 more times in the last five games, three a game, year one has a foundation. If he finishes the season past 35, it does not matter what the scoreboard said: the Raiders will have spent the most important half-season of his career teaching him to flinch.",
+    "The defense finally showed up in Cleveland. Now it is the offense's turn to protect its investment."
+   ],
+   "sources": [
+    {
+     "label": "ESPN/AP recap: Raiders 16, Browns 13",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873086"
+    },
+    {
+     "label": "Team ranks: this site's Stats (ESPN and nflverse data)",
+     "url": "https://myintp.github.io/blackhole-highlights/stats.html#team"
+    },
+    {
+     "label": "Results and scores: this site's Game Center (ESPN data)",
+     "url": "https://myintp.github.io/blackhole-highlights/games.html#results"
+    }
+   ]
+  },
+  {
    "id": "eleven-sacks",
    "section": "The Lead",
    "kicker": "Mendoza Watch",
@@ -91,6 +233,7 @@
    "ai": true,
    "date": "2026-11-24T22:00:00Z",
    "body": [
+    "Update after the game: the Raiders won 16-13. This is the preview we published before kickoff, and our pick below was wrong. The post-game verdict, \"The defense finally did its job\", is on the front page.",
     "Kickoff is Sunday, 29 November, at 5:20 PM Pacific on NBC. It is the Raiders' last game before their bye, and they go into it 4-7 after three straight losses.",
     "Cleveland wins without scoring much. The Browns rank 27th in points (18.8 a game) and 24th in rushing, but allow 22.0, tied for 14th. They are winning low-scoring games, and that is the kind of game the Raiders have not been able to keep.",
     {
