@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:39:33.649Z",
+ "updated": "2026-12-02T08:45:13.444Z",
  "season": 2026,
  "team": [
   {
@@ -1361,6 +1361,20 @@
    "link": "https://www.espn.com/nfl/player/_/id/4567135/amari-kight"
   },
   {
+   "id": "4430218",
+   "name": "Vershon Lee",
+   "jersey": null,
+   "pos": "G",
+   "posName": "Guard",
+   "group": "Practice squad",
+   "age": 24,
+   "ht": "6' 4\"",
+   "wt": "318 lbs",
+   "exp": 1,
+   "college": "South Carolina",
+   "link": "https://www.espn.com/nfl/player/_/id/4430218/vershon-lee"
+  },
+  {
    "id": "5158921",
    "name": "Kansei Matsuzawa",
    "jersey": "38",
@@ -1562,10 +1576,10 @@
     "cpoeRank": 37
    }
   ],
-  "fetched": "2026-12-01T10:39:33.649Z"
+  "fetched": "2026-12-02T08:45:13.444Z"
  },
  "tendencies": {
-  "charted": 0.94,
+  "charted": 1,
   "rows": [
    {
     "key": "passRate",
@@ -1590,8 +1604,8 @@
     "label": "Shotgun or pistol",
     "side": "off",
     "fmt": "pct",
-    "v": 0.587,
-    "rank": 23,
+    "v": 0.579,
+    "rank": 24,
     "nfl": 0.627
    },
    {
@@ -1599,7 +1613,7 @@
     "label": "Motion at the snap",
     "side": "off",
     "fmt": "pct",
-    "v": 0.598,
+    "v": 0.599,
     "rank": 11,
     "nfl": 0.583
    },
@@ -1608,27 +1622,27 @@
     "label": "Play action (of dropbacks)",
     "side": "off",
     "fmt": "pct",
-    "v": 0.237,
+    "v": 0.244,
     "rank": 13,
-    "nfl": 0.225
+    "nfl": 0.226
    },
    {
     "key": "screen",
     "label": "Screens (of passes)",
     "side": "off",
     "fmt": "pct",
-    "v": 0.086,
-    "rank": 18,
-    "nfl": 0.083
+    "v": 0.09,
+    "rank": 16,
+    "nfl": 0.084
    },
    {
     "key": "rpo",
     "label": "RPOs",
     "side": "off",
     "fmt": "pct",
-    "v": 0.034,
-    "rank": 22,
-    "nfl": 0.054
+    "v": 0.033,
+    "rank": 23,
+    "nfl": 0.055
    },
    {
     "key": "noHuddle",
@@ -1655,24 +1669,24 @@
     "fmt": "pct",
     "v": 0.285,
     "rank": 18,
-    "nfl": 0.311
+    "nfl": 0.31
    },
    {
     "key": "rushers",
     "label": "Pass rushers per dropback",
     "side": "def",
     "fmt": "num",
-    "v": 4.322,
-    "rank": 22,
-    "nfl": 4.392
+    "v": 4.332,
+    "rank": 20,
+    "nfl": 4.39
    },
    {
     "key": "box8",
     "label": "8+ in the box (of runs)",
     "side": "def",
     "fmt": "pct",
-    "v": 0.026,
-    "rank": 27,
+    "v": 0.03,
+    "rank": 29,
     "nfl": 0.081
    },
    {
@@ -1680,9 +1694,9 @@
     "label": "Defenders in the box",
     "side": "def",
     "fmt": "num",
-    "v": 6.357,
-    "rank": 18,
-    "nfl": 6.381
+    "v": 6.252,
+    "rank": 27,
+    "nfl": 6.372
    },
    {
     "key": "sackRate",
