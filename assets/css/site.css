@@ -120,6 +120,7 @@ p{margin:0}
   .drawer .btn{width:100%}
 }
 @media (max-width:420px){.brand span{font-size:18px}.head-tools{gap:6px}.search-link{display:none!important}}
+@media (max-width:360px){.site-head .bar{gap:12px}.brand{gap:8px}.brand svg{width:28px;height:28px}.brand span{font-size:15px}}
 
 /* ---------- Status notice ---------- */
 .notice{border-bottom:1px solid var(--line);background:var(--warn-bg);color:var(--warn);font-size:14px}
