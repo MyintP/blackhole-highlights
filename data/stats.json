@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:45:11.258Z",
+ "updated": "2026-12-04T23:46:38.375Z",
  "season": 2026,
  "team": [
   {
@@ -1576,10 +1576,10 @@
     "cpoeRank": 37
    }
   ],
-  "fetched": "2026-12-04T07:45:11.258Z"
+  "fetched": "2026-12-04T23:46:38.375Z"
  },
  "tendencies": {
-  "charted": 0.995,
+  "charted": 1,
   "rows": [
    {
     "key": "passRate",
@@ -1606,7 +1606,7 @@
     "fmt": "pct",
     "v": 0.579,
     "rank": 24,
-    "nfl": 0.627
+    "nfl": 0.628
    },
    {
     "key": "motion",
@@ -1615,7 +1615,7 @@
     "fmt": "pct",
     "v": 0.599,
     "rank": 11,
-    "nfl": 0.583
+    "nfl": 0.584
    },
    {
     "key": "playAction",
@@ -1633,7 +1633,7 @@
     "fmt": "pct",
     "v": 0.09,
     "rank": 16,
-    "nfl": 0.084
+    "nfl": 0.085
    },
    {
     "key": "rpo",
