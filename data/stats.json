@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:16:36.128Z",
+ "updated": "2026-12-04T07:45:11.258Z",
  "season": 2026,
  "team": [
   {
@@ -7,7 +7,7 @@
    "label": "Points per game",
    "value": "24.3",
    "v": 24.25,
-   "rank": "12th"
+   "rank": "11th"
   },
   {
    "key": "yardsPerGame",
@@ -21,7 +21,7 @@
    "label": "Passing yards per game",
    "value": "248.8",
    "v": 248.75,
-   "rank": "12th"
+   "rank": "11th"
   },
   {
    "key": "rushingYardsPerGame",
@@ -1488,7 +1488,7 @@
   }
  ],
  "advanced": {
-  "throughWeek": 12,
+  "throughWeek": 13,
   "teams": 32,
   "qualifiedQbs": 39,
   "minDropbacks": 100,
@@ -1527,7 +1527,7 @@
     "higher": true,
     "v": -0.149,
     "rank": 31,
-    "nfl": -0.045
+    "nfl": -0.046
    },
    {
     "key": "epa",
@@ -1563,7 +1563,7 @@
     "higher": false,
     "v": -0.026,
     "rank": 23,
-    "nfl": -0.045
+    "nfl": -0.046
    }
   ],
   "passers": [
@@ -1576,10 +1576,10 @@
     "cpoeRank": 37
    }
   ],
-  "fetched": "2026-12-03T06:05:33.126Z"
+  "fetched": "2026-12-04T07:45:11.258Z"
  },
  "tendencies": {
-  "charted": 1,
+  "charted": 0.995,
   "rows": [
    {
     "key": "passRate",
@@ -1660,7 +1660,7 @@
     "fmt": "num",
     "v": 7.9,
     "rank": 13,
-    "nfl": 7.89
+    "nfl": 7.886
    },
    {
     "key": "blitz",

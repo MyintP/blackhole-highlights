@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:16:36.128Z",
+ "updated": "2026-12-04T07:45:11.258Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -186,7 +186,7 @@
      "name": "Chiefs",
      "location": "Kansas City",
      "abbr": "KC",
-     "record": "8-3"
+     "record": "9-3"
     },
     "tv": "CBS",
     "state": "post",
@@ -261,7 +261,7 @@
      "name": "Rams",
      "location": "Los Angeles",
      "abbr": "LAR",
-     "record": "7-4"
+     "record": "7-5"
     },
     "tv": "Fox",
     "state": "post",
@@ -499,7 +499,7 @@
      "name": "Chiefs",
      "location": "Kansas City",
      "abbr": "KC",
-     "record": "8-3"
+     "record": "9-3"
     },
     "tv": null,
     "state": "pre",
@@ -518,20 +518,20 @@
    {
     "id": "401873096",
     "date": "2026-12-04T01:15Z",
-    "state": "pre",
-    "final": false,
-    "detail": "12/3 - 8:15 PM EST",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "12",
      "abbr": "KC",
-     "score": null,
-     "winner": false
+     "score": 17,
+     "winner": true
     },
     "home": {
      "id": "14",
      "abbr": "LAR",
-     "score": null,
+     "score": 10,
      "winner": false
     },
     "link": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams"
@@ -586,6 +586,16 @@
  "standings": {
   "west": [
    {
+    "id": "12",
+    "name": "Kansas City",
+    "w": 9,
+    "l": 3,
+    "t": 0,
+    "pct": ".750",
+    "diff": "+112",
+    "us": false
+   },
+   {
     "id": "7",
     "name": "Denver",
     "w": 8,
@@ -593,16 +603,6 @@
     "t": 0,
     "pct": ".727",
     "diff": "+4",
-    "us": false
-   },
-   {
-    "id": "12",
-    "name": "Kansas City",
-    "w": 8,
-    "l": 3,
-    "t": 0,
-    "pct": ".727",
-    "diff": "+105",
     "us": false
    },
    {
@@ -639,13 +639,24 @@
     "us": false
    },
    {
+    "id": "12",
+    "name": "Kansas City",
+    "w": 9,
+    "l": 3,
+    "t": 0,
+    "pct": ".750",
+    "seed": 2,
+    "diff": "+112",
+    "us": false
+   },
+   {
     "id": "30",
     "name": "Jacksonville",
     "w": 8,
     "l": 3,
     "t": 0,
     "pct": ".727",
-    "seed": 2,
+    "seed": 3,
     "diff": "+137",
     "us": false
    },
@@ -656,7 +667,7 @@
     "l": 3,
     "t": 0,
     "pct": ".727",
-    "seed": 3,
+    "seed": 4,
     "diff": "+93",
     "us": false
    },
@@ -667,19 +678,8 @@
     "l": 3,
     "t": 0,
     "pct": ".727",
-    "seed": 4,
-    "diff": "+4",
-    "us": false
-   },
-   {
-    "id": "12",
-    "name": "Kansas City",
-    "w": 8,
-    "l": 3,
-    "t": 0,
-    "pct": ".727",
     "seed": 5,
-    "diff": "+105",
+    "diff": "+4",
     "us": false
    },
    {
@@ -813,7 +813,7 @@
     "label": "Points / game",
     "us": {
      "v": 24.25,
-     "rank": "12th"
+     "rank": "11th"
     },
     "them": {
      "v": 16.18,
@@ -837,7 +837,7 @@
     "label": "Passing offense",
     "us": {
      "v": 248.75,
-     "rank": "12th"
+     "rank": "11th"
     },
     "them": {
      "v": 186.818,
@@ -853,7 +853,7 @@
     },
     "them": {
      "v": 125,
-     "rank": "10th"
+     "rank": "T-9th"
     },
     "higher": true
    },
@@ -973,9 +973,44 @@
     "ret": "2026-12-06"
    },
    {
-    "name": "Tuli Tuipulotu",
+    "name": "Akheem Mesidor",
     "pos": "LB",
     "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Tarheeb Still",
+    "pos": "CB",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Keaton Mitchell",
+    "pos": "RB",
+    "injury": "Knee",
+    "status": "Questionable",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "David Njoku",
+    "pos": "TE",
+    "injury": "Shoulder",
+    "status": "Questionable",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Tre' Harris",
+    "pos": "WR",
+    "injury": "Back",
+    "status": "Questionable",
+    "ret": "2026-12-06"
+   },
+   {
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2026-12-06"
    },
@@ -983,13 +1018,6 @@
     "name": "Brenen Thompson",
     "pos": "WR",
     "injury": "Hamstring",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Akheem Mesidor",
-    "pos": "LB",
-    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-06"
    },
@@ -1004,13 +1032,6 @@
     "name": "Derius Davis",
     "pos": "WR",
     "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Tre' Harris",
-    "pos": "WR",
-    "injury": "Back",
     "status": "Questionable",
     "ret": "2026-12-06"
    },
@@ -1032,34 +1053,6 @@
     "name": "Bud Dupree",
     "pos": "LB",
     "injury": "Illness",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Justin Herbert",
-    "pos": "QB",
-    "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Keaton Mitchell",
-    "pos": "RB",
-    "injury": "Knee",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "David Njoku",
-    "pos": "TE",
-    "injury": "Shoulder",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Tarheeb Still",
-    "pos": "CB",
-    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-06"
    },
@@ -1113,68 +1106,104 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-03T11:16:36.128Z"
+   "at": "2026-12-04T07:45:11.258Z"
   }
  },
- "nflverseTried": "2026-12-03T06:05:33.126Z"
+ "nflverseTried": "2026-12-04T07:45:11.258Z"
 }
