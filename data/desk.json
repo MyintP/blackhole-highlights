@@ -2,6 +2,58 @@
  "_help": "The Black Hole Desk: original articles. Written by AI, checked against the site's data and the linked sources, approved before publishing. body is a list of paragraphs; an item {\"h\": \"...\"} is a subheading. ai: true marks AI-written pieces (shown on the page). topics: lower-case names/subjects the piece covers; the front page shows no wire story on the same topic. Columns by named writers use section \"Column\" and their own byline.",
  "articles": [
   {
+   "id": "bye-week-five-left",
+   "section": "Analysis",
+   "kicker": "Bye week · 5-7",
+   "topics": [
+    "schedule",
+    "standings",
+    "bowers",
+    "chargers"
+   ],
+   "headline": "Five games left, three straight at home, and a home record that has to change.",
+   "deck": "The Raiders come out of the bye 5-7 with the softest stretch of their season in front of them. They are 1-4 at Allegiant Stadium.",
+   "byline": "The Black Hole Desk",
+   "ai": true,
+   "date": "2026-12-05T06:30:00Z",
+   "body": [
+    "The bye week is here, and the Raiders are 5-7, third in the AFC West and tenth in the AFC. The last playoff place belongs to New England at 6-5, a game and a half ahead. Cleveland (6-5) and Houston (5-6) are between them and that spot too.",
+    {
+     "h": "The schedule"
+    },
+    "Five games are left: the Chargers (1-10), Denver (8-3) and Tennessee (1-10) at home on consecutive Sundays, then trips to Arizona (3-9) and Kansas City (9-3). Three of those five opponents have won five games between them. All five together are 22-35.",
+    "The Raiders already beat the Chargers once, 26-14 in Los Angeles in Week 2. Los Angeles has been outscored by 123 points this season, the worst point differential in the division by a distance.",
+    {
+     "h": "The problem"
+    },
+    "Home has not been home. The Raiders are 1-4 at Allegiant Stadium, with the only win against Miami in Week 1, and 4-3 on the road. Three of the next three games are in Las Vegas. If this season is going to mean anything in December, that split has to turn around now.",
+    "The other number is the one this desk keeps coming back to: Fernando Mendoza has been sacked 17 times in three starts. A 1-10 Chargers team is the place to show the protection can be fixed.",
+    {
+     "h": "Injuries"
+    },
+    "ESPN’s injury report still lists Brock Bowers (ankle) as out, with 13 December, the Chargers game, as his estimated return date. Four defensive players are listed the same way: cornerback Darrell Luter Jr. and defensive tackles JJ Pegues, Tonka Hemingway and Adam Butler. Guard Jackson Powers-Johnson is on injured reserve.",
+    "The full preview and pick for the Chargers game lands later this week."
+   ],
+   "sources": [
+    {
+     "label": "Schedule and results: this site’s Game Center (ESPN data)",
+     "url": "https://myintp.github.io/blackhole-highlights/games.html#results"
+    },
+    {
+     "label": "AFC and AFC West standings: this site’s Stats page (ESPN data)",
+     "url": "https://myintp.github.io/blackhole-highlights/stats.html"
+    },
+    {
+     "label": "Raiders injury report (ESPN)",
+     "url": "https://www.espn.com/nfl/team/injuries/_/name/lv/las-vegas-raiders"
+    },
+    {
+     "label": "Mendoza Watch, Start 3",
+     "url": "https://myintp.github.io/blackhole-highlights/story.html?id=mendoza-watch-3"
+    }
+   ]
+  },
+  {
    "id": "cleveland-verdict",
    "section": "The Lead",
    "kicker": "Week 12 · Raiders 16, Browns 13",
