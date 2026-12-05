@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:46:38.375Z",
+ "updated": "2026-12-05T07:25:52.439Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -952,13 +952,6 @@
   ],
   "them": [
    {
-    "name": "Kimani Vidal",
-    "pos": "RB",
-    "injury": "Knee - MCL",
-    "status": "Out",
-    "ret": "2026-12-13"
-   },
-   {
     "name": "Logan Taylor",
     "pos": "G",
     "injury": "Concussion",
@@ -973,6 +966,13 @@
     "ret": "2026-12-13"
    },
    {
+    "name": "Daiyan Henley",
+    "pos": "LB",
+    "injury": "Knee",
+    "status": "Out",
+    "ret": "2026-12-13"
+   },
+   {
     "name": "Derius Davis",
     "pos": "WR",
     "injury": "Concussion",
@@ -980,9 +980,9 @@
     "ret": "2026-12-13"
    },
    {
-    "name": "Daiyan Henley",
-    "pos": "LB",
-    "injury": "Knee",
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "injury": "Knee - MCL",
     "status": "Out",
     "ret": "2026-12-13"
    },
@@ -999,6 +999,13 @@
     "injury": "Hamstring",
     "status": "Injured Reserve",
     "ret": "2026-12-13"
+   },
+   {
+    "name": "Tarheeb Still",
+    "pos": "CB",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-12-06"
    },
    {
     "name": "David Njoku",
@@ -1018,13 +1025,6 @@
     "name": "Justin Herbert",
     "pos": "QB",
     "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Tarheeb Still",
-    "pos": "CB",
-    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-06"
    },
@@ -1092,103 +1092,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-04T23:46:38.375Z"
+   "at": "2026-12-05T07:25:52.439Z"
   }
  },
  "nflverseTried": "2026-12-04T23:46:38.375Z"
