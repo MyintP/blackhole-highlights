@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:01:32.791Z",
+ "updated": "2026-12-05T23:01:53.086Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -959,13 +959,6 @@
     "ret": "2026-12-13"
    },
    {
-    "name": "Brenen Thompson",
-    "pos": "WR",
-    "injury": "Hamstring",
-    "status": "Out",
-    "ret": "2026-12-13"
-   },
-   {
     "name": "Daiyan Henley",
     "pos": "LB",
     "injury": "Knee",
@@ -987,6 +980,13 @@
     "ret": "2026-12-13"
    },
    {
+    "name": "Brenen Thompson",
+    "pos": "WR",
+    "injury": "Hamstring",
+    "status": "Injured Reserve",
+    "ret": "2027-01-03"
+   },
+   {
     "name": "Rashawn Slater",
     "pos": "OT",
     "injury": "Ankle",
@@ -999,6 +999,13 @@
     "injury": "Hamstring",
     "status": "Injured Reserve",
     "ret": "2026-12-13"
+   },
+   {
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "injury": "Concussion",
+    "status": "Questionable",
+    "ret": "2026-12-06"
    },
    {
     "name": "Tarheeb Still",
@@ -1018,13 +1025,6 @@
     "name": "Tre' Harris",
     "pos": "WR",
     "injury": "Back",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Justin Herbert",
-    "pos": "QB",
-    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2026-12-06"
    },
@@ -1092,103 +1092,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-05T17:01:32.791Z"
+   "at": "2026-12-05T23:01:53.086Z"
   }
  },
  "nflverseTried": "2026-12-05T17:01:32.791Z"
