@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:01:53.086Z",
+ "updated": "2026-12-06T03:49:50.502Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -994,13 +994,6 @@
     "ret": "2026-12-13"
    },
    {
-    "name": "Derwin James Jr.",
-    "pos": "S",
-    "injury": "Hamstring",
-    "status": "Injured Reserve",
-    "ret": "2026-12-13"
-   },
-   {
     "name": "Justin Herbert",
     "pos": "QB",
     "injury": "Concussion",
@@ -1092,67 +1085,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-05T23:01:53.086Z"
+   "at": "2026-12-06T03:49:50.502Z"
   }
  },
  "nflverseTried": "2026-12-05T17:01:32.791Z"
