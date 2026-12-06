@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:12:39.517Z",
+ "updated": "2026-12-06T21:45:23.015Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -14,7 +14,7 @@
    "name": "Chargers",
    "location": "Los Angeles",
    "abbr": "LAC",
-   "record": "1-10"
+   "record": "1-11"
   },
   "tv": "CBS",
   "state": "pre",
@@ -24,7 +24,7 @@
   "score": null,
   "win": null,
   "tie": false,
-  "oppRecord": "1-10",
+  "oppRecord": "1-11",
   "venue": {
    "name": "Allegiant Stadium",
    "city": "Las Vegas"
@@ -41,7 +41,7 @@
    "name": "Browns",
    "location": "Cleveland",
    "abbr": "CLE",
-   "record": "6-5"
+   "record": "7-5"
   },
   "tv": "NBC",
   "state": "post",
@@ -136,7 +136,7 @@
      "name": "Chargers",
      "location": "Los Angeles",
      "abbr": "LAC",
-     "record": "1-10"
+     "record": "1-11"
     },
     "tv": "CBS",
     "state": "post",
@@ -161,7 +161,7 @@
      "name": "Saints",
      "location": "New Orleans",
      "abbr": "NO",
-     "record": "3-8"
+     "record": "3-9"
     },
     "tv": "CBS",
     "state": "post",
@@ -311,7 +311,7 @@
      "name": "49ers",
      "location": "San Francisco",
      "abbr": "SF",
-     "record": "10-1"
+     "record": "11-1"
     },
     "tv": "Fox",
     "state": "post",
@@ -386,7 +386,7 @@
      "name": "Browns",
      "location": "Cleveland",
      "abbr": "CLE",
-     "record": "6-5"
+     "record": "7-5"
     },
     "tv": "NBC",
     "state": "post",
@@ -411,7 +411,7 @@
      "name": "Chargers",
      "location": "Los Angeles",
      "abbr": "LAC",
-     "record": "1-10"
+     "record": "1-11"
     },
     "tv": "CBS",
     "state": "pre",
@@ -455,7 +455,7 @@
      "name": "Titans",
      "location": "Tennessee",
      "abbr": "TEN",
-     "record": "1-10"
+     "record": "2-10"
     },
     "tv": "Fox",
     "state": "pre",
@@ -539,44 +539,44 @@
    {
     "id": "401873101",
     "date": "2026-12-06T18:00Z",
-    "state": "pre",
-    "final": false,
-    "detail": "12/6 - 1:00 PM EST",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": null,
+     "score": 12,
      "winner": false
     },
     "home": {
      "id": "27",
      "abbr": "TB",
-     "score": null,
-     "winner": false
+     "score": 20,
+     "winner": true
     },
     "link": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers"
    },
    {
     "id": "401873103",
     "date": "2026-12-06T21:05Z",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": "12/6 - 4:05 PM EST",
+    "detail": "14:21 - 2nd",
     "postponed": false,
     "away": {
      "id": "15",
      "abbr": "MIA",
-     "score": null,
+     "score": 3,
      "winner": false
     },
     "home": {
      "id": "7",
      "abbr": "DEN",
-     "score": null,
+     "score": 6,
      "winner": false
     },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos"
+    "link": null
    }
   ],
   "byes": [
@@ -619,10 +619,10 @@
     "id": "24",
     "name": "LA Chargers",
     "w": 1,
-    "l": 10,
+    "l": 11,
     "t": 0,
-    "pct": ".091",
-    "diff": "-123",
+    "pct": ".083",
+    "diff": "-131",
     "us": false
    }
   ],
@@ -653,22 +653,22 @@
     "id": "30",
     "name": "Jacksonville",
     "w": 8,
-    "l": 3,
+    "l": 4,
     "t": 0,
-    "pct": ".727",
+    "pct": ".667",
     "seed": 3,
-    "diff": "+137",
+    "diff": "+119",
     "us": false
    },
    {
     "id": "4",
     "name": "Cincinnati",
     "w": 8,
-    "l": 3,
+    "l": 4,
     "t": 0,
-    "pct": ".727",
+    "pct": ".667",
     "seed": 4,
-    "diff": "+93",
+    "diff": "+76",
     "us": false
    },
    {
@@ -694,25 +694,25 @@
     "us": false
    },
    {
+    "id": "5",
+    "name": "Cleveland",
+    "w": 7,
+    "l": 5,
+    "t": 0,
+    "pct": ".583",
+    "seed": 7,
+    "diff": "-18",
+    "us": false
+   },
+   {
     "id": "17",
     "name": "New England",
     "w": 6,
     "l": 5,
     "t": 0,
     "pct": ".545",
-    "seed": 7,
-    "diff": "+4",
-    "us": false
-   },
-   {
-    "id": "5",
-    "name": "Cleveland",
-    "w": 6,
-    "l": 5,
-    "t": 0,
-    "pct": ".545",
     "seed": 8,
-    "diff": "-35",
+    "diff": "+4",
     "us": false
    },
    {
@@ -771,13 +771,24 @@
     "us": false
    },
    {
+    "id": "10",
+    "name": "Tennessee",
+    "w": 2,
+    "l": 10,
+    "t": 0,
+    "pct": ".167",
+    "seed": 14,
+    "diff": "-103",
+    "us": false
+   },
+   {
     "id": "15",
     "name": "Miami",
     "w": 1,
     "l": 10,
     "t": 0,
     "pct": ".091",
-    "seed": 14,
+    "seed": 15,
     "diff": "-104",
     "us": false
    },
@@ -785,22 +796,11 @@
     "id": "24",
     "name": "LA Chargers",
     "w": 1,
-    "l": 10,
+    "l": 11,
     "t": 0,
-    "pct": ".091",
-    "seed": 15,
-    "diff": "-123",
-    "us": false
-   },
-   {
-    "id": "10",
-    "name": "Tennessee",
-    "w": 1,
-    "l": 10,
-    "t": 0,
-    "pct": ".091",
+    "pct": ".083",
     "seed": 16,
-    "diff": "-110",
+    "diff": "-131",
     "us": false
    }
   ]
@@ -876,7 +876,7 @@
      "rank": "29th"
     },
     "them": {
-     "v": 27.363636363636363,
+     "v": 26.75,
      "rank": "27th"
     },
     "higher": false
@@ -952,6 +952,20 @@
   ],
   "them": [
    {
+    "name": "Bud Dupree",
+    "pos": "LB",
+    "injury": "Illness",
+    "status": "Out",
+    "ret": "2026-12-13"
+   },
+   {
+    "name": "Jake Browning",
+    "pos": "QB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-13"
+   },
+   {
     "name": "Logan Taylor",
     "pos": "G",
     "injury": "Concussion",
@@ -959,9 +973,16 @@
     "ret": "2026-12-13"
    },
    {
-    "name": "Daiyan Henley",
-    "pos": "LB",
-    "injury": "Knee",
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "injury": "Knee - MCL",
+    "status": "Out",
+    "ret": "2026-12-13"
+   },
+   {
+    "name": "Jaleel McLaughlin",
+    "pos": "RB",
+    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2026-12-13"
    },
@@ -973,9 +994,9 @@
     "ret": "2026-12-13"
    },
    {
-    "name": "Kimani Vidal",
-    "pos": "RB",
-    "injury": "Knee - MCL",
+    "name": "Daiyan Henley",
+    "pos": "LB",
+    "injury": "Knee",
     "status": "Out",
     "ret": "2026-12-13"
    },
@@ -991,55 +1012,6 @@
     "pos": "OT",
     "injury": "Ankle",
     "status": "Injured Reserve",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Justin Herbert",
-    "pos": "QB",
-    "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Tarheeb Still",
-    "pos": "CB",
-    "injury": "Ankle",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "David Njoku",
-    "pos": "TE",
-    "injury": "Shoulder",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Tre' Harris",
-    "pos": "WR",
-    "injury": "Back",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Travis Burke",
-    "pos": "OT",
-    "injury": "Shoulder",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Bud Dupree",
-    "pos": "LB",
-    "injury": "Illness",
-    "status": "Questionable",
-    "ret": "2026-12-06"
-   },
-   {
-    "name": "Isas Waxter",
-    "pos": "CB",
-    "injury": "Personal",
-    "status": "Suspension",
     "ret": "2026-12-13"
    }
   ],
@@ -1085,103 +1057,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-06T13:12:39.517Z"
+   "at": "2026-12-06T21:45:23.015Z"
   }
  },
  "nflverseTried": "2026-12-06T13:12:39.517Z"
