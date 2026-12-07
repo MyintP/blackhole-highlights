@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:12:39.517Z",
+ "updated": "2026-12-07T03:17:14.851Z",
  "season": 2026,
  "team": [
   {
@@ -1499,8 +1499,8 @@
     "side": "off",
     "higher": true,
     "v": 0.001,
-    "rank": 17,
-    "nfl": 0.016
+    "rank": 19,
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1508,7 +1508,7 @@
     "side": "off",
     "higher": true,
     "v": 0.427,
-    "rank": 22,
+    "rank": 21,
     "nfl": 0.445
    },
    {
@@ -1517,8 +1517,8 @@
     "side": "off",
     "higher": true,
     "v": 0.088,
-    "rank": 13,
-    "nfl": 0.056
+    "rank": 14,
+    "nfl": 0.059
    },
    {
     "key": "rush",
@@ -1527,7 +1527,7 @@
     "higher": true,
     "v": -0.149,
     "rank": 31,
-    "nfl": -0.046
+    "nfl": -0.047
    },
    {
     "key": "epa",
@@ -1536,7 +1536,7 @@
     "higher": false,
     "v": 0.079,
     "rank": 29,
-    "nfl": 0.016
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1553,8 +1553,8 @@
     "side": "def",
     "higher": false,
     "v": 0.156,
-    "rank": 29,
-    "nfl": 0.056
+    "rank": 28,
+    "nfl": 0.059
    },
    {
     "key": "rush",
@@ -1562,8 +1562,8 @@
     "side": "def",
     "higher": false,
     "v": -0.026,
-    "rank": 23,
-    "nfl": -0.046
+    "rank": 25,
+    "nfl": -0.047
    }
   ],
   "passers": [
@@ -1571,15 +1571,15 @@
     "name": "F.Mendoza",
     "dropbacks": 106,
     "epa": -0.057,
-    "epaRank": 27,
+    "epaRank": 28,
     "cpoe": -6.4,
     "cpoeRank": 37
    }
   ],
-  "fetched": "2026-12-06T13:12:39.517Z"
+  "fetched": "2026-12-07T03:17:14.851Z"
  },
  "tendencies": {
-  "charted": 1,
+  "charted": 0.944,
   "rows": [
    {
     "key": "passRate",
@@ -1587,8 +1587,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.633,
-    "rank": 12,
-    "nfl": 0.609
+    "rank": 11,
+    "nfl": 0.608
    },
    {
     "key": "earlyPass",
@@ -1597,7 +1597,7 @@
     "fmt": "pct",
     "v": 0.583,
     "rank": 10,
-    "nfl": 0.555
+    "nfl": 0.554
    },
    {
     "key": "shotgun",
@@ -1651,7 +1651,7 @@
     "fmt": "pct",
     "v": 0.078,
     "rank": 12,
-    "nfl": 0.07
+    "nfl": 0.071
    },
    {
     "key": "adot",
@@ -1660,7 +1660,7 @@
     "fmt": "num",
     "v": 7.9,
     "rank": 13,
-    "nfl": 7.886
+    "nfl": 7.942
    },
    {
     "key": "blitz",
@@ -1704,7 +1704,7 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.062,
-    "rank": 17,
+    "rank": 18,
     "nfl": 0.066
    },
    {
@@ -1713,8 +1713,8 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.144,
-    "rank": 19,
-    "nfl": 0.152
+    "rank": 20,
+    "nfl": 0.153
    }
   ]
  }
