@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:00:20.005Z",
+ "updated": "2026-12-07T00:10:45.902Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -111,7 +111,7 @@
      "name": "Dolphins",
      "location": "Miami",
      "abbr": "MIA",
-     "record": "1-10"
+     "record": "1-11"
     },
     "tv": "Fox",
     "state": "post",
@@ -361,7 +361,7 @@
      "name": "Broncos",
      "location": "Denver",
      "abbr": "DEN",
-     "record": "8-3"
+     "record": "9-3"
     },
     "tv": "CBS",
     "state": "post",
@@ -433,7 +433,7 @@
      "name": "Broncos",
      "location": "Denver",
      "abbr": "DEN",
-     "record": "8-3"
+     "record": "9-3"
     },
     "tv": "CBS",
     "state": "pre",
@@ -560,9 +560,9 @@
    {
     "id": "401873103",
     "date": "2026-12-06T21:05Z",
-    "state": "in",
-    "final": false,
-    "detail": "1:06 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "15",
@@ -574,9 +574,9 @@
      "id": "7",
      "abbr": "DEN",
      "score": 41,
-     "winner": false
+     "winner": true
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos"
    }
   ],
   "byes": [
@@ -586,6 +586,16 @@
  "standings": {
   "west": [
    {
+    "id": "7",
+    "name": "Denver",
+    "w": 9,
+    "l": 3,
+    "t": 0,
+    "pct": ".750",
+    "diff": "+35",
+    "us": false
+   },
+   {
     "id": "12",
     "name": "Kansas City",
     "w": 9,
@@ -593,16 +603,6 @@
     "t": 0,
     "pct": ".750",
     "diff": "+112",
-    "us": false
-   },
-   {
-    "id": "7",
-    "name": "Denver",
-    "w": 8,
-    "l": 3,
-    "t": 0,
-    "pct": ".727",
-    "diff": "+4",
     "us": false
    },
    {
@@ -639,14 +639,14 @@
     "us": false
    },
    {
-    "id": "12",
-    "name": "Kansas City",
+    "id": "7",
+    "name": "Denver",
     "w": 9,
     "l": 3,
     "t": 0,
     "pct": ".750",
     "seed": 2,
-    "diff": "+112",
+    "diff": "+35",
     "us": false
    },
    {
@@ -672,14 +672,14 @@
     "us": false
    },
    {
-    "id": "7",
-    "name": "Denver",
-    "w": 8,
+    "id": "12",
+    "name": "Kansas City",
+    "w": 9,
     "l": 3,
     "t": 0,
-    "pct": ".727",
+    "pct": ".750",
     "seed": 5,
-    "diff": "+4",
+    "diff": "+112",
     "us": false
    },
    {
@@ -782,25 +782,25 @@
     "us": false
    },
    {
-    "id": "15",
-    "name": "Miami",
-    "w": 1,
-    "l": 10,
-    "t": 0,
-    "pct": ".091",
-    "seed": 15,
-    "diff": "-104",
-    "us": false
-   },
-   {
     "id": "24",
     "name": "LA Chargers",
     "w": 1,
     "l": 11,
     "t": 0,
     "pct": ".083",
-    "seed": 16,
+    "seed": 15,
     "diff": "-131",
+    "us": false
+   },
+   {
+    "id": "15",
+    "name": "Miami",
+    "w": 1,
+    "l": 11,
+    "t": 0,
+    "pct": ".083",
+    "seed": 16,
+    "diff": "-135",
     "us": false
    }
   ]
@@ -1050,67 +1050,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-07T00:00:20.005Z"
+   "at": "2026-12-07T00:10:45.902Z"
   }
  },
  "nflverseTried": "2026-12-06T13:12:39.517Z"
