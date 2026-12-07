@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:17:14.851Z",
+ "updated": "2026-12-07T15:00:08.885Z",
  "season": 2026,
  "team": [
   {
@@ -42,49 +42,49 @@
    "label": "Completion %",
    "value": "63.0",
    "v": 63,
-   "rank": "20th"
+   "rank": "19th"
   },
   {
    "key": "QBRating",
    "label": "Passer rating",
    "value": "95.8",
    "v": 95.8,
-   "rank": "9th"
+   "rank": "11th"
   },
   {
    "key": "thirdDownConvPct",
    "label": "3rd-down conversion %",
    "value": "42.24",
    "v": 42.236,
-   "rank": "9th"
+   "rank": "8th"
   },
   {
    "key": "redzoneScoringPct",
    "label": "Red-zone scoring %",
    "value": "87.50",
    "v": 87.5,
-   "rank": "T-14th"
+   "rank": "14th"
   },
   {
    "key": "turnOverDifferential",
    "label": "Turnover differential",
    "value": "4",
    "v": 4,
-   "rank": "T-8th"
+   "rank": "T-9th"
   },
   {
    "key": "sacks",
    "label": "Defensive sacks",
    "value": "26",
    "v": 26,
-   "rank": "T-17th"
+   "rank": "20th"
   },
   {
    "key": "interceptions",
    "label": "Interceptions",
    "value": "8",
    "v": 8,
-   "rank": "T-18th"
+   "rank": "T-20th"
   }
  ],
  "players": [
