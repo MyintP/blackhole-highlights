@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:13:23.299Z",
+ "updated": "2026-12-08T16:31:38.864Z",
  "season": 2026,
  "team": [
   {
@@ -1499,7 +1499,7 @@
     "side": "off",
     "higher": true,
     "v": 0.001,
-    "rank": 19,
+    "rank": 20,
     "nfl": 0.018
    },
    {
@@ -1509,7 +1509,7 @@
     "higher": true,
     "v": 0.427,
     "rank": 21,
-    "nfl": 0.445
+    "nfl": 0.446
    },
    {
     "key": "pass",
@@ -1517,7 +1517,7 @@
     "side": "off",
     "higher": true,
     "v": 0.088,
-    "rank": 14,
+    "rank": 15,
     "nfl": 0.059
    },
    {
@@ -1545,7 +1545,7 @@
     "higher": false,
     "v": 0.499,
     "rank": 32,
-    "nfl": 0.445
+    "nfl": 0.446
    },
    {
     "key": "pass",
@@ -1571,15 +1571,15 @@
     "name": "F.Mendoza",
     "dropbacks": 106,
     "epa": -0.057,
-    "epaRank": 28,
+    "epaRank": 29,
     "cpoe": -6.4,
     "cpoeRank": 37
    }
   ],
-  "fetched": "2026-12-08T04:13:23.299Z"
+  "fetched": "2026-12-08T16:31:38.864Z"
  },
  "tendencies": {
-  "charted": 0.939,
+  "charted": 1,
   "rows": [
    {
     "key": "passRate",
@@ -1596,8 +1596,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.583,
-    "rank": 10,
-    "nfl": 0.554
+    "rank": 9,
+    "nfl": 0.553
    },
    {
     "key": "shotgun",
@@ -1606,7 +1606,7 @@
     "fmt": "pct",
     "v": 0.579,
     "rank": 24,
-    "nfl": 0.628
+    "nfl": 0.624
    },
    {
     "key": "motion",
@@ -1615,7 +1615,7 @@
     "fmt": "pct",
     "v": 0.599,
     "rank": 11,
-    "nfl": 0.584
+    "nfl": 0.583
    },
    {
     "key": "playAction",
@@ -1623,8 +1623,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.244,
-    "rank": 13,
-    "nfl": 0.226
+    "rank": 11,
+    "nfl": 0.228
    },
    {
     "key": "screen",
@@ -1632,8 +1632,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.09,
-    "rank": 16,
-    "nfl": 0.085
+    "rank": 15,
+    "nfl": 0.084
    },
    {
     "key": "rpo",
@@ -1660,7 +1660,7 @@
     "fmt": "num",
     "v": 7.9,
     "rank": 13,
-    "nfl": 7.934
+    "nfl": 7.927
    },
    {
     "key": "blitz",
@@ -1668,7 +1668,7 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.285,
-    "rank": 18,
+    "rank": 17,
     "nfl": 0.31
    },
    {
@@ -1677,8 +1677,8 @@
     "side": "def",
     "fmt": "num",
     "v": 4.332,
-    "rank": 20,
-    "nfl": 4.39
+    "rank": 21,
+    "nfl": 4.391
    },
    {
     "key": "box8",
@@ -1686,8 +1686,8 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.03,
-    "rank": 29,
-    "nfl": 0.081
+    "rank": 28,
+    "nfl": 0.082
    },
    {
     "key": "box",
@@ -1695,8 +1695,8 @@
     "side": "def",
     "fmt": "num",
     "v": 6.252,
-    "rank": 27,
-    "nfl": 6.372
+    "rank": 26,
+    "nfl": 6.371
    },
    {
     "key": "sackRate",
