@@ -143,6 +143,8 @@ test("strip and scores markup: no live label without live status, links to the r
   const s = site({ week: { week: 7, byes: ["LAC"], games: [{ id: "7", date: new Date(KICK).toISOString(), state: "pre", final: false, away: { abbr: "LAR", score: null }, home: { abbr: "LV", score: null }, link: "https://espn.example/7" }] }, divisionPlace: "2nd in AFC West" });
   const pre = A.stripHTML(s, KICK - 2 * 864e5);
   assert.match(pre, /Rams at Raiders/);
+  const home = A.stripHTML({ ...s, next: { ...s.next, home: true, oppRecord: "1-11" } }, KICK - 2 * 864e5);
+  assert.match(home, /Rams <small>\(1-11\)<\/small> at Raiders/); // opponent's record sits with the opponent, not after "Raiders"
   assert.match(pre, /games\.html#odds/);
   assert.doesNotMatch(pre, /Live/);
   assert.match(pre, /LAC<\/span><small>Bye/);

@@ -365,7 +365,8 @@ export function stripHTML(site, now = Date.now()) {
   switch (s.kind) {
     case "pre":
       tag = `Week ${g.week}`;
-      main = `${g.home ? esc(g.opp.name) + " at Raiders" : "Raiders at " + esc(g.opp.name)}${g.oppRecord ? ` <small>(${esc(g.oppRecord)})</small>` : ""} · ${esc(when(g))}`;
+      const opp = esc(g.opp.name) + (g.oppRecord ? ` <small>(${esc(g.oppRecord)})</small>` : ""); // the record belongs next to the opponent's name
+      main = `${g.home ? opp + " at Raiders" : "Raiders at " + opp} · ${esc(when(g))}`;
       links = [link("games.html#odds", "Odds"), link("games.html#injuries", "Injuries"), link("games.html#matchup", "Matchup"), link("games.html#pick", "Pick")];
       break;
     case "live":
