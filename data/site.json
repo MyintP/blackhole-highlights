@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:27:45.439Z",
+ "updated": "2026-12-09T16:22:37.390Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -513,75 +513,73 @@
   ]
  },
  "week": {
-  "week": 13,
+  "week": 14,
   "games": [
    {
-    "id": "401873096",
-    "date": "2026-12-04T01:15Z",
-    "state": "post",
-    "final": true,
-    "detail": "Final",
+    "id": "401873119",
+    "date": "2026-12-13T18:00Z",
+    "state": "pre",
+    "final": false,
+    "detail": "12/13 - 1:00 PM EST",
     "postponed": false,
     "away": {
      "id": "12",
      "abbr": "KC",
-     "score": 17,
-     "winner": true
-    },
-    "home": {
-     "id": "14",
-     "abbr": "LAR",
-     "score": 10,
+     "score": null,
      "winner": false
     },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams"
+    "home": {
+     "id": "4",
+     "abbr": "CIN",
+     "score": null,
+     "winner": false
+    },
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals"
    },
    {
-    "id": "401873101",
-    "date": "2026-12-06T18:00Z",
-    "state": "post",
-    "final": true,
-    "detail": "Final",
+    "id": "401873112",
+    "date": "2026-12-13T18:00Z",
+    "state": "pre",
+    "final": false,
+    "detail": "12/13 - 1:00 PM EST",
+    "postponed": false,
+    "away": {
+     "id": "7",
+     "abbr": "DEN",
+     "score": null,
+     "winner": false
+    },
+    "home": {
+     "id": "20",
+     "abbr": "NYJ",
+     "score": null,
+     "winner": false
+    },
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets"
+   },
+   {
+    "id": "401873118",
+    "date": "2026-12-13T21:05Z",
+    "state": "pre",
+    "final": false,
+    "detail": "12/13 - 4:05 PM EST",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 12,
+     "score": null,
      "winner": false
     },
     "home": {
-     "id": "27",
-     "abbr": "TB",
-     "score": 20,
-     "winner": true
-    },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers"
-   },
-   {
-    "id": "401873103",
-    "date": "2026-12-06T21:05Z",
-    "state": "post",
-    "final": true,
-    "detail": "Final",
-    "postponed": false,
-    "away": {
-     "id": "15",
-     "abbr": "MIA",
-     "score": 10,
+     "id": "13",
+     "abbr": "LV",
+     "score": null,
      "winner": false
     },
-    "home": {
-     "id": "7",
-     "abbr": "DEN",
-     "score": 41,
-     "winner": true
-    },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos"
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders"
    }
   ],
-  "byes": [
-   "LV"
-  ]
+  "byes": []
  },
  "standings": {
   "west": [
@@ -1036,68 +1034,104 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-09T02:27:45.439Z"
+   "at": "2026-12-09T16:22:37.390Z"
   }
  },
- "nflverseTried": "2026-12-08T16:31:38.864Z"
+ "nflverseTried": "2026-12-09T16:22:37.390Z"
 }
