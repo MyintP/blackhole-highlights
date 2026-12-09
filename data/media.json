@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-04T07:45:11.258Z",
+ "updated": "2026-12-09T02:27:45.439Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Klint Kubiak on Round 2 against the Chargers: 'A whole new game'",
+   "link": "https://www.raiders.com/audio/klint-kubiak-chargers-jim-harbaugh-nfl-week-14-2026-season",
+   "date": "2026-12-08T20:00:00.000Z",
+   "desc": "Head Coach Klint Kubiak recaps the bye week and looks ahead to facing the Los Angeles Chargers in Week 14.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Ashton Jeanty's versatility continues to add another dimension to the Raiders offense",
    "link": "https://www.raiders.com/audio/ashton-jeanty-raiders-offense-nfl-bye-week-2026-season",
@@ -77,13 +84,6 @@
    "link": "https://www.raiders.com/audio/fernando-mendoza-broncos-recap-nfl-week-11-2026-season",
    "date": "2026-11-24T01:00:00.000Z",
    "desc": "Jason Horowitz and Kirk Morrison recap the Raiders' Week 11 matchup against the Denver Broncos on Raiders Roundtable.",
-   "src": "Raiders.com"
-  },
-  {
-   "title": "Klint Kubiak Presser - 11.23.26",
-   "link": "https://www.raiders.com/audio/klint-kubiak-presser-broncos-recap-nfl-week-11-2026-season",
-   "date": "2026-11-23T19:19:11.000Z",
-   "desc": "Head Coach Klint Kubiak addresses the media to recap the Raiders' Week 11 matchup against the Denver Broncos.",
    "src": "Raiders.com"
   }
  ],
