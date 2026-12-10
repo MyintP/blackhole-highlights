@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:22:37.390Z",
+ "updated": "2026-12-10T06:10:03.413Z",
  "season": 2026,
  "team": [
   {
@@ -1283,7 +1283,7 @@
    "pos": "DT",
    "posName": "Defensive Tackle",
    "group": "Injured reserve / out",
-   "age": 23,
+   "age": 24,
    "ht": "6' 2\"",
    "wt": "320 lbs",
    "exp": 0,
@@ -1576,7 +1576,7 @@
     "cpoeRank": 37
    }
   ],
-  "fetched": "2026-12-09T16:22:37.390Z"
+  "fetched": "2026-12-10T06:10:03.413Z"
  },
  "tendencies": {
   "charted": 1,
