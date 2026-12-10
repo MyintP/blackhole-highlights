@@ -2,6 +2,105 @@
  "_help": "The Black Hole Desk: original articles. Written by AI, checked against the site's data and the linked sources, approved before publishing. body is a list of paragraphs; an item {\"h\": \"...\"} is a subheading. ai: true marks AI-written pieces (shown on the page). topics: lower-case names/subjects the piece covers; the front page shows no wire story on the same topic. Columns by named writers use section \"Column\" and their own byline.",
  "articles": [
   {
+   "id": "week-14-chargers",
+   "section": "Game Day",
+   "kicker": "Week 14 · vs LA Chargers",
+   "topics": [
+    "chargers",
+    "schedule",
+    "bowers"
+   ],
+   "headline": "The 1-11 Chargers come to Vegas. Anything but a win is a disaster.",
+   "deck": "Los Angeles has the 31st-ranked scoring offense and fired its offensive coordinator on Monday. The Raiders are 5-7, 1-4 at home, and still tenth in the AFC.",
+   "byline": "The Black Hole Desk",
+   "ai": true,
+   "date": "2026-12-10T06:05:00Z",
+   "body": [
+    "Kickoff is Sunday, 13 December, at 1:05 PM Pacific at Allegiant Stadium, on CBS. It is the first of three straight home games, and the Raiders come out of the bye 5-7, third in the AFC West and tenth in the AFC.",
+    "The Chargers are 1-11, last in the division, with a point differential of minus 131. They score 15.8 points a game, 31st in the league, and gain 307.1 yards, 28th. On Monday they fired offensive coordinator Mike McDaniel 12 games into his first season; Silver & Black Pride reports Shane Day takes over the offense on an interim basis.",
+    "The Raiders won the first meeting 26-14 in Los Angeles in Week 2. Justin Herbert threw two interceptions, the Chargers turned it over three times, and Kirk Cousins threw three touchdowns. Cousins is no longer the starter. Fernando Mendoza makes his fourth start.",
+    {
+     "h": "Three things to watch"
+    },
+    "Sacks. Mendoza has been sacked 17 times in three starts. A 1-11 opponent is the place to show the bye week fixed something. Three or fewer is the target.",
+    "The run, both ways. The Raiders run for 76.9 yards a game (31st) at 3.0 a carry (32nd). The Chargers run for 120.1 (11th), and Omarion Hampton had 94 yards on 23 carries in Week 2. The Chargers allow 26.8 points a game, 27th; the Raiders allow 28.3, 29th.",
+    "Who plays. ESPN's injury report lists Brock Bowers (ankle), Ian Thomas (ankle), cornerbacks Jermod McCoy and Darrell Luter Jr., and defensive tackles JJ Pegues, Adam Butler and Tonka Hemingway as questionable. Bowers back with Mendoza for a full game would be new. For the Chargers, running back Kimani Vidal is listed doubtful. Check Game Center for Friday's final statuses.",
+    {
+     "h": "The pick"
+    },
+    "Raiders 24, Chargers 16. The Chargers cannot score, and their play-caller has had one week. The Raiders' defense held Cleveland to 13 last time. A home loss to this team would end any talk of the seventh seed."
+   ],
+   "sources": [
+    {
+     "label": "Matchup, injuries and standings: this site's Game Center (ESPN data)",
+     "url": "https://myintp.github.io/blackhole-highlights/games.html#next"
+    },
+    {
+     "label": "ESPN recap, Week 2: Raiders 26, Chargers 14",
+     "url": "https://www.espn.com/nfl/recap?gameId=401872941"
+    },
+    {
+     "label": "Review-Journal: Chargers fire OC McDaniel 12 games into disastrous debut season",
+     "url": "https://www.reviewjournal.com/sports/raiders/chargers-fire-oc-mcdaniel-12-games-into-disastrous-debut-season-3923892/"
+    },
+    {
+     "label": "Silver & Black Pride: Rob Leonard vs. interim offensive coordinator Shane Day",
+     "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/148315/raiders-chargers-week-14-preview-rob-leonard-shane-day"
+    },
+    {
+     "label": "Raiders injury report (ESPN)",
+     "url": "https://www.espn.com/nfl/team/injuries/_/name/lv/las-vegas-raiders"
+    }
+   ]
+  },
+  {
+   "id": "mendoza-watch-4-preview",
+   "section": "Analysis",
+   "kicker": "Mendoza Watch · Start 4",
+   "topics": [
+    "mendoza",
+    "bowers"
+   ],
+   "headline": "Start 4: what to watch against the Chargers.",
+   "deck": "Seventeen sacks in three starts. The rookie gets a 1-11 team at home, coming off a bye.",
+   "byline": "The Black Hole Desk",
+   "ai": true,
+   "date": "2026-12-10T06:00:00Z",
+   "body": [
+    "Mendoza Watch tracks every start the No. 1 pick makes. After three: 46 of 81, 584 yards, four touchdowns, one interception, 17 sacks. Record 1-2.",
+    {
+     "h": "The number"
+    },
+    "Sacks. Six, five, six. One dropback in six has ended with him on the ground. The target for Sunday is three or fewer, the same target he missed in Cleveland.",
+    {
+     "h": "Home again"
+    },
+    "His only home start was the first one, Week 10 against Seattle: 17 of 29, 143 yards, no touchdowns, six sacks, a 21-13 loss. Sunday is a chance to replace that memory.",
+    {
+     "h": "Bowers"
+    },
+    "Brock Bowers (ankle) is listed questionable, with Sunday as his estimated return. Mendoza has not had him for a full game. In Cleveland, Michael Mayer filled the gap with 5 catches for 73 yards and the touchdown.",
+    {
+     "h": "The run game"
+    },
+    "The Raiders average 3.0 yards a carry, last in the league. If that does not change, defenses will keep pinning their ears back. Watch the early downs."
+   ],
+   "sources": [
+    {
+     "label": "Mendoza Watch, Start 3",
+     "url": "https://myintp.github.io/blackhole-highlights/story.html?id=mendoza-watch-3"
+    },
+    {
+     "label": "Matchup, injuries and standings: this site's Game Center (ESPN data)",
+     "url": "https://myintp.github.io/blackhole-highlights/games.html#next"
+    },
+    {
+     "label": "Raiders injury report (ESPN)",
+     "url": "https://www.espn.com/nfl/team/injuries/_/name/lv/las-vegas-raiders"
+    }
+   ]
+  },
+  {
    "id": "bye-week-five-left",
    "section": "Analysis",
    "kicker": "Bye week · 5-7",
@@ -199,7 +298,10 @@
    "id": "eleven-sacks",
    "section": "The Lead",
    "kicker": "Mendoza Watch",
-   "topics": ["mendoza", "cousins"],
+   "topics": [
+    "mendoza",
+    "cousins"
+   ],
    "headline": "Eleven sacks in two starts. Protect the investment, or ruin it.",
    "deck": "The Raiders traded Kirk Cousins to give the No. 1 pick the job. Two games in, the rookie is being hit faster than he can learn, and that is a coaching problem before it is a quarterback problem.",
    "byline": "The Black Hole Desk",
@@ -247,7 +349,9 @@
    "id": "worst-defense",
    "section": "Analysis",
    "kicker": "The Verdict",
-   "topics": ["defense"],
+   "topics": [
+    "defense"
+   ],
    "headline": "The worst scoring defense in football is the real story of this season.",
    "deck": "The Raiders allow 29.7 points a game, last of 32 teams. Seven of their last eight opponents scored 30 or more. No quarterback fixes that.",
    "byline": "The Black Hole Desk",
@@ -278,7 +382,10 @@
    "id": "week-12-cleveland",
    "section": "Game Day",
    "kicker": "Week 12 · at Cleveland",
-   "topics": ["browns", "cleveland"],
+   "topics": [
+    "browns",
+    "cleveland"
+   ],
    "headline": "Sunday night in Cleveland: the one test this defense should pass.",
    "deck": "The Browns are 6-4 and hold the AFC's sixth seed, but they score 18.8 points a game. The Raiders allow 29.7. Something gives on national television.",
    "byline": "The Black Hole Desk",
