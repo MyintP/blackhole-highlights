@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:44:11.072Z",
+ "updated": "2026-12-11T14:51:06.228Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -211,7 +211,7 @@
      "name": "Patriots",
      "location": "New England",
      "abbr": "NE",
-     "record": "7-5"
+     "record": "7-6"
     },
     "tv": "CBS",
     "state": "post",
@@ -692,25 +692,25 @@
     "us": false
    },
    {
-    "id": "17",
-    "name": "New England",
-    "w": 7,
-    "l": 5,
-    "t": 0,
-    "pct": ".583",
-    "seed": 7,
-    "diff": "+6",
-    "us": false
-   },
-   {
     "id": "5",
     "name": "Cleveland",
     "w": 7,
     "l": 5,
     "t": 0,
     "pct": ".583",
-    "seed": 8,
+    "seed": 7,
     "diff": "-18",
+    "us": false
+   },
+   {
+    "id": "17",
+    "name": "New England",
+    "w": 7,
+    "l": 6,
+    "t": 0,
+    "pct": ".538",
+    "seed": 8,
+    "diff": "+5",
     "us": false
    },
    {
@@ -899,6 +899,13 @@
     "ret": "2027-01-03"
    },
    {
+    "name": "JJ Pegues",
+    "pos": "DT",
+    "injury": "Elbow",
+    "status": "Questionable",
+    "ret": "2026-12-13"
+   },
+   {
     "name": "Maxx Crosby",
     "pos": "DE",
     "injury": "Back",
@@ -914,13 +921,6 @@
    },
    {
     "name": "Darrell Luter Jr.",
-    "pos": "CB",
-    "injury": "Knee",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Jermod McCoy",
     "pos": "CB",
     "injury": "Knee",
     "status": "Questionable",
@@ -943,30 +943,9 @@
     "ret": "2026-12-13"
    },
    {
-    "name": "Theo Wease Jr.",
-    "pos": "WR",
-    "injury": "Groin",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
     "name": "Derius Davis",
     "pos": "WR",
     "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Daiyan Henley",
-    "pos": "LB",
-    "injury": "Knee",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Travis Burke",
-    "pos": "OT",
-    "injury": "Shoulder",
     "status": "Questionable",
     "ret": "2026-12-13"
    },
@@ -980,6 +959,34 @@
    {
     "name": "David Njoku",
     "pos": "TE",
+    "injury": "Shoulder",
+    "status": "Questionable",
+    "ret": "2026-12-13"
+   },
+   {
+    "name": "Teair Tart",
+    "pos": "DT",
+    "injury": "Illness",
+    "status": "Questionable",
+    "ret": "2026-12-13"
+   },
+   {
+    "name": "Theo Wease Jr.",
+    "pos": "WR",
+    "injury": "Groin",
+    "status": "Questionable",
+    "ret": "2026-12-13"
+   },
+   {
+    "name": "Daiyan Henley",
+    "pos": "LB",
+    "injury": "Knee",
+    "status": "Questionable",
+    "ret": "2026-12-13"
+   },
+   {
+    "name": "Travis Burke",
+    "pos": "OT",
     "injury": "Shoulder",
     "status": "Questionable",
     "ret": "2026-12-13"
@@ -1041,68 +1048,104 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-10T06:44:11.072Z"
+   "at": "2026-12-11T14:51:06.228Z"
   }
  },
- "nflverseTried": "2026-12-10T06:10:03.413Z"
+ "nflverseTried": "2026-12-11T14:51:06.228Z"
 }

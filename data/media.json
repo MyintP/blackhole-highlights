@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-10T06:44:11.072Z",
+ "updated": "2026-12-11T14:51:06.228Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Andrew Janocko and Rob Leonard Presser - 12.10.26",
+   "link": "https://www.raiders.com/audio/andrew-janocko-rob-leonard-presser-nfl-week-14-2026-season",
+   "date": "2026-12-10T21:15:00.000Z",
+   "desc": "Offensive coordinator Andrew Janocko and defensive coordinator Rob Leonard address the media.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Raiders look to sweep the Chargers in Week 14 matchup",
    "link": "https://www.raiders.com/audio/preview-raiders-chargers-jim-harbaugh-nfl-week-14-2026-season",
@@ -78,20 +85,13 @@
    "date": "2026-11-25T21:00:00.000Z",
    "desc": "Head Coach Klint Kubiak and QB Fernando Mendoza address the media.",
    "src": "Raiders.com"
-  },
-  {
-   "title": "Klint Kubiak: 'We have to be at our best in the clutch'",
-   "link": "https://www.raiders.com/audio/klint-kubiak-preview-deshaun-watson-browns-nfl-week-12-2026-season",
-   "date": "2026-11-24T18:00:00.000Z",
-   "desc": "Head Coach Klint Kubiak recaps the loss to the Broncos and looks ahead to facing the Cleveland Browns in Week 12.",
-   "src": "Raiders.com"
   }
  ],
  "espn": [
   {
    "title": "Brock Bowers set to make return vs. Chargers on Sunday",
    "link": "https://www.espn.com/video/clip/_/id/50738491/brock-bowers-set-make-return-vs-chargers-sunday",
-   "date": "2026-12-10T05:19:10Z",
+   "date": "2026-12-10T15:40:14Z",
    "desc": "Ryan McFadden breaks down the news of the return of Brock Bowers and the excitement expressed from QB Fernando Mendoza.",
    "src": "ESPN"
   },

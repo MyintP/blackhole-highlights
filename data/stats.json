@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:10:03.413Z",
+ "updated": "2026-12-11T14:51:06.228Z",
  "season": 2026,
  "team": [
   {
@@ -49,7 +49,7 @@
    "label": "Passer rating",
    "value": "95.8",
    "v": 95.8,
-   "rank": "11th"
+   "rank": "10th"
   },
   {
    "key": "thirdDownConvPct",
@@ -1488,9 +1488,9 @@
   }
  ],
  "advanced": {
-  "throughWeek": 13,
+  "throughWeek": 14,
   "teams": 32,
-  "qualifiedQbs": 39,
+  "qualifiedQbs": 40,
   "minDropbacks": 100,
   "metrics": [
    {
@@ -1500,7 +1500,7 @@
     "higher": true,
     "v": 0.001,
     "rank": 20,
-    "nfl": 0.018
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1509,7 +1509,7 @@
     "higher": true,
     "v": 0.427,
     "rank": 21,
-    "nfl": 0.446
+    "nfl": 0.445
    },
    {
     "key": "pass",
@@ -1518,7 +1518,7 @@
     "higher": true,
     "v": 0.088,
     "rank": 15,
-    "nfl": 0.059
+    "nfl": 0.058
    },
    {
     "key": "rush",
@@ -1527,7 +1527,7 @@
     "higher": true,
     "v": -0.149,
     "rank": 31,
-    "nfl": -0.047
+    "nfl": -0.048
    },
    {
     "key": "epa",
@@ -1536,7 +1536,7 @@
     "higher": false,
     "v": 0.079,
     "rank": 29,
-    "nfl": 0.018
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1545,7 +1545,7 @@
     "higher": false,
     "v": 0.499,
     "rank": 32,
-    "nfl": 0.446
+    "nfl": 0.445
    },
    {
     "key": "pass",
@@ -1554,7 +1554,7 @@
     "higher": false,
     "v": 0.156,
     "rank": 28,
-    "nfl": 0.059
+    "nfl": 0.058
    },
    {
     "key": "rush",
@@ -1563,7 +1563,7 @@
     "higher": false,
     "v": -0.026,
     "rank": 25,
-    "nfl": -0.047
+    "nfl": -0.048
    }
   ],
   "passers": [
@@ -1573,13 +1573,13 @@
     "epa": -0.057,
     "epaRank": 29,
     "cpoe": -6.4,
-    "cpoeRank": 37
+    "cpoeRank": 38
    }
   ],
-  "fetched": "2026-12-10T06:10:03.413Z"
+  "fetched": "2026-12-11T14:51:06.228Z"
  },
  "tendencies": {
-  "charted": 1,
+  "charted": 0.995,
   "rows": [
    {
     "key": "passRate",
@@ -1660,7 +1660,7 @@
     "fmt": "num",
     "v": 7.9,
     "rank": 13,
-    "nfl": 7.927
+    "nfl": 7.924
    },
    {
     "key": "blitz",
