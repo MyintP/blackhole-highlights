@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:51:06.228Z",
+ "updated": "2026-12-12T07:35:37.514Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -885,6 +885,20 @@
   "gameId": "401873118",
   "us": [
    {
+    "name": "JJ Pegues",
+    "pos": "DT",
+    "injury": "Elbow",
+    "status": "Out",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Darrell Luter Jr.",
+    "pos": "CB",
+    "injury": "Hamstring",
+    "status": "Out",
+    "ret": "2026-12-20"
+   },
+   {
     "name": "Jackson Powers-Johnson",
     "pos": "G",
     "injury": "Achilles",
@@ -899,35 +913,28 @@
     "ret": "2027-01-03"
    },
    {
-    "name": "JJ Pegues",
-    "pos": "DT",
-    "injury": "Elbow",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Maxx Crosby",
-    "pos": "DE",
-    "injury": "Back",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
     "name": "Brock Bowers",
     "pos": "TE",
     "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-13"
-   },
-   {
-    "name": "Darrell Luter Jr.",
-    "pos": "CB",
-    "injury": "Knee",
-    "status": "Questionable",
-    "ret": "2026-12-13"
    }
   ],
   "them": [
+   {
+    "name": "Daiyan Henley",
+    "pos": "LB",
+    "injury": "Knee",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "injury": "Knee - MCL",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
    {
     "name": "Brenen Thompson",
     "pos": "WR",
@@ -936,16 +943,9 @@
     "ret": "2027-01-03"
    },
    {
-    "name": "Kimani Vidal",
-    "pos": "RB",
-    "injury": "Knee - MCL",
-    "status": "Doubtful",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Derius Davis",
+    "name": "Theo Wease Jr.",
     "pos": "WR",
-    "injury": "Concussion",
+    "injury": "Groin",
     "status": "Questionable",
     "ret": "2026-12-13"
    },
@@ -957,51 +957,9 @@
     "ret": "2026-12-13"
    },
    {
-    "name": "David Njoku",
-    "pos": "TE",
-    "injury": "Shoulder",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Teair Tart",
-    "pos": "DT",
-    "injury": "Illness",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Theo Wease Jr.",
-    "pos": "WR",
-    "injury": "Groin",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Daiyan Henley",
-    "pos": "LB",
-    "injury": "Knee",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
     "name": "Travis Burke",
     "pos": "OT",
     "injury": "Shoulder",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Logan Taylor",
-    "pos": "G",
-    "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Bud Dupree",
-    "pos": "LB",
-    "injury": "Illness",
     "status": "Questionable",
     "ret": "2026-12-13"
    }
@@ -1048,104 +1006,105 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse play-by-play": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse charting": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse player stats": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse PFR def": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse PFR rec": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse PFR rush": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse PFR pass": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse snap counts": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "nflverse player profiles": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   },
   "videos": {
-   "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "ok": false,
+   "at": "2026-12-12T07:35:37.514Z",
+   "error": "503 https://www.youtube.com/feeds/videos.xml?…"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-11T14:51:06.228Z"
+   "at": "2026-12-12T07:35:37.514Z"
   }
  },
- "nflverseTried": "2026-12-11T14:51:06.228Z"
+ "nflverseTried": "2026-12-12T07:35:37.514Z"
 }

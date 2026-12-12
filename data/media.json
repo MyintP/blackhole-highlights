@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-11T14:51:06.228Z",
+ "updated": "2026-12-12T07:35:37.514Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Jack Bech: 'Everyone knows what is at stake'",
+   "link": "https://www.raiders.com/audio/jack-bech-chargers-nfl-week-14-2026-season",
+   "date": "2026-12-12T01:00:00.000Z",
+   "desc": "Coming off the bye week, wide receiver Jack Bech joins Paul Gutierrez to discuss the Raiders' upcoming matchup against the Chargers, his connection with quarterback Fernando Mendoza and more.",
+   "src": "Raiders.com"
+  },
+  {
+   "title": "Klint Kubiak and Joe DeCamillis Presser - 12.11.26",
+   "link": "https://www.raiders.com/audio/klint-kubiak-joe-decamillis-presser-nfl-week-14-2026-season",
+   "date": "2026-12-11T21:51:41.000Z",
+   "desc": "Head Coach Klint Kubiak and special teams coordinator Joe DeCamillis address the media.",
+   "src": "Raiders.com"
+  },
+  {
+   "title": "Maxx Crosby on attacking the final five games of the 2026 NFL Season",
+   "link": "https://www.raiders.com/audio/maxx-crosby-jordan-schultz-bryant-mcfadden-nfl-week-14-chargers-2026-season",
+   "date": "2026-12-11T19:00:00.000Z",
+   "desc": "Bryant McFadden and Jordan Schultz preview the Raiders' upcoming Week 14 matchup against the Los Angeles Chargers. Then defensive end Maxx Crosby discusses his mentality going into the final stretch of games.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Andrew Janocko and Rob Leonard Presser - 12.10.26",
    "link": "https://www.raiders.com/audio/andrew-janocko-rob-leonard-presser-nfl-week-14-2026-season",
@@ -63,27 +84,6 @@
    "link": "https://www.raiders.com/audio/klint-kubiak-joe-decamillis-presser-browns-nfl-week-12-2026-season",
    "date": "2026-11-27T20:30:00.000Z",
    "desc": "Head Coach Klint Kubiak and special teams coordinator Joe DeCamillis address the media.",
-   "src": "Raiders.com"
-  },
-  {
-   "title": "Jeremy Chinn on providing veteran leadership and preparing for SNF in Cleveland",
-   "link": "https://www.raiders.com/audio/jeremy-chinn-browns-nfl-week-12-2026-season-andrew-siciliano-james-jones",
-   "date": "2026-11-27T18:00:00.000Z",
-   "desc": "Andrew Siciliano and James Jones preview the Raiders' upcoming Week 12 matchup against the Cleveland Browns. Then safety Jeremy Chinn discusses being a source of veteran leadership for a young Raiders team and preparing ",
-   "src": "Raiders.com"
-  },
-  {
-   "title": "Andrew Janocko and Rob Leonard Presser - 11.26.26",
-   "link": "https://www.raiders.com/audio/andrew-janocko-rob-leonard-presser-nfl-week-12-2026",
-   "date": "2026-11-26T22:27:43.000Z",
-   "desc": "Offensive coordinator Andrew Janocko and defensive coordinator Rob Leonard address the media.",
-   "src": "Raiders.com"
-  },
-  {
-   "title": "Klint Kubiak and Fernando Mendoza Presser - 11.25.26",
-   "link": "https://www.raiders.com/audio/klint-kubiak-fernando-mendoza-presser-browns-nfl-week-12-2026-season",
-   "date": "2026-11-25T21:00:00.000Z",
-   "desc": "Head Coach Klint Kubiak and QB Fernando Mendoza address the media.",
    "src": "Raiders.com"
   }
  ],
