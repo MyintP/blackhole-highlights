@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:57:21.782Z",
+ "updated": "2026-12-13T20:06:24.208Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -520,7 +520,7 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "7:53 - 3rd",
+    "detail": "2:22 - 3rd",
     "postponed": false,
     "away": {
      "id": "12",
@@ -531,7 +531,7 @@
     "home": {
      "id": "4",
      "abbr": "CIN",
-     "score": 13,
+     "score": 20,
      "winner": false
     },
     "link": null
@@ -541,7 +541,7 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "10:43 - 3rd",
+    "detail": "8:48 - 3rd",
     "postponed": false,
     "away": {
      "id": "7",
@@ -552,7 +552,7 @@
     "home": {
      "id": "20",
      "abbr": "NYJ",
-     "score": 9,
+     "score": 12,
      "winner": false
     },
     "link": null
@@ -968,21 +968,21 @@
     "pos": "RB",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": null
+    "ret": "2026-12-17"
    },
    {
     "name": "Bud Dupree",
     "pos": "LB",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": null
+    "ret": "2026-12-17"
    },
    {
     "name": "Alex Harkey",
     "pos": "G",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": null
+    "ret": "2026-12-17"
    },
    {
     "name": "Daiyan Henley",
@@ -1041,67 +1041,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T19:57:21.782Z"
+   "at": "2026-12-13T20:06:24.208Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
