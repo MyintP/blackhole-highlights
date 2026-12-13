@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:11:39.493Z",
+ "updated": "2026-12-13T18:21:58.338Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -516,11 +516,32 @@
   "week": 14,
   "games": [
    {
+    "id": "401873119",
+    "date": "2026-12-13T18:00Z",
+    "state": "in",
+    "final": false,
+    "detail": "6:19 - 1st",
+    "postponed": false,
+    "away": {
+     "id": "12",
+     "abbr": "KC",
+     "score": 3,
+     "winner": false
+    },
+    "home": {
+     "id": "4",
+     "abbr": "CIN",
+     "score": 3,
+     "winner": false
+    },
+    "link": null
+   },
+   {
     "id": "401873112",
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "11:37 - 1st",
+    "detail": "8:40 - 1st",
     "postponed": false,
     "away": {
      "id": "7",
@@ -532,27 +553,6 @@
      "id": "20",
      "abbr": "NYJ",
      "score": 0,
-     "winner": false
-    },
-    "link": null
-   },
-   {
-    "id": "401873119",
-    "date": "2026-12-13T18:00Z",
-    "state": "in",
-    "final": false,
-    "detail": "10:21 - 1st",
-    "postponed": false,
-    "away": {
-     "id": "12",
-     "abbr": "KC",
-     "score": 0,
-     "winner": false
-    },
-    "home": {
-     "id": "4",
-     "abbr": "CIN",
-     "score": 3,
      "winner": false
     },
     "link": null
@@ -999,67 +999,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T18:11:39.493Z"
+   "at": "2026-12-13T18:21:58.338Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
