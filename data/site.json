@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:06:24.208Z",
+ "updated": "2026-12-13T20:16:47.915Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -520,12 +520,12 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "2:22 - 3rd",
+    "detail": "0:14 - 3rd",
     "postponed": false,
     "away": {
      "id": "12",
      "abbr": "KC",
-     "score": 13,
+     "score": 20,
      "winner": false
     },
     "home": {
@@ -541,7 +541,7 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "8:48 - 3rd",
+    "detail": "5:03 - 3rd",
     "postponed": false,
     "away": {
      "id": "7",
@@ -943,6 +943,20 @@
   ],
   "them": [
    {
+    "name": "Bud Dupree",
+    "pos": "LB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
+    "name": "Jaleel McLaughlin",
+    "pos": "RB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
     "name": "Jake Browning",
     "pos": "QB",
     "injury": "Coach's Decision",
@@ -960,20 +974,6 @@
     "name": "Kimani Vidal",
     "pos": "RB",
     "injury": "Knee - MCL",
-    "status": "Out",
-    "ret": "2026-12-17"
-   },
-   {
-    "name": "Jaleel McLaughlin",
-    "pos": "RB",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-17"
-   },
-   {
-    "name": "Bud Dupree",
-    "pos": "LB",
-    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2026-12-17"
    },
@@ -1041,67 +1041,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T20:06:24.208Z"
+   "at": "2026-12-13T20:16:47.915Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
