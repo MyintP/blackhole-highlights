@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:08:30.007Z",
+ "updated": "2026-12-13T21:18:51.216Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -19,11 +19,11 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "15:00 - 1st",
+  "detail": "8:45 - 1st",
   "postponed": false,
   "score": {
    "us": 0,
-   "them": 0
+   "them": 7
   },
   "win": null,
   "tie": false,
@@ -114,7 +114,7 @@
      "name": "Dolphins",
      "location": "Miami",
      "abbr": "MIA",
-     "record": "1-11"
+     "record": "1-12"
     },
     "tv": "Fox",
     "state": "post",
@@ -164,7 +164,7 @@
      "name": "Saints",
      "location": "New Orleans",
      "abbr": "NO",
-     "record": "3-9"
+     "record": "3-10"
     },
     "tv": "CBS",
     "state": "post",
@@ -189,7 +189,7 @@
      "name": "Chiefs",
      "location": "Kansas City",
      "abbr": "KC",
-     "record": "9-3"
+     "record": "9-4"
     },
     "tv": "CBS",
     "state": "post",
@@ -419,11 +419,11 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "15:00 - 1st",
+    "detail": "8:45 - 1st",
     "postponed": false,
     "score": {
      "us": 0,
-     "them": 0
+     "them": 7
     },
     "win": null,
     "tie": false
@@ -505,7 +505,7 @@
      "name": "Chiefs",
      "location": "Kansas City",
      "abbr": "KC",
-     "record": "9-3"
+     "record": "9-4"
     },
     "tv": null,
     "state": "pre",
@@ -524,9 +524,9 @@
    {
     "id": "401873119",
     "date": "2026-12-13T18:00Z",
-    "state": "in",
-    "final": false,
-    "detail": "0:11 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "12",
@@ -537,17 +537,17 @@
     "home": {
      "id": "4",
      "abbr": "CIN",
-     "score": 23,
-     "winner": false
+     "score": 30,
+     "winner": true
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals"
    },
    {
     "id": "401873112",
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "1:55 - 4th",
+    "detail": "0:37 - 4th",
     "postponed": false,
     "away": {
      "id": "7",
@@ -558,7 +558,7 @@
     "home": {
      "id": "20",
      "abbr": "NYJ",
-     "score": 15,
+     "score": 22,
      "winner": false
     },
     "link": null
@@ -568,12 +568,12 @@
     "date": "2026-12-13T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "14:39 - 1st",
+    "detail": "8:45 - 1st",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 0,
+     "score": 7,
      "winner": false
     },
     "home": {
@@ -603,10 +603,10 @@
     "id": "12",
     "name": "Kansas City",
     "w": 9,
-    "l": 3,
+    "l": 4,
     "t": 0,
-    "pct": ".750",
-    "diff": "+112",
+    "pct": ".692",
+    "diff": "+102",
     "us": false
    },
    {
@@ -654,14 +654,36 @@
     "us": false
    },
    {
+    "id": "4",
+    "name": "Cincinnati",
+    "w": 9,
+    "l": 4,
+    "t": 0,
+    "pct": ".692",
+    "seed": 3,
+    "diff": "+86",
+    "us": false
+   },
+   {
     "id": "30",
     "name": "Jacksonville",
     "w": 8,
     "l": 4,
     "t": 0,
     "pct": ".667",
-    "seed": 3,
+    "seed": 4,
     "diff": "+119",
+    "us": false
+   },
+   {
+    "id": "12",
+    "name": "Kansas City",
+    "w": 9,
+    "l": 4,
+    "t": 0,
+    "pct": ".692",
+    "seed": 5,
+    "diff": "+102",
     "us": false
    },
    {
@@ -671,30 +693,8 @@
     "l": 4,
     "t": 0,
     "pct": ".667",
-    "seed": 4,
-    "diff": "+38",
-    "us": false
-   },
-   {
-    "id": "12",
-    "name": "Kansas City",
-    "w": 9,
-    "l": 3,
-    "t": 0,
-    "pct": ".750",
-    "seed": 5,
-    "diff": "+112",
-    "us": false
-   },
-   {
-    "id": "4",
-    "name": "Cincinnati",
-    "w": 8,
-    "l": 4,
-    "t": 0,
-    "pct": ".667",
     "seed": 6,
-    "diff": "+76",
+    "diff": "+38",
     "us": false
    },
    {
@@ -720,26 +720,26 @@
     "us": false
    },
    {
-    "id": "34",
-    "name": "Houston",
-    "w": 5,
-    "l": 7,
-    "t": 0,
-    "pct": ".417",
-    "seed": 9,
-    "diff": "+37",
-    "us": false
-   },
-   {
     "id": "13",
     "name": "Las Vegas",
     "w": 5,
     "l": 7,
     "t": 0,
     "pct": ".417",
-    "seed": 10,
+    "seed": 9,
     "diff": "-49",
     "us": true
+   },
+   {
+    "id": "34",
+    "name": "Houston",
+    "w": 5,
+    "l": 8,
+    "t": 0,
+    "pct": ".385",
+    "seed": 10,
+    "diff": "+34",
+    "us": false
    },
    {
     "id": "20",
@@ -800,11 +800,11 @@
     "id": "15",
     "name": "Miami",
     "w": 1,
-    "l": 11,
+    "l": 12,
     "t": 0,
-    "pct": ".083",
+    "pct": ".077",
     "seed": 16,
-    "diff": "-135",
+    "diff": "-141",
     "us": false
    }
   ]
@@ -869,7 +869,7 @@
     },
     "them": {
      "v": 26.75,
-     "rank": "28th"
+     "rank": "26th"
     },
     "higher": false
    }
@@ -998,76 +998,76 @@
  "leaders": [
   {
    "cat": "Tackles",
-   "name": "Isaiah Pola-Mao",
-   "value": "1",
+   "name": "Jeremy Chinn",
+   "value": "5",
    "unit": "TOT",
-   "line": "1 SOLO"
+   "line": "3 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T21:08:30.007Z"
+   "at": "2026-12-13T21:18:51.216Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
