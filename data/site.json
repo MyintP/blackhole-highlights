@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:44:39.599Z",
+ "updated": "2026-12-13T19:55:00.344Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -520,12 +520,12 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "14:22 - 3rd",
+    "detail": "8:19 - 3rd",
     "postponed": false,
     "away": {
      "id": "12",
      "abbr": "KC",
-     "score": 6,
+     "score": 13,
      "winner": false
     },
     "home": {
@@ -541,7 +541,7 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "Halftime",
+    "detail": "11:21 - 3rd",
     "postponed": false,
     "away": {
      "id": "7",
@@ -885,11 +885,25 @@
   "gameId": "401873118",
   "us": [
    {
-    "name": "JJ Pegues",
-    "pos": "DT",
-    "injury": "Elbow",
+    "name": "Carter Runyon",
+    "pos": "TE",
+    "injury": "Coach's Decision",
     "status": "Out",
-    "ret": "2026-12-20"
+    "ret": null
+   },
+   {
+    "name": "Dont'e Thornton Jr.",
+    "pos": "WR",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": null
+   },
+   {
+    "name": "Dalton Johnson",
+    "pos": "S",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": null
    },
    {
     "name": "Darrell Luter Jr.",
@@ -899,28 +913,70 @@
     "ret": "2026-12-20"
    },
    {
+    "name": "JJ Pegues",
+    "pos": "DT",
+    "injury": "Elbow",
+    "status": "Out",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Malik Benson",
+    "pos": "WR",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Thomas Booker IV",
+    "pos": "DT",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-20"
+   },
+   {
     "name": "Jackson Powers-Johnson",
     "pos": "G",
     "injury": "Achilles",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
-   },
-   {
-    "name": "Tim Keenan III",
-    "pos": "DT",
-    "injury": "Knee",
-    "status": "Injured Reserve",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Brock Bowers",
-    "pos": "TE",
-    "injury": "Ankle",
-    "status": "Questionable",
-    "ret": "2026-12-13"
    }
   ],
   "them": [
+   {
+    "name": "Kimani Vidal",
+    "pos": "RB",
+    "injury": "Knee - MCL",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
+    "name": "Jaleel McLaughlin",
+    "pos": "RB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
+    "name": "Bud Dupree",
+    "pos": "LB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
+    "name": "Alex Harkey",
+    "pos": "G",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": null
+   },
+   {
+    "name": "Tre' Harris",
+    "pos": "WR",
+    "injury": "Back",
+    "status": "Out",
+    "ret": "2026-12-13"
+   },
    {
     "name": "Daiyan Henley",
     "pos": "LB",
@@ -929,9 +985,9 @@
     "ret": "2026-12-17"
    },
    {
-    "name": "Kimani Vidal",
-    "pos": "RB",
-    "injury": "Knee - MCL",
+    "name": "Jake Browning",
+    "pos": "QB",
+    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2026-12-17"
    },
@@ -941,20 +997,6 @@
     "injury": "Hamstring",
     "status": "Injured Reserve",
     "ret": "2027-01-03"
-   },
-   {
-    "name": "Tre' Harris",
-    "pos": "WR",
-    "injury": "Back",
-    "status": "Questionable",
-    "ret": "2026-12-13"
-   },
-   {
-    "name": "Travis Burke",
-    "pos": "OT",
-    "injury": "Shoulder",
-    "status": "Questionable",
-    "ret": "2026-12-13"
    }
   ],
   "opp": "Chargers"
@@ -999,67 +1041,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T19:44:39.599Z"
+   "at": "2026-12-13T19:55:00.344Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
