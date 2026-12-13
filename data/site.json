@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:55:00.344Z",
+ "updated": "2026-12-13T19:57:21.782Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -520,7 +520,7 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "8:19 - 3rd",
+    "detail": "7:53 - 3rd",
     "postponed": false,
     "away": {
      "id": "12",
@@ -541,7 +541,7 @@
     "date": "2026-12-13T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "11:21 - 3rd",
+    "detail": "10:43 - 3rd",
     "postponed": false,
     "away": {
      "id": "7",
@@ -889,21 +889,21 @@
     "pos": "TE",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": null
+    "ret": "2026-12-20"
    },
    {
     "name": "Dont'e Thornton Jr.",
     "pos": "WR",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": null
+    "ret": "2026-12-20"
    },
    {
     "name": "Dalton Johnson",
     "pos": "S",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": null
+    "ret": "2026-12-20"
    },
    {
     "name": "Darrell Luter Jr.",
@@ -943,6 +943,20 @@
   ],
   "them": [
    {
+    "name": "Jake Browning",
+    "pos": "QB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
+    "name": "Tre' Harris",
+    "pos": "WR",
+    "injury": "Back",
+    "status": "Out",
+    "ret": "2026-12-17"
+   },
+   {
     "name": "Kimani Vidal",
     "pos": "RB",
     "injury": "Knee - MCL",
@@ -954,14 +968,14 @@
     "pos": "RB",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": "2026-12-17"
+    "ret": null
    },
    {
     "name": "Bud Dupree",
     "pos": "LB",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": "2026-12-17"
+    "ret": null
    },
    {
     "name": "Alex Harkey",
@@ -971,23 +985,9 @@
     "ret": null
    },
    {
-    "name": "Tre' Harris",
-    "pos": "WR",
-    "injury": "Back",
-    "status": "Out",
-    "ret": "2026-12-13"
-   },
-   {
     "name": "Daiyan Henley",
     "pos": "LB",
     "injury": "Knee",
-    "status": "Out",
-    "ret": "2026-12-17"
-   },
-   {
-    "name": "Jake Browning",
-    "pos": "QB",
-    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2026-12-17"
    },
@@ -1041,67 +1041,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T19:55:00.344Z"
+   "at": "2026-12-13T19:57:21.782Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
