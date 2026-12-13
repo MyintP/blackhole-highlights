@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:43:35.027Z",
+ "updated": "2026-12-13T23:53:55.321Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -19,11 +19,11 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "5:36 - 4th",
+  "detail": "4:01 - 4th",
   "postponed": false,
   "score": {
    "us": 12,
-   "them": 27
+   "them": 34
   },
   "win": null,
   "tie": false,
@@ -419,11 +419,11 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "5:36 - 4th",
+    "detail": "4:01 - 4th",
     "postponed": false,
     "score": {
      "us": 12,
-     "them": 27
+     "them": 34
     },
     "win": null,
     "tie": false
@@ -568,12 +568,12 @@
     "date": "2026-12-13T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "5:36 - 4th",
+    "detail": "3:32 - 4th",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 27,
+     "score": 34,
      "winner": false
     },
     "home": {
@@ -933,6 +933,13 @@
     "injury": "Achilles",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
+   },
+   {
+    "name": "Spencer Burford",
+    "pos": "G",
+    "injury": "Head",
+    "status": "Questionable",
+    "ret": "2026-12-13"
    }
   ],
   "them": [
@@ -1006,9 +1013,9 @@
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "46",
+   "value": "54",
    "unit": "YDS",
-   "line": "15 CAR"
+   "line": "16 CAR"
   },
   {
    "cat": "Receiving Yards",
@@ -1035,67 +1042,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T23:43:35.027Z"
+   "at": "2026-12-13T23:53:55.321Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
