@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:00:05.290Z",
+ "updated": "2026-12-13T22:10:21.728Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -19,11 +19,11 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "9:48 - 2nd",
+  "detail": "7:10 - 2nd",
   "postponed": false,
   "score": {
    "us": 6,
-   "them": 14
+   "them": 21
   },
   "win": null,
   "tie": false,
@@ -419,11 +419,11 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "9:48 - 2nd",
+    "detail": "7:10 - 2nd",
     "postponed": false,
     "score": {
      "us": 6,
-     "them": 14
+     "them": 21
     },
     "win": null,
     "tie": false
@@ -568,12 +568,12 @@
     "date": "2026-12-13T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "9:48 - 2nd",
+    "detail": "7:10 - 2nd",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 14,
+     "score": 21,
      "winner": false
     },
     "home": {
@@ -999,9 +999,9 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "36",
+   "value": "37",
    "unit": "YDS",
-   "line": "3/10"
+   "line": "4/11"
   },
   {
    "cat": "Rushing Yards",
@@ -1020,75 +1020,75 @@
   {
    "cat": "Tackles",
    "name": "Jeremy Chinn",
-   "value": "6",
+   "value": "5",
    "unit": "TOT",
-   "line": "4 SOLO"
+   "line": "3 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T22:00:05.290Z"
+   "at": "2026-12-13T22:10:21.728Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
