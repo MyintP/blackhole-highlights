@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:49:48.355Z",
+ "updated": "2026-12-13T22:00:05.290Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -19,7 +19,7 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "13:07 - 2nd",
+  "detail": "9:48 - 2nd",
   "postponed": false,
   "score": {
    "us": 6,
@@ -419,7 +419,7 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "13:07 - 2nd",
+    "detail": "9:48 - 2nd",
     "postponed": false,
     "score": {
      "us": 6,
@@ -568,7 +568,7 @@
     "date": "2026-12-13T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "13:07 - 2nd",
+    "detail": "9:48 - 2nd",
     "postponed": false,
     "away": {
      "id": "24",
@@ -1020,75 +1020,75 @@
   {
    "cat": "Tackles",
    "name": "Jeremy Chinn",
-   "value": "5",
+   "value": "6",
    "unit": "TOT",
-   "line": "3 SOLO"
+   "line": "4 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T21:49:48.355Z"
+   "at": "2026-12-13T22:00:05.290Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
