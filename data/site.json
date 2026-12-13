@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:29:11.580Z",
+ "updated": "2026-12-13T21:39:30.593Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -19,11 +19,11 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "3:30 - 1st",
+  "detail": "0:56 - 1st",
   "postponed": false,
   "score": {
    "us": 3,
-   "them": 7
+   "them": 14
   },
   "win": null,
   "tie": false,
@@ -419,11 +419,11 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "3:30 - 1st",
+    "detail": "0:56 - 1st",
     "postponed": false,
     "score": {
      "us": 3,
-     "them": 7
+     "them": 14
     },
     "win": null,
     "tie": false
@@ -522,27 +522,6 @@
   "week": 14,
   "games": [
    {
-    "id": "401873112",
-    "date": "2026-12-13T18:00Z",
-    "state": "post",
-    "final": true,
-    "detail": "Final",
-    "postponed": false,
-    "away": {
-     "id": "7",
-     "abbr": "DEN",
-     "score": 24,
-     "winner": true
-    },
-    "home": {
-     "id": "20",
-     "abbr": "NYJ",
-     "score": 22,
-     "winner": false
-    },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets"
-   },
-   {
     "id": "401873119",
     "date": "2026-12-13T18:00Z",
     "state": "post",
@@ -564,16 +543,37 @@
     "link": "https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals"
    },
    {
+    "id": "401873112",
+    "date": "2026-12-13T18:00Z",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
+    "postponed": false,
+    "away": {
+     "id": "7",
+     "abbr": "DEN",
+     "score": 24,
+     "winner": true
+    },
+    "home": {
+     "id": "20",
+     "abbr": "NYJ",
+     "score": 22,
+     "winner": false
+    },
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873112/broncos-jets"
+   },
+   {
     "id": "401873118",
     "date": "2026-12-13T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "3:30 - 1st",
+    "detail": "0:56 - 1st",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 7,
+     "score": 14,
      "winner": false
     },
     "home": {
@@ -999,9 +999,9 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "26",
+   "value": "36",
    "unit": "YDS",
-   "line": "2/3"
+   "line": "3/7"
   },
   {
    "cat": "Rushing Yards",
@@ -1028,67 +1028,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T21:29:11.580Z"
+   "at": "2026-12-13T21:39:30.593Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
