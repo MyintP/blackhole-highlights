@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:53:55.321Z",
+ "updated": "2026-12-14T00:04:16.496Z",
  "season": 2026,
  "record": "5-7",
  "divisionPlace": "3rd in AFC West",
@@ -19,11 +19,11 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "4:01 - 4th",
+  "detail": "2:00 - 4th",
   "postponed": false,
   "score": {
-   "us": 12,
-   "them": 34
+   "us": 18,
+   "them": 41
   },
   "win": null,
   "tie": false,
@@ -419,11 +419,11 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "4:01 - 4th",
+    "detail": "2:00 - 4th",
     "postponed": false,
     "score": {
-     "us": 12,
-     "them": 34
+     "us": 18,
+     "them": 41
     },
     "win": null,
     "tie": false
@@ -568,18 +568,18 @@
     "date": "2026-12-13T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "3:32 - 4th",
+    "detail": "2:00 - 4th",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 34,
+     "score": 41,
      "winner": false
     },
     "home": {
      "id": "13",
      "abbr": "LV",
-     "score": 12,
+     "score": 18,
      "winner": false
     },
     "link": null
@@ -1019,10 +1019,10 @@
   },
   {
    "cat": "Receiving Yards",
-   "name": "Brock Bowers",
-   "value": "55",
+   "name": "Tre Tucker",
+   "value": "87",
    "unit": "YDS",
-   "line": "3 REC"
+   "line": "5 REC, 1 TD"
   },
   {
    "cat": "Sacks",
@@ -1042,67 +1042,67 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-13T23:53:55.321Z"
+   "at": "2026-12-14T00:04:16.496Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
