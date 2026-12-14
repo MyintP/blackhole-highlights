@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:54:09.630Z",
+ "updated": "2026-12-14T00:14:36.390Z",
  "games": {
   "401872928": {
    "id": "401872928",
@@ -1856,6 +1856,159 @@
     "desc": "— Fernando Mendoza got his first victory as an NFL quarterback Sunday night with plenty of support from his Las Vegas teammates."
    },
    "attendance": 64675
+  },
+  "401873118": {
+   "id": "401873118",
+   "week": 14,
+   "date": "2026-12-13T21:05Z",
+   "home": true,
+   "opp": {
+    "id": "24",
+    "name": "Chargers",
+    "location": "Los Angeles",
+    "abbr": "LAC",
+    "record": "2-11"
+   },
+   "score": {
+    "us": 18,
+    "them": 41
+   },
+   "win": false,
+   "tie": false,
+   "lines": {
+    "us": [
+     3,
+     3,
+     6,
+     6
+    ],
+    "them": [
+     14,
+     7,
+     0,
+     20
+    ]
+   },
+   "box": [
+    {
+     "key": "totalYards",
+     "us": "400",
+     "them": "368"
+    },
+    {
+     "key": "netPassingYards",
+     "us": "267",
+     "them": "259"
+    },
+    {
+     "key": "rushingYards",
+     "us": "133",
+     "them": "109"
+    },
+    {
+     "key": "firstDowns",
+     "us": "25",
+     "them": "20"
+    },
+    {
+     "key": "thirdDownEff",
+     "us": "8-19",
+     "them": "10-13"
+    },
+    {
+     "key": "turnovers",
+     "us": "0",
+     "them": "1"
+    },
+    {
+     "key": "totalPenaltiesYards",
+     "us": "6-40",
+     "them": "8-50"
+    },
+    {
+     "key": "possessionTime",
+     "us": "32:25",
+     "them": "27:35"
+    }
+   ],
+   "leaders": {
+    "us": [
+     {
+      "cat": "Passing Yards",
+      "name": "Fernando Mendoza",
+      "value": "211",
+      "unit": "YDS",
+      "line": "17/33"
+     },
+     {
+      "cat": "Rushing Yards",
+      "name": "Mike Washington Jr.",
+      "value": "58",
+      "unit": "YDS",
+      "line": "8 CAR"
+     },
+     {
+      "cat": "Receiving Yards",
+      "name": "Tre Tucker",
+      "value": "87",
+      "unit": "YDS",
+      "line": "5 REC, 1 TD"
+     },
+     {
+      "cat": "Sacks",
+      "name": "Kwity Paye",
+      "value": "1",
+      "unit": "SACKS",
+      "line": "1"
+     },
+     {
+      "cat": "Tackles",
+      "name": "Nakobe Dean",
+      "value": "10",
+      "unit": "TOT",
+      "line": "8 SOLO"
+     }
+    ],
+    "them": [
+     {
+      "cat": "Passing Yards",
+      "name": "Justin Herbert",
+      "value": "272",
+      "unit": "YDS",
+      "line": "18/26, 3 TD, 1 INT"
+     },
+     {
+      "cat": "Rushing Yards",
+      "name": "Justin Herbert",
+      "value": "57",
+      "unit": "YDS",
+      "line": "9 CAR, 1 TD"
+     },
+     {
+      "cat": "Receiving Yards",
+      "name": "Quentin Johnston",
+      "value": "136",
+      "unit": "YDS",
+      "line": "5 REC, 1 TD"
+     },
+     {
+      "cat": "Sacks",
+      "name": "Khalil Mack",
+      "value": "2",
+      "unit": "SACKS",
+      "line": "2"
+     },
+     {
+      "cat": "Tackles",
+      "name": "Del'Shawn Phillips",
+      "value": "7",
+      "unit": "TOT",
+      "line": "6 SOLO"
+     }
+    ]
+   },
+   "recap": null,
+   "attendance": 62411
   }
  }
 }

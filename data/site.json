@@ -1,9 +1,36 @@
 {
- "updated": "2026-12-14T00:04:16.496Z",
+ "updated": "2026-12-14T00:14:36.390Z",
  "season": 2026,
- "record": "5-7",
+ "record": "5-8",
  "divisionPlace": "3rd in AFC West",
  "next": {
+  "id": "401873137",
+  "week": 15,
+  "date": "2026-12-20T21:25Z",
+  "timeTBD": false,
+  "home": true,
+  "opp": {
+   "id": "7",
+   "name": "Broncos",
+   "location": "Denver",
+   "abbr": "DEN",
+   "record": "10-3"
+  },
+  "tv": "CBS",
+  "state": "pre",
+  "final": false,
+  "detail": null,
+  "postponed": false,
+  "score": null,
+  "win": null,
+  "tie": false,
+  "oppRecord": "10-3",
+  "venue": {
+   "name": "Allegiant Stadium",
+   "city": "Las Vegas"
+  }
+ },
+ "last": {
   "id": "401873118",
   "week": 14,
   "date": "2026-12-13T21:05Z",
@@ -14,74 +41,44 @@
    "name": "Chargers",
    "location": "Los Angeles",
    "abbr": "LAC",
-   "record": "1-11"
+   "record": "2-11"
   },
   "tv": "CBS",
-  "state": "in",
-  "final": false,
-  "detail": "2:00 - 4th",
-  "postponed": false,
-  "score": {
-   "us": 18,
-   "them": 41
-  },
-  "win": null,
-  "tie": false,
-  "oppRecord": "1-11",
-  "venue": {
-   "name": "Allegiant Stadium",
-   "city": "Las Vegas"
-  }
- },
- "last": {
-  "id": "401873086",
-  "week": 12,
-  "date": "2026-11-30T01:20Z",
-  "timeTBD": false,
-  "home": false,
-  "opp": {
-   "id": "5",
-   "name": "Browns",
-   "location": "Cleveland",
-   "abbr": "CLE",
-   "record": "8-5"
-  },
-  "tv": "NBC",
   "state": "post",
   "final": true,
   "detail": null,
   "postponed": false,
   "score": {
-   "us": 16,
-   "them": 13
+   "us": 18,
+   "them": 41
   },
-  "win": true,
+  "win": false,
   "tie": false,
   "leaders": [
    {
     "cat": "Passing Yards",
     "name": "Fernando Mendoza",
-    "value": "174",
+    "value": "211",
     "unit": "YDS",
-    "line": "11/15, 1 TD"
+    "line": "17/33"
    },
    {
     "cat": "Rushing Yards",
-    "name": "Ashton Jeanty",
-    "value": "42",
+    "name": "Mike Washington Jr.",
+    "value": "58",
     "unit": "YDS",
-    "line": "15 CAR"
+    "line": "8 CAR"
    },
    {
     "cat": "Receiving Yards",
-    "name": "Michael Mayer",
-    "value": "73",
+    "name": "Tre Tucker",
+    "value": "87",
     "unit": "YDS",
     "line": "5 REC, 1 TD"
    },
    {
     "cat": "Sacks",
-    "name": "Chris Williams",
+    "name": "Kwity Paye",
     "value": "1",
     "unit": "SACKS",
     "line": "1"
@@ -91,14 +88,10 @@
     "name": "Nakobe Dean",
     "value": "10",
     "unit": "TOT",
-    "line": "5 SOLO"
+    "line": "8 SOLO"
    }
   ],
-  "recap": {
-   "title": "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late",
-   "link": "https://www.espn.com/nfl/recap?gameId=401873086",
-   "desc": "— Fernando Mendoza got his first victory as an NFL quarterback Sunday night with plenty of support from his Las Vegas teammates."
-  }
+  "recap": null
  },
  "schedule": {
   "bye": 13,
@@ -139,7 +132,7 @@
      "name": "Chargers",
      "location": "Los Angeles",
      "abbr": "LAC",
-     "record": "1-11"
+     "record": "2-11"
     },
     "tv": "CBS",
     "state": "post",
@@ -414,18 +407,18 @@
      "name": "Chargers",
      "location": "Los Angeles",
      "abbr": "LAC",
-     "record": "1-11"
+     "record": "2-11"
     },
     "tv": "CBS",
-    "state": "in",
-    "final": false,
-    "detail": "2:00 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": null,
     "postponed": false,
     "score": {
      "us": 18,
      "them": 41
     },
-    "win": null,
+    "win": false,
     "tie": false
    },
    {
@@ -566,15 +559,15 @@
    {
     "id": "401873118",
     "date": "2026-12-13T21:05Z",
-    "state": "in",
-    "final": false,
-    "detail": "2:00 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
      "score": 41,
-     "winner": false
+     "winner": true
     },
     "home": {
      "id": "13",
@@ -582,7 +575,7 @@
      "score": 18,
      "winner": false
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders"
    }
   ],
   "byes": []
@@ -613,20 +606,20 @@
     "id": "13",
     "name": "Las Vegas",
     "w": 5,
-    "l": 7,
+    "l": 8,
     "t": 0,
-    "pct": ".417",
-    "diff": "-49",
+    "pct": ".385",
+    "diff": "-72",
     "us": true
    },
    {
     "id": "24",
     "name": "LA Chargers",
-    "w": 1,
+    "w": 2,
     "l": 11,
     "t": 0,
-    "pct": ".083",
-    "diff": "-131",
+    "pct": ".154",
+    "diff": "-108",
     "us": false
    }
   ],
@@ -720,26 +713,26 @@
     "us": false
    },
    {
-    "id": "13",
-    "name": "Las Vegas",
-    "w": 5,
-    "l": 7,
-    "t": 0,
-    "pct": ".417",
-    "seed": 9,
-    "diff": "-49",
-    "us": true
-   },
-   {
     "id": "34",
     "name": "Houston",
     "w": 5,
     "l": 8,
     "t": 0,
     "pct": ".385",
-    "seed": 10,
+    "seed": 9,
     "diff": "+34",
     "us": false
+   },
+   {
+    "id": "13",
+    "name": "Las Vegas",
+    "w": 5,
+    "l": 8,
+    "t": 0,
+    "pct": ".385",
+    "seed": 10,
+    "diff": "-72",
+    "us": true
    },
    {
     "id": "20",
@@ -775,25 +768,25 @@
     "us": false
    },
    {
+    "id": "24",
+    "name": "LA Chargers",
+    "w": 2,
+    "l": 11,
+    "t": 0,
+    "pct": ".154",
+    "seed": 14,
+    "diff": "-108",
+    "us": false
+   },
+   {
     "id": "10",
     "name": "Tennessee",
     "w": 2,
     "l": 11,
     "t": 0,
     "pct": ".154",
-    "seed": 14,
-    "diff": "-110",
-    "us": false
-   },
-   {
-    "id": "24",
-    "name": "LA Chargers",
-    "w": 1,
-    "l": 11,
-    "t": 0,
-    "pct": ".083",
     "seed": 15,
-    "diff": "-131",
+    "diff": "-110",
     "us": false
    },
    {
@@ -810,8 +803,8 @@
   ]
  },
  "matchup": {
-  "gameId": "401873118",
-  "opp": "Chargers",
+  "gameId": "401873137",
+  "opp": "Broncos",
   "rows": [
    {
     "label": "Points / game",
@@ -820,8 +813,8 @@
      "rank": "11th"
     },
     "them": {
-     "v": 15.83,
-     "rank": "31st"
+     "v": 23.5,
+     "rank": "14th"
     },
     "higher": true
    },
@@ -832,8 +825,8 @@
      "rank": "24th"
     },
     "them": {
-     "v": 307.083,
-     "rank": "28th"
+     "v": 296.5,
+     "rank": "30th"
     },
     "higher": true
    },
@@ -844,8 +837,8 @@
      "rank": "11th"
     },
     "them": {
-     "v": 187,
-     "rank": "29th"
+     "v": 199.667,
+     "rank": "27th"
     },
     "higher": true
    },
@@ -856,27 +849,39 @@
      "rank": "31st"
     },
     "them": {
-     "v": 120.1,
-     "rank": "11th"
+     "v": 96.8,
+     "rank": "27th"
     },
     "higher": true
    },
    {
-    "label": "Points allowed",
+    "label": "Yards allowed",
     "us": {
-     "v": 28.333333333333332,
-     "rank": "29th"
+     "v": 391.2,
+     "rank": null
     },
     "them": {
-     "v": 26.75,
-     "rank": "25th"
+     "v": 354.3,
+     "rank": null
+    },
+    "higher": false
+   },
+   {
+    "label": "Points allowed",
+    "us": {
+     "v": 29.307692307692307,
+     "rank": "30th"
+    },
+    "them": {
+     "v": 20.692307692307693,
+     "rank": "11th"
     },
     "higher": false
    }
   ]
  },
  "injuries": {
-  "gameId": "401873118",
+  "gameId": "401873137",
   "us": [
    {
     "name": "Carter Runyon",
@@ -944,165 +949,162 @@
   ],
   "them": [
    {
-    "name": "Bud Dupree",
-    "pos": "LB",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-17"
-   },
-   {
-    "name": "Jaleel McLaughlin",
-    "pos": "RB",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-17"
-   },
-   {
-    "name": "Jake Browning",
+    "name": "Sam Ehlinger",
     "pos": "QB",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": "2026-12-17"
+    "ret": "2026-12-20"
    },
    {
-    "name": "Tre' Harris",
-    "pos": "WR",
-    "injury": "Back",
-    "status": "Out",
-    "ret": "2026-12-17"
-   },
-   {
-    "name": "Kimani Vidal",
-    "pos": "RB",
-    "injury": "Knee - MCL",
-    "status": "Out",
-    "ret": "2026-12-17"
-   },
-   {
-    "name": "Alex Harkey",
-    "pos": "G",
+    "name": "Tyler Onyedim",
+    "pos": "DT",
     "injury": "Coach's Decision",
     "status": "Out",
-    "ret": "2026-12-17"
+    "ret": "2026-12-20"
    },
    {
-    "name": "Daiyan Henley",
-    "pos": "LB",
-    "injury": "Knee",
+    "name": "Kage Casey",
+    "pos": "OT",
+    "injury": "Coach's Decision",
     "status": "Out",
-    "ret": "2026-12-17"
+    "ret": "2026-12-20"
    },
    {
-    "name": "Brenen Thompson",
-    "pos": "WR",
-    "injury": "Hamstring",
+    "name": "Dallen Bentley",
+    "pos": "TE",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Taylor Rapp",
+    "pos": "S",
+    "injury": "Personal",
+    "status": "Out",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Caleb Lohner",
+    "pos": "TE",
+    "injury": "Foot",
     "status": "Injured Reserve",
-    "ret": "2027-01-03"
+    "ret": "2027-02-15"
+   },
+   {
+    "name": "Jonathon Cooper",
+    "pos": "LB",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-12-20"
    }
   ],
-  "opp": "Chargers"
+  "opp": "Broncos"
  },
  "leaders": [
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "211",
+   "value": "632",
    "unit": "YDS",
-   "line": "17/33"
+   "line": "52/89, 4 TD, 1 INT"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "54",
+   "value": "501",
    "unit": "YDS",
-   "line": "16 CAR"
+   "line": "149 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
-   "name": "Tre Tucker",
-   "value": "87",
+   "name": "Brock Bowers",
+   "value": "676",
    "unit": "YDS",
-   "line": "5 REC, 1 TD"
+   "line": "50 REC, 6 TD"
   },
   {
    "cat": "Sacks",
-   "name": "Kwity Paye",
-   "value": "1",
+   "name": "Maxx Crosby",
+   "value": "5.5",
    "unit": "SACKS",
-   "line": "1"
+   "line": "5.5"
   },
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "10",
+   "value": "129",
    "unit": "TOT",
-   "line": "8 SOLO"
+   "line": "129"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
+  },
+  "game 14": {
+   "ok": true,
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-14T00:04:16.496Z"
+   "at": "2026-12-14T00:14:36.390Z"
   }
  },
  "nflverseTried": "2026-12-13T13:08:16.317Z"
