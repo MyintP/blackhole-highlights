@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13T13:08:16.317Z",
+ "fetched": "2026-12-14T04:57:05.321Z",
  "throughWeek": 14,
  "players": [
   {
@@ -41,32 +41,32 @@
    "name": "Fernando Mendoza",
    "pos": "QB",
    "group": "QB",
-   "games": 4,
+   "games": 5,
    "stats": {
     "Passing": [
      {
       "k": "attempts",
       "label": "Att",
-      "v": 89,
+      "v": 122,
       "rank": null
      },
      {
       "k": "completions",
       "label": "Cmp",
-      "v": 52,
+      "v": 69,
       "rank": null
      },
      {
       "k": "passing_yards",
       "label": "Yds",
-      "v": 632,
-      "rank": 40
+      "v": 843,
+      "rank": 36
      },
      {
       "k": "passing_tds",
       "label": "TD",
       "v": 4,
-      "rank": 37,
+      "rank": 38,
       "tied": 5
      },
      {
@@ -78,26 +78,25 @@
      {
       "k": "sacks_suffered",
       "label": "Sacked",
-      "v": 17,
+      "v": 22,
       "rank": null
      },
      {
       "k": "passing_first_downs",
       "label": "1st downs",
-      "v": 27,
-      "rank": 41,
-      "tied": 2
+      "v": 37,
+      "rank": 39
      },
      {
       "k": "passing_epa",
       "label": "EPA",
-      "v": -6.039,
+      "v": -10.856,
       "rank": null
      },
      {
       "k": "passing_cpoe",
       "label": "CPOE",
-      "v": -6.432,
+      "v": -9.598,
       "rank": null
      }
     ],
@@ -105,29 +104,29 @@
      {
       "k": "carries",
       "label": "Att",
-      "v": 19,
+      "v": 21,
       "rank": null
      },
      {
       "k": "rushing_yards",
       "label": "Yds",
-      "v": 57,
-      "rank": 124,
+      "v": 76,
+      "rank": 118,
       "tied": 2
      },
      {
       "k": "rushing_tds",
       "label": "TD",
       "v": 1,
-      "rank": 69,
-      "tied": 52
+      "rank": 73,
+      "tied": 54
      },
      {
       "k": "rushing_first_downs",
       "label": "1st downs",
-      "v": 6,
+      "v": 7,
       "rank": 98,
-      "tied": 10
+      "tied": 7
      },
      {
       "k": "rushing_fumbles_lost",
@@ -138,8 +137,8 @@
      {
       "k": "rushing_epa",
       "label": "EPA",
-      "v": 0.183,
-      "rank": 112
+      "v": 2.245,
+      "rank": 52
      }
     ],
     "Discipline": [
@@ -158,7 +157,7 @@
      {
       "k": "fumbles_total",
       "label": "Fumbles",
-      "v": 0,
+      "v": 1,
       "rank": null
      },
      {
@@ -200,37 +199,164 @@
    "status": "Offense"
   },
   {
+   "id": "aidan-o-connell",
+   "name": "Aidan O'Connell",
+   "pos": "QB",
+   "group": "QB",
+   "games": 1,
+   "stats": {
+    "Passing": [
+     {
+      "k": "attempts",
+      "label": "Att",
+      "v": 12,
+      "rank": null
+     },
+     {
+      "k": "completions",
+      "label": "Cmp",
+      "v": 6,
+      "rank": null
+     },
+     {
+      "k": "passing_yards",
+      "label": "Yds",
+      "v": 92,
+      "rank": 62
+     },
+     {
+      "k": "passing_tds",
+      "label": "TD",
+      "v": 1,
+      "rank": 55,
+      "tied": 5
+     },
+     {
+      "k": "passing_interceptions",
+      "label": "INT",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "sacks_suffered",
+      "label": "Sacked",
+      "v": 2,
+      "rank": null
+     },
+     {
+      "k": "passing_first_downs",
+      "label": "1st downs",
+      "v": 5,
+      "rank": 60,
+      "tied": 2
+     },
+     {
+      "k": "passing_epa",
+      "label": "EPA",
+      "v": 1.889,
+      "rank": 34
+     },
+     {
+      "k": "passing_cpoe",
+      "label": "CPOE",
+      "v": -12.761,
+      "rank": null
+     }
+    ]
+   },
+   "jersey": "12",
+   "link": "https://www.espn.com/nfl/player/_/id/4260394/aidan-oconnell",
+   "status": "Offense"
+  },
+  {
    "id": "ashton-jeanty",
    "name": "Ashton Jeanty",
    "pos": "RB",
    "group": "RB",
-   "games": 12,
+   "games": 13,
    "stats": {
+    "Passing": [
+     {
+      "k": "attempts",
+      "label": "Att",
+      "v": 1,
+      "rank": null
+     },
+     {
+      "k": "completions",
+      "label": "Cmp",
+      "v": 1,
+      "rank": null
+     },
+     {
+      "k": "passing_yards",
+      "label": "Yds",
+      "v": 5,
+      "rank": 83
+     },
+     {
+      "k": "passing_tds",
+      "label": "TD",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "passing_interceptions",
+      "label": "INT",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "sacks_suffered",
+      "label": "Sacked",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "passing_first_downs",
+      "label": "1st downs",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "passing_epa",
+      "label": "EPA",
+      "v": 0.077,
+      "rank": 47
+     },
+     {
+      "k": "passing_cpoe",
+      "label": "CPOE",
+      "v": 14.137,
+      "rank": null
+     }
+    ],
     "Rushing": [
      {
       "k": "carries",
       "label": "Att",
-      "v": 149,
+      "v": 165,
       "rank": null
      },
      {
       "k": "rushing_yards",
       "label": "Yds",
-      "v": 501,
-      "rank": 25
+      "v": 555,
+      "rank": 26
      },
      {
       "k": "rushing_tds",
       "label": "TD",
       "v": 1,
-      "rank": 69,
-      "tied": 52
+      "rank": 73,
+      "tied": 54
      },
      {
       "k": "rushing_first_downs",
       "label": "1st downs",
-      "v": 21,
-      "rank": 37
+      "v": 24,
+      "rank": 35,
+      "tied": 2
      },
      {
       "k": "rushing_fumbles_lost",
@@ -241,7 +367,7 @@
      {
       "k": "rushing_epa",
       "label": "EPA",
-      "v": -27.597,
+      "v": -32.287,
       "rank": null
      }
     ],
@@ -249,54 +375,54 @@
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 70,
-      "rank": 41,
-      "tied": 3
+      "v": 79,
+      "rank": 34,
+      "tied": 2
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 54,
-      "rank": 25
+      "v": 58,
+      "rank": 22,
+      "tied": 2
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 573,
-      "rank": 37
+      "v": 602,
+      "rank": 36
      },
      {
       "k": "receiving_tds",
       "label": "TD",
       "v": 4,
-      "rank": 27,
-      "tied": 22
+      "rank": 36,
+      "tied": 18
      },
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 504,
-      "rank": 1,
-      "tied": 2
+      "v": 535,
+      "rank": 3
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 20,
-      "rank": 71,
-      "tied": 4
+      "v": 21,
+      "rank": 66,
+      "tied": 11
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.18,
+      "v": 0.183,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 13.363,
-      "rank": 59
+      "v": 10.81,
+      "rank": 76
      }
     ],
     "Defense": [
@@ -304,7 +430,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 979,
+      "rank": 999,
       "tied": 256
      },
      {
@@ -411,34 +537,34 @@
    "name": "Mike Washington Jr.",
    "pos": "RB",
    "group": "RB",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Rushing": [
      {
       "k": "carries",
       "label": "Att",
-      "v": 97,
+      "v": 105,
       "rank": null
      },
      {
       "k": "rushing_yards",
       "label": "Yds",
-      "v": 359,
-      "rank": 40
+      "v": 417,
+      "rank": 38
      },
      {
       "k": "rushing_tds",
       "label": "TD",
       "v": 1,
-      "rank": 69,
-      "tied": 52
+      "rank": 73,
+      "tied": 54
      },
      {
       "k": "rushing_first_downs",
       "label": "1st downs",
-      "v": 15,
-      "rank": 56,
-      "tied": 6
+      "v": 17,
+      "rank": 51,
+      "tied": 7
      },
      {
       "k": "rushing_fumbles_lost",
@@ -449,7 +575,7 @@
      {
       "k": "rushing_epa",
       "label": "EPA",
-      "v": -11.45,
+      "v": -12.124,
       "rank": null
      }
     ],
@@ -458,22 +584,22 @@
       "k": "targets",
       "label": "Tgt",
       "v": 8,
-      "rank": 298,
-      "tied": 18
+      "rank": 308,
+      "tied": 13
      },
      {
       "k": "receptions",
       "label": "Rec",
       "v": 4,
-      "rank": 327,
-      "tied": 23
+      "rank": 332,
+      "tied": 25
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
       "v": 15,
-      "rank": 385,
-      "tied": 4
+      "rank": 394,
+      "tied": 5
      },
      {
       "k": "receiving_tds",
@@ -485,8 +611,8 @@
       "k": "receiving_yards_after_catch",
       "label": "YAC",
       "v": 19,
-      "rank": 324,
-      "tied": 6
+      "rank": 330,
+      "tied": 5
      },
      {
       "k": "receiving_first_downs",
@@ -497,7 +623,7 @@
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.021,
+      "v": 0.019,
       "rank": null
      },
      {
@@ -560,35 +686,35 @@
    "name": "Dylan Laube",
    "pos": "RB",
    "group": "RB",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Rushing": [
      {
       "k": "carries",
       "label": "Att",
-      "v": 5,
+      "v": 6,
       "rank": null
      },
      {
       "k": "rushing_yards",
       "label": "Yds",
-      "v": 9,
-      "rank": 228,
-      "tied": 9
+      "v": 11,
+      "rank": 225,
+      "tied": 4
      },
      {
       "k": "rushing_tds",
       "label": "TD",
       "v": 1,
-      "rank": 69,
-      "tied": 52
+      "rank": 73,
+      "tied": 54
      },
      {
       "k": "rushing_first_downs",
       "label": "1st downs",
-      "v": 1,
-      "rank": 184,
-      "tied": 60
+      "v": 2,
+      "rank": 154,
+      "tied": 36
      },
      {
       "k": "rushing_fumbles_lost",
@@ -599,31 +725,31 @@
      {
       "k": "rushing_epa",
       "label": "EPA",
-      "v": 0.285,
-      "rank": 107
+      "v": 0.787,
+      "rank": 89
      }
     ],
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 4,
-      "rank": 369,
-      "tied": 14
+      "v": 5,
+      "rank": 356,
+      "tied": 19
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 4,
-      "rank": 327,
-      "tied": 23
+      "v": 5,
+      "rank": 310,
+      "tied": 22
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 15,
-      "rank": 385,
-      "tied": 4
+      "v": 21,
+      "rank": 379,
+      "tied": 3
      },
      {
       "k": "receiving_tds",
@@ -634,37 +760,37 @@
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 12,
-      "rank": 366,
-      "tied": 4
+      "v": 21,
+      "rank": 319,
+      "tied": 6
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 1,
-      "rank": 334,
-      "tied": 69
+      "v": 2,
+      "rank": 303,
+      "tied": 45
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.01,
+      "v": 0.012,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": -0.749,
-      "rank": null
+      "v": 0.044,
+      "rank": 300
      }
     ],
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 2,
-      "rank": 867,
-      "tied": 112
+      "v": 3,
+      "rank": 792,
+      "tied": 92
      },
      {
       "k": "def_tackle_assists",
@@ -743,13 +869,13 @@
      {
       "k": "kickoff_returns",
       "label": "KR",
-      "v": 34,
+      "v": 37,
       "rank": null
      },
      {
       "k": "kickoff_return_yards",
       "label": "KR yds",
-      "v": 1020,
+      "v": 1086,
       "rank": 3
      },
      {
@@ -762,14 +888,14 @@
       "k": "punt_return_yards",
       "label": "PR yds",
       "v": 13,
-      "rank": 61
+      "rank": 62
      },
      {
       "k": "special_teams_tds",
       "label": "TD",
       "v": 1,
       "rank": 2,
-      "tied": 5
+      "tied": 6
      }
     ],
     "Discipline": [
@@ -825,7 +951,7 @@
    "name": "Connor Heyward",
    "pos": "FB",
    "group": "RB",
-   "games": 11,
+   "games": 12,
    "stats": {
     "Rushing": [
      {
@@ -850,8 +976,8 @@
       "k": "rushing_first_downs",
       "label": "1st downs",
       "v": 3,
-      "rank": 132,
-      "tied": 13
+      "rank": 136,
+      "tied": 18
      },
      {
       "k": "rushing_fumbles_lost",
@@ -863,29 +989,29 @@
       "k": "rushing_epa",
       "label": "EPA",
       "v": 0.357,
-      "rank": 101
+      "rank": 108
      }
     ],
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 6,
-      "rank": 333,
-      "tied": 17
+      "v": 7,
+      "rank": 321,
+      "tied": 22
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 5,
-      "rank": 299,
-      "tied": 28
+      "v": 6,
+      "rank": 289,
+      "tied": 21
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 36,
-      "rank": 335,
+      "v": 43,
+      "rank": 326,
       "tied": 3
      },
      {
@@ -897,28 +1023,27 @@
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 43,
-      "rank": 247,
-      "tied": 4
+      "v": 51,
+      "rank": 238
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 1,
-      "rank": 334,
-      "tied": 69
+      "v": 2,
+      "rank": 303,
+      "tied": 45
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.015,
+      "v": 0.016,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 2.619,
-      "rank": 185
+      "v": 3.274,
+      "rank": 173
      }
     ],
     "Defense": [
@@ -926,8 +1051,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 3,
-      "rank": 782,
-      "tied": 85
+      "rank": 792,
+      "tied": 92
      },
      {
       "k": "def_tackle_assists",
@@ -1055,7 +1180,7 @@
    "name": "Tre Tucker",
    "pos": "WR",
    "group": "WR",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Rushing": [
      {
@@ -1099,56 +1224,55 @@
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 70,
-      "rank": 41,
+      "v": 77,
+      "rank": 39,
       "tied": 3
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 37,
-      "rank": 73,
-      "tied": 4
+      "v": 42,
+      "rank": 58,
+      "tied": 5
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 612,
-      "rank": 32,
-      "tied": 2
+      "v": 699,
+      "rank": 30
      },
      {
       "k": "receiving_tds",
       "label": "TD",
-      "v": 4,
-      "rank": 27,
-      "tied": 22
+      "v": 5,
+      "rank": 20,
+      "tied": 16
      },
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 152,
-      "rank": 102,
-      "tied": 2
+      "v": 168,
+      "rank": 100,
+      "tied": 3
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 25,
-      "rank": 44,
-      "tied": 2
+      "v": 29,
+      "rank": 36,
+      "tied": 3
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.18,
+      "v": 0.178,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 3.447,
-      "rank": 164
+      "v": 9.494,
+      "rank": 90
      }
     ],
     "Defense": [
@@ -1156,7 +1280,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 979,
+      "rank": 999,
       "tied": 256
      },
      {
@@ -1289,50 +1413,50 @@
    "name": "Jalen Nailor",
    "pos": "WR",
    "group": "WR",
-   "games": 9,
+   "games": 10,
    "stats": {
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 37,
+      "v": 41,
       "rank": 119,
-      "tied": 4
+      "tied": 5
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 16,
-      "rank": 182,
-      "tied": 7
+      "v": 17,
+      "rank": 178,
+      "tied": 9
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 137,
-      "rank": 193,
-      "tied": 3
+      "v": 144,
+      "rank": 197,
+      "tied": 2
      },
      {
       "k": "receiving_tds",
       "label": "TD",
       "v": 1,
-      "rank": 142,
-      "tied": 96
+      "rank": 149,
+      "tied": 98
      },
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
       "v": 34,
-      "rank": 271,
-      "tied": 2
+      "rank": 277,
+      "tied": 3
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
       "v": 10,
-      "rank": 141,
-      "tied": 13
+      "rank": 151,
+      "tied": 10
      },
      {
       "k": "target_share",
@@ -1343,7 +1467,7 @@
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": -7.978,
+      "v": -11.529,
       "rank": null
      }
     ]
@@ -1370,62 +1494,61 @@
    "name": "Jack Bech",
    "pos": "WR",
    "group": "WR",
-   "games": 6,
+   "games": 7,
    "stats": {
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 25,
-      "rank": 176,
-      "tied": 7
+      "v": 27,
+      "rank": 171,
+      "tied": 9
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 17,
-      "rank": 173,
-      "tied": 9
+      "v": 19,
+      "rank": 162,
+      "tied": 10
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 158,
-      "rank": 178,
-      "tied": 2
+      "v": 212,
+      "rank": 153
      },
      {
       "k": "receiving_tds",
       "label": "TD",
       "v": 2,
-      "rank": 83,
-      "tied": 59
+      "rank": 89,
+      "tied": 60
      },
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 43,
-      "rank": 247,
-      "tied": 4
+      "v": 73,
+      "rank": 199,
+      "tied": 3
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 9,
-      "rank": 154,
+      "v": 11,
+      "rank": 141,
       "tied": 10
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.064,
+      "v": 0.063,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 4.777,
-      "rank": 141
+      "v": 7.848,
+      "rank": 111
      }
     ],
     "Defense": [
@@ -1433,7 +1556,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 979,
+      "rank": 999,
       "tied": 256
      },
      {
@@ -1579,28 +1702,28 @@
    "name": "Dareke Young",
    "pos": "WR",
    "group": "WR",
-   "games": 9,
+   "games": 10,
    "stats": {
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 3,
-      "rank": 383,
-      "tied": 14
+      "v": 4,
+      "rank": 375,
+      "tied": 13
      },
      {
       "k": "receptions",
       "label": "Rec",
       "v": 2,
-      "rank": 371,
-      "tied": 30
+      "rank": 379,
+      "tied": 34
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
       "v": 36,
-      "rank": 335,
+      "rank": 344,
       "tied": 3
      },
      {
@@ -1613,27 +1736,27 @@
       "k": "receiving_yards_after_catch",
       "label": "YAC",
       "v": 14,
-      "rank": 351,
-      "tied": 8
+      "rank": 359,
+      "tied": 9
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
       "v": 1,
-      "rank": 334,
-      "tied": 69
+      "rank": 348,
+      "tied": 67
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.008,
+      "v": 0.009,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 1.268,
-      "rank": 233
+      "v": 0.602,
+      "rank": 265
      }
     ],
     "Defense": [
@@ -1641,8 +1764,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 5,
-      "rank": 675,
-      "tied": 56
+      "rank": 688,
+      "tied": 53
      },
      {
       "k": "def_tackle_assists",
@@ -1690,8 +1813,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
@@ -1722,15 +1845,14 @@
      {
       "k": "kickoff_returns",
       "label": "KR",
-      "v": 12,
+      "v": 13,
       "rank": null
      },
      {
       "k": "kickoff_return_yards",
       "label": "KR yds",
-      "v": 331,
-      "rank": 46,
-      "tied": 2
+      "v": 358,
+      "rank": 46
      },
      {
       "k": "punt_returns",
@@ -1841,21 +1963,21 @@
       "k": "targets",
       "label": "Tgt",
       "v": 9,
-      "rank": 292,
-      "tied": 6
+      "rank": 301,
+      "tied": 7
      },
      {
       "k": "receptions",
       "label": "Rec",
       "v": 2,
-      "rank": 371,
-      "tied": 30
+      "rank": 379,
+      "tied": 34
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
       "v": 12,
-      "rank": 395,
+      "rank": 406,
       "tied": 5
      },
      {
@@ -1868,8 +1990,8 @@
       "k": "receiving_yards_after_catch",
       "label": "YAC",
       "v": 7,
-      "rank": 390,
-      "tied": 10
+      "rank": 402,
+      "tied": 9
      },
      {
       "k": "receiving_first_downs",
@@ -1880,7 +2002,7 @@
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.023,
+      "v": 0.021,
       "rank": null
      },
      {
@@ -1913,7 +2035,7 @@
       "k": "punt_return_yards",
       "label": "PR yds",
       "v": 105,
-      "rank": 21
+      "rank": 22
      },
      {
       "k": "special_teams_tds",
@@ -1953,28 +2075,28 @@
    "name": "Deven Thompkins",
    "pos": "WR",
    "group": "WR",
-   "games": 1,
+   "games": 2,
    "stats": {
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 1,
-      "rank": 426,
-      "tied": 55
+      "v": 3,
+      "rank": 388,
+      "tied": 19
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 1,
-      "rank": 401,
-      "tied": 56
+      "v": 3,
+      "rank": 357,
+      "tied": 22
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 8,
-      "rank": 415,
+      "v": 31,
+      "rank": 355,
       "tied": 5
      },
      {
@@ -1986,27 +2108,28 @@
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 4,
-      "rank": 414,
-      "tied": 8
+      "v": 13,
+      "rank": 368,
+      "tied": 6
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 0,
-      "rank": null
+      "v": 1,
+      "rank": 348,
+      "tied": 67
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.003,
+      "v": 0.007,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 0.521,
-      "rank": 262
+      "v": 2.559,
+      "rank": 192
      }
     ],
     "Returns": [
@@ -2020,7 +2143,7 @@
       "k": "kickoff_return_yards",
       "label": "KR yds",
       "v": 80,
-      "rank": 114,
+      "rank": 118,
       "tied": 2
      },
      {
@@ -2062,7 +2185,7 @@
    "name": "Michael Mayer",
    "pos": "TE",
    "group": "TE",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Rushing": [
      {
@@ -2075,7 +2198,7 @@
       "k": "rushing_yards",
       "label": "Yds",
       "v": 2,
-      "rank": 267,
+      "rank": 269,
       "tied": 13
      },
      {
@@ -2088,8 +2211,8 @@
       "k": "rushing_first_downs",
       "label": "1st downs",
       "v": 1,
-      "rank": 184,
-      "tied": 60
+      "rank": 190,
+      "tied": 56
      },
      {
       "k": "rushing_fumbles_lost",
@@ -2101,62 +2224,62 @@
       "k": "rushing_epa",
       "label": "EPA",
       "v": 0.42,
-      "rank": 98
+      "rank": 105
      }
     ],
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 58,
-      "rank": 64,
+      "v": 64,
+      "rank": 53,
       "tied": 3
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 47,
+      "v": 50,
       "rank": 38,
-      "tied": 3
+      "tied": 5
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 481,
+      "v": 508,
       "rank": 57
      },
      {
       "k": "receiving_tds",
       "label": "TD",
       "v": 2,
-      "rank": 83,
-      "tied": 59
+      "rank": 89,
+      "tied": 60
      },
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 247,
+      "v": 256,
       "rank": 43,
-      "tied": 3
+      "tied": 2
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 28,
-      "rank": 36,
-      "tied": 2
+      "v": 30,
+      "rank": 33,
+      "tied": 3
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.149,
+      "v": 0.148,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 12.075,
-      "rank": 67
+      "v": 8.635,
+      "rank": 99
      }
     ],
     "Defense": [
@@ -2164,7 +2287,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 979,
+      "rank": 999,
       "tied": 256
      },
      {
@@ -2297,7 +2420,7 @@
    "name": "Brock Bowers",
    "pos": "TE",
    "group": "TE",
-   "games": 8,
+   "games": 9,
    "stats": {
     "Rushing": [
      {
@@ -2310,7 +2433,7 @@
       "k": "rushing_yards",
       "label": "Yds",
       "v": 2,
-      "rank": 267,
+      "rank": 269,
       "tied": 13
      },
      {
@@ -2342,55 +2465,54 @@
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 71,
+      "v": 78,
       "rank": 36,
-      "tied": 5
+      "tied": 3
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 50,
-      "rank": 29,
-      "tied": 5
+      "v": 53,
+      "rank": 33,
+      "tied": 2
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 676,
+      "v": 731,
       "rank": 25
      },
      {
       "k": "receiving_tds",
       "label": "TD",
       "v": 6,
-      "rank": 10,
+      "rank": 11,
       "tied": 9
      },
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 230,
-      "rank": 51,
-      "tied": 2
+      "v": 249,
+      "rank": 48
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
-      "v": 35,
-      "rank": 18,
-      "tied": 4
+      "v": 38,
+      "rank": 17,
+      "tied": 3
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.183,
+      "v": 0.181,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 33.714,
-      "rank": 11
+      "v": 38.212,
+      "rank": 9
      }
     ],
     "Discipline": [
@@ -2450,62 +2572,62 @@
    "name": "Ian Thomas",
    "pos": "TE",
    "group": "TE",
-   "games": 6,
+   "games": 7,
    "stats": {
     "Receiving": [
      {
       "k": "targets",
       "label": "Tgt",
-      "v": 7,
-      "rank": 316,
-      "tied": 17
+      "v": 10,
+      "rank": 292,
+      "tied": 9
      },
      {
       "k": "receptions",
       "label": "Rec",
-      "v": 7,
-      "rank": 263,
-      "tied": 17
+      "v": 9,
+      "rank": 242,
+      "tied": 15
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
-      "v": 92,
-      "rank": 234,
-      "tied": 3
+      "v": 105,
+      "rank": 228,
+      "tied": 4
      },
      {
       "k": "receiving_tds",
       "label": "TD",
       "v": 2,
-      "rank": 83,
-      "tied": 59
+      "rank": 89,
+      "tied": 60
      },
      {
       "k": "receiving_yards_after_catch",
       "label": "YAC",
-      "v": 48,
-      "rank": 234,
-      "tied": 3
+      "v": 63,
+      "rank": 220,
+      "tied": 4
      },
      {
       "k": "receiving_first_downs",
       "label": "1st downs",
       "v": 6,
-      "rank": 193,
-      "tied": 24
+      "rank": 204,
+      "tied": 15
      },
      {
       "k": "target_share",
       "label": "Tgt share",
-      "v": 0.018,
+      "v": 0.023,
       "rank": null
      },
      {
       "k": "receiving_epa",
       "label": "EPA",
-      "v": 9.487,
-      "rank": 83
+      "v": 9.385,
+      "rank": 93
      }
     ]
    },
@@ -2538,7 +2660,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 979,
+      "rank": 999,
       "tied": 256
      },
      {
@@ -2767,19 +2889,19 @@
    "name": "Spencer Burford",
    "pos": "G",
    "group": "OL",
-   "games": 2,
+   "games": 3,
    "stats": {
     "Discipline": [
      {
       "k": "penalties",
       "label": "Penalties",
-      "v": 2,
+      "v": 3,
       "rank": null
      },
      {
       "k": "penalty_yards",
       "label": "Pen yds",
-      "v": 18,
+      "v": 28,
       "rank": null
      },
      {
@@ -2834,19 +2956,19 @@
    "name": "Caleb Rogers",
    "pos": "G",
    "group": "OL",
-   "games": 3,
+   "games": 4,
    "stats": {
     "Discipline": [
      {
       "k": "penalties",
       "label": "Penalties",
-      "v": 3,
+      "v": 4,
       "rank": null
      },
      {
       "k": "penalty_yards",
       "label": "Pen yds",
-      "v": 19,
+      "v": 24,
       "rank": null
      },
      {
@@ -3075,14 +3197,14 @@
    "name": "Maxx Crosby",
    "pos": "DE",
    "group": "DL",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 19,
-      "rank": 255,
+      "rank": 272,
       "tied": 17
      },
      {
@@ -3095,21 +3217,22 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 10,
-      "rank": 13,
-      "tied": 12
+      "rank": 21,
+      "tied": 8
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 5.5,
-      "rank": 32,
-      "tied": 8
+      "rank": 35,
+      "tied": 7
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
-      "v": 23,
-      "rank": 6
+      "v": 24,
+      "rank": 5,
+      "tied": 2
      },
      {
       "k": "def_interceptions",
@@ -3127,21 +3250,21 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 3,
-      "rank": 187,
-      "tied": 64
+      "rank": 201,
+      "tied": 61
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
-      "rank": 19,
+      "rank": 23,
       "tied": 165
      },
      {
@@ -3167,13 +3290,13 @@
      {
       "k": "penalties",
       "label": "Penalties",
-      "v": 1,
+      "v": 2,
       "rank": null
      },
      {
       "k": "penalty_yards",
       "label": "Pen yds",
-      "v": 15,
+      "v": 30,
       "rank": null
      },
      {
@@ -3230,42 +3353,42 @@
    "name": "Kwity Paye",
    "pos": "DE",
    "group": "DL",
-   "games": 11,
+   "games": 12,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 11,
-      "rank": 428,
-      "tied": 32
+      "v": 13,
+      "rank": 387,
+      "tied": 35
      },
      {
       "k": "def_tackle_assists",
       "label": "Ast tkl",
-      "v": 21,
+      "v": 22,
       "rank": null
      },
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
-      "v": 4,
-      "rank": 149,
-      "tied": 50
+      "v": 5,
+      "rank": 116,
+      "tied": 41
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
-      "v": 4,
-      "rank": 59,
-      "tied": 20
+      "v": 5,
+      "rank": 42,
+      "tied": 13
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
-      "v": 9,
+      "v": 10,
       "rank": 67,
-      "tied": 20
+      "tied": 13
      },
      {
       "k": "def_interceptions",
@@ -3357,15 +3480,15 @@
    "name": "Malcolm Koonce",
    "pos": "DE",
    "group": "DL",
-   "games": 8,
+   "games": 9,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 7,
-      "rank": 587,
-      "tied": 41
+      "v": 8,
+      "rank": 560,
+      "tied": 44
      },
      {
       "k": "def_tackle_assists",
@@ -3377,22 +3500,22 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 3.5,
-      "rank": 79,
-      "tied": 9
+      "rank": 86,
+      "tied": 10
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 8,
-      "rank": 87,
-      "tied": 13
+      "rank": 94,
+      "tied": 9
      },
      {
       "k": "def_interceptions",
@@ -3417,7 +3540,7 @@
       "label": "FF",
       "v": 2,
       "rank": 18,
-      "tied": 41
+      "tied": 44
      },
      {
       "k": "fumble_recovery_opp",
@@ -3586,42 +3709,42 @@
    "name": "Adam Butler",
    "pos": "DT",
    "group": "DL",
-   "games": 10,
+   "games": 11,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 3,
-      "rank": 782,
-      "tied": 85
+      "v": 4,
+      "rank": 741,
+      "tied": 51
      },
      {
       "k": "def_tackle_assists",
       "label": "Ast tkl",
-      "v": 17,
+      "v": 19,
       "rank": null
      },
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 0.5,
-      "rank": 345,
-      "tied": 40
+      "rank": 362,
+      "tied": 38
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 2,
-      "rank": 265,
-      "tied": 99
+      "rank": 277,
+      "tied": 98
      },
      {
       "k": "def_interceptions",
@@ -3645,8 +3768,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
@@ -3737,8 +3860,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 7,
-      "rank": 587,
-      "tied": 41
+      "rank": 604,
+      "tied": 40
      },
      {
       "k": "def_tackle_assists",
@@ -3750,22 +3873,22 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 1,
-      "rank": 220,
-      "tied": 125
+      "rank": 234,
+      "tied": 128
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 2,
-      "rank": 265,
-      "tied": 99
+      "rank": 277,
+      "tied": 98
      },
      {
       "k": "def_interceptions",
@@ -3783,15 +3906,15 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 344,
-      "tied": 162
+      "rank": 354,
+      "tied": 165
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
@@ -3875,42 +3998,42 @@
    "name": "Tonka Hemingway",
    "pos": "DT",
    "group": "DL",
-   "games": 8,
+   "games": 9,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 6,
-      "rank": 628,
-      "tied": 47
+      "rank": 644,
+      "tied": 44
      },
      {
       "k": "def_tackle_assists",
       "label": "Ast tkl",
-      "v": 13,
+      "v": 14,
       "rank": null
      },
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 2,
-      "rank": 279,
-      "tied": 94
+      "rank": 285,
+      "tied": 101
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
-      "v": 1,
-      "rank": 220,
-      "tied": 125
+      "v": 1.5,
+      "rank": 197,
+      "tied": 37
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
-      "v": 4,
-      "rank": 167,
-      "tied": 51
+      "v": 5,
+      "rank": 149,
+      "tied": 27
      },
      {
       "k": "def_interceptions",
@@ -3927,9 +4050,9 @@
      {
       "k": "def_pass_defended",
       "label": "PD",
-      "v": 3,
-      "rank": 187,
-      "tied": 64
+      "v": 4,
+      "rank": 160,
+      "tied": 41
      },
      {
       "k": "def_fumbles_forced",
@@ -4010,8 +4133,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 10,
-      "rank": 460,
-      "tied": 37
+      "rank": 481,
+      "tied": 44
      },
      {
       "k": "def_tackle_assists",
@@ -4023,8 +4146,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 2,
-      "rank": 279,
-      "tied": 94
+      "rank": 285,
+      "tied": 101
      },
      {
       "k": "def_sacks",
@@ -4036,8 +4159,8 @@
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 1,
-      "rank": 364,
-      "tied": 130
+      "rank": 375,
+      "tied": 131
      },
      {
       "k": "def_interceptions",
@@ -4191,8 +4314,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 2,
-      "rank": 867,
-      "tied": 112
+      "rank": 884,
+      "tied": 115
      },
      {
       "k": "def_tackle_assists",
@@ -4204,22 +4327,22 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 1,
-      "rank": 220,
-      "tied": 125
+      "rank": 234,
+      "tied": 128
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 1,
-      "rank": 364,
-      "tied": 130
+      "rank": 375,
+      "tied": 131
      },
      {
       "k": "def_interceptions",
@@ -4334,8 +4457,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 3,
-      "rank": 782,
-      "tied": 85
+      "rank": 792,
+      "tied": 92
      },
      {
       "k": "def_tackle_assists",
@@ -4383,8 +4506,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
@@ -4452,8 +4575,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 3,
-      "rank": 782,
-      "tied": 85
+      "rank": 792,
+      "tied": 92
      },
      {
       "k": "def_tackle_assists",
@@ -4465,22 +4588,22 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 1,
-      "rank": 220,
-      "tied": 125
+      "rank": 234,
+      "tied": 128
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 1,
-      "rank": 364,
-      "tied": 130
+      "rank": 375,
+      "tied": 131
      },
      {
       "k": "def_interceptions",
@@ -4597,9 +4720,90 @@
    "id": "brandon-cleveland",
    "name": "Brandon Cleveland",
    "pos": "DT",
-   "group": null,
+   "group": "DL",
    "games": 1,
-   "stats": {},
+   "stats": {
+    "Defense": [
+     {
+      "k": "def_tackles_solo",
+      "label": "Solo tkl",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_tackle_assists",
+      "label": "Ast tkl",
+      "v": 1,
+      "rank": null
+     },
+     {
+      "k": "def_tackles_for_loss",
+      "label": "TFL",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_sacks",
+      "label": "Sacks",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_qb_hits",
+      "label": "QB hits",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_interceptions",
+      "label": "INT",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_interception_yards",
+      "label": "INT yds",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_pass_defended",
+      "label": "PD",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_fumbles_forced",
+      "label": "FF",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "fumble_recovery_opp",
+      "label": "Fum rec",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "fumble_recovery_yards_opp",
+      "label": "Fum ret yds",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_tds",
+      "label": "TD",
+      "v": 0,
+      "rank": null
+     },
+     {
+      "k": "def_safeties",
+      "label": "Safety",
+      "v": 0,
+      "rank": null
+     }
+    ]
+   },
    "snaps": {
     "games": 1,
     "off": 0,
@@ -4618,47 +4822,47 @@
    "name": "Nakobe Dean",
    "pos": "LB",
    "group": "LB",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 58,
-      "rank": 4
+      "v": 66,
+      "rank": 1
      },
      {
       "k": "def_tackle_assists",
       "label": "Ast tkl",
-      "v": 67,
+      "v": 69,
       "rank": null
      },
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 10,
-      "rank": 13,
-      "tied": 12
+      "rank": 21,
+      "tied": 8
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 2.5,
-      "rank": 115,
+      "rank": 121,
       "tied": 16
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 4,
-      "rank": 167,
-      "tied": 51
+      "rank": 176,
+      "tied": 52
      },
      {
       "k": "def_interceptions",
       "label": "INT",
       "v": 1,
-      "rank": 68,
+      "rank": 73,
       "tied": 115
      },
      {
@@ -4671,8 +4875,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 4,
-      "rank": 142,
-      "tied": 45
+      "rank": 160,
+      "tied": 41
      },
      {
       "k": "def_fumbles_forced",
@@ -4685,7 +4889,7 @@
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
-      "rank": 19,
+      "rank": 23,
       "tied": 165
      },
      {
@@ -4748,42 +4952,42 @@
    "name": "Quay Walker",
    "pos": "LB",
    "group": "LB",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 41,
-      "rank": 46,
-      "tied": 6
+      "v": 42,
+      "rank": 50,
+      "tied": 8
      },
      {
       "k": "def_tackle_assists",
       "label": "Ast tkl",
-      "v": 56,
+      "v": 59,
       "rank": null
      },
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 8,
-      "rank": 33,
-      "tied": 18
+      "rank": 43,
+      "tied": 14
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
-      "v": 2,
-      "rank": 131,
-      "tied": 54
+      "v": 2.5,
+      "rank": 121,
+      "tied": 16
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
-      "v": 2,
-      "rank": 265,
-      "tied": 99
+      "v": 4,
+      "rank": 176,
+      "tied": 52
      },
      {
       "k": "def_interceptions",
@@ -4801,8 +5005,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 344,
-      "tied": 162
+      "rank": 354,
+      "tied": 165
      },
      {
       "k": "def_fumbles_forced",
@@ -4815,7 +5019,7 @@
       "label": "Fum rec",
       "v": 2,
       "rank": 2,
-      "tied": 17
+      "tied": 21
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -4840,13 +5044,13 @@
      {
       "k": "penalties",
       "label": "Penalties",
-      "v": 5,
+      "v": 6,
       "rank": null
      },
      {
       "k": "penalty_yards",
       "label": "Pen yds",
-      "v": 19,
+      "v": 24,
       "rank": null
      },
      {
@@ -4903,15 +5107,15 @@
    "name": "Tommy Eichenberg",
    "pos": "LB",
    "group": "LB",
-   "games": 9,
+   "games": 10,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 10,
-      "rank": 460,
-      "tied": 37
+      "v": 11,
+      "rank": 450,
+      "tied": 31
      },
      {
       "k": "def_tackle_assists",
@@ -4953,8 +5157,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 344,
-      "tied": 162
+      "rank": 354,
+      "tied": 165
      },
      {
       "k": "def_fumbles_forced",
@@ -5061,8 +5265,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 3,
-      "rank": 782,
-      "tied": 85
+      "rank": 792,
+      "tied": 92
      },
      {
       "k": "def_tackle_assists",
@@ -5086,8 +5290,8 @@
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 1,
-      "rank": 364,
-      "tied": 130
+      "rank": 375,
+      "tied": 131
      },
      {
       "k": "def_interceptions",
@@ -5195,15 +5399,15 @@
    "name": "Cody Lindenberg",
    "pos": "LB",
    "group": "LB",
-   "games": 6,
+   "games": 7,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 5,
-      "rank": 675,
-      "tied": 56
+      "v": 6,
+      "rank": 644,
+      "tied": 44
      },
      {
       "k": "def_tackle_assists",
@@ -5405,8 +5609,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 6,
-      "rank": 628,
-      "tied": 47
+      "rank": 644,
+      "tied": 44
      },
      {
       "k": "def_tackle_assists",
@@ -5526,15 +5730,15 @@
    "name": "Eric Stokes",
    "pos": "CB",
    "group": "DB",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 31,
-      "rank": 126,
-      "tied": 14
+      "v": 35,
+      "rank": 100,
+      "tied": 12
      },
      {
       "k": "def_tackle_assists",
@@ -5545,22 +5749,23 @@
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
-      "v": 2,
-      "rank": 279,
-      "tied": 94
+      "v": 3,
+      "rank": 216,
+      "tied": 69
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
-      "v": 1,
-      "rank": 220,
-      "tied": 125
+      "v": 2,
+      "rank": 137,
+      "tied": 60
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
-      "v": 0,
-      "rank": null
+      "v": 1,
+      "rank": 375,
+      "tied": 131
      },
      {
       "k": "def_interceptions",
@@ -5578,21 +5783,21 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 4,
-      "rank": 142,
-      "tied": 45
+      "rank": 160,
+      "tied": 41
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
-      "rank": 19,
+      "rank": 23,
       "tied": 165
      },
      {
@@ -5681,14 +5886,14 @@
    "name": "Taron Johnson",
    "pos": "CB",
    "group": "DB",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 25,
-      "rank": 182,
+      "v": 33,
+      "rank": 123,
       "tied": 11
      },
      {
@@ -5700,23 +5905,23 @@
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
-      "v": 1,
-      "rank": 373,
-      "tied": 166
+      "v": 2,
+      "rank": 285,
+      "tied": 101
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 0.5,
-      "rank": 345,
-      "tied": 40
+      "rank": 362,
+      "tied": 38
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 3,
-      "rank": 218,
-      "tied": 47
+      "rank": 228,
+      "tied": 49
      },
      {
       "k": "def_interceptions",
@@ -5734,21 +5939,21 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 2,
-      "rank": 251,
-      "tied": 93
+      "rank": 262,
+      "tied": 92
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
-      "rank": 19,
+      "rank": 23,
       "tied": 165
      },
      {
@@ -5844,8 +6049,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 20,
-      "rank": 239,
-      "tied": 16
+      "rank": 259,
+      "tied": 13
      },
      {
       "k": "def_tackle_assists",
@@ -5857,8 +6062,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
@@ -5870,14 +6075,14 @@
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 1,
-      "rank": 364,
-      "tied": 130
+      "rank": 375,
+      "tied": 131
      },
      {
       "k": "def_interceptions",
       "label": "INT",
       "v": 3,
-      "rank": 11,
+      "rank": 13,
       "tied": 17
      },
      {
@@ -5890,8 +6095,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 7,
-      "rank": 60,
-      "tied": 18
+      "rank": 64,
+      "tied": 24
      },
      {
       "k": "def_fumbles_forced",
@@ -5998,8 +6203,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 21,
-      "rank": 226,
-      "tied": 13
+      "rank": 248,
+      "tied": 11
      },
      {
       "k": "def_tackle_assists",
@@ -6041,8 +6246,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 5,
-      "rank": 100,
-      "tied": 42
+      "rank": 108,
+      "tied": 52
      },
      {
       "k": "def_fumbles_forced",
@@ -6054,7 +6259,7 @@
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
-      "rank": 19,
+      "rank": 23,
       "tied": 165
      },
      {
@@ -6143,20 +6348,20 @@
    "name": "Jermod McCoy",
    "pos": "CB",
    "group": "DB",
-   "games": 7,
+   "games": 8,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 6,
-      "rank": 628,
-      "tied": 47
+      "rank": 644,
+      "tied": 44
      },
      {
       "k": "def_tackle_assists",
       "label": "Ast tkl",
-      "v": 8,
+      "v": 9,
       "rank": null
      },
      {
@@ -6180,8 +6385,9 @@
      {
       "k": "def_interceptions",
       "label": "INT",
-      "v": 0,
-      "rank": null
+      "v": 1,
+      "rank": 73,
+      "tied": 115
      },
      {
       "k": "def_interception_yards",
@@ -6192,9 +6398,9 @@
      {
       "k": "def_pass_defended",
       "label": "PD",
-      "v": 3,
-      "rank": 187,
-      "tied": 64
+      "v": 6,
+      "rank": 88,
+      "tied": 20
      },
      {
       "k": "def_fumbles_forced",
@@ -6301,8 +6507,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 2,
-      "rank": 867,
-      "tied": 112
+      "rank": 884,
+      "tied": 115
      },
      {
       "k": "def_tackle_assists",
@@ -6416,48 +6622,48 @@
    "name": "Jeremy Chinn",
    "pos": "SAF",
    "group": "DB",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 55,
+      "v": 59,
       "rank": 8,
-      "tied": 4
+      "tied": 2
      },
      {
       "k": "def_tackle_assists",
       "label": "Ast tkl",
-      "v": 29,
+      "v": 32,
       "rank": null
      },
      {
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 1,
-      "rank": 220,
-      "tied": 125
+      "rank": 234,
+      "tied": 128
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 2,
-      "rank": 265,
-      "tied": 99
+      "rank": 277,
+      "tied": 98
      },
      {
       "k": "def_interceptions",
       "label": "INT",
       "v": 1,
-      "rank": 68,
+      "rank": 73,
       "tied": 115
      },
      {
@@ -6470,22 +6676,22 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 2,
-      "rank": 251,
-      "tied": 93
+      "rank": 262,
+      "tied": 92
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 2,
       "rank": 18,
-      "tied": 41
+      "tied": 44
      },
      {
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 2,
       "rank": 2,
-      "tied": 17
+      "tied": 21
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -6573,15 +6779,15 @@
    "name": "Treydan Stukes",
    "pos": "SAF",
    "group": "DB",
-   "games": 11,
+   "games": 12,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 31,
-      "rank": 126,
-      "tied": 14
+      "v": 34,
+      "rank": 112,
+      "tied": 11
      },
      {
       "k": "def_tackle_assists",
@@ -6593,8 +6799,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 373,
-      "tied": 166
+      "rank": 386,
+      "tied": 170
      },
      {
       "k": "def_sacks",
@@ -6612,8 +6818,8 @@
       "k": "def_interceptions",
       "label": "INT",
       "v": 2,
-      "rank": 28,
-      "tied": 40
+      "rank": 30,
+      "tied": 43
      },
      {
       "k": "def_interception_yards",
@@ -6625,8 +6831,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 5,
-      "rank": 100,
-      "tied": 42
+      "rank": 108,
+      "tied": 52
      },
      {
       "k": "def_fumbles_forced",
@@ -6726,14 +6932,14 @@
    "name": "Isaiah Pola-Mao",
    "pos": "SAF",
    "group": "DB",
-   "games": 9,
+   "games": 10,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
-      "v": 12,
-      "rank": 393,
+      "v": 13,
+      "rank": 387,
       "tied": 35
      },
      {
@@ -6764,7 +6970,7 @@
       "k": "def_interceptions",
       "label": "INT",
       "v": 1,
-      "rank": 68,
+      "rank": 73,
       "tied": 115
      },
      {
@@ -6777,8 +6983,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 344,
-      "tied": 162
+      "rank": 354,
+      "tied": 165
      },
      {
       "k": "def_fumbles_forced",
@@ -6790,7 +6996,7 @@
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
-      "rank": 19,
+      "rank": 23,
       "tied": 165
      },
      {
@@ -6886,7 +7092,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 979,
+      "rank": 999,
       "tied": 256
      },
      {
@@ -6935,8 +7141,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 59,
-      "tied": 174
+      "rank": 62,
+      "tied": 181
      },
      {
       "k": "fumble_recovery_opp",
@@ -6982,14 +7188,14 @@
    "name": "Matt Gay",
    "pos": "K",
    "group": "SPEC",
-   "games": 12,
+   "games": 13,
    "stats": {
     "Defense": [
      {
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 979,
+      "rank": 999,
       "tied": 256
      },
      {
@@ -7069,20 +7275,20 @@
      {
       "k": "fg_made",
       "label": "FG",
-      "v": 25,
-      "rank": 9,
-      "tied": 3
+      "v": 29,
+      "rank": 2,
+      "tied": 4
      },
      {
       "k": "fg_att",
       "label": "FGA",
-      "v": 27,
+      "v": 32,
       "rank": null
      },
      {
       "k": "fg_pct",
       "label": "FG %",
-      "v": 0.926,
+      "v": 0.906,
       "rank": null
      },
      {
@@ -7095,9 +7301,9 @@
      {
       "k": "fg_made_50_59",
       "label": "50-59",
-      "v": 4,
-      "rank": 15,
-      "tied": 5
+      "v": 5,
+      "rank": 10,
+      "tied": 6
      },
      {
       "k": "pat_made",
@@ -7116,7 +7322,7 @@
      {
       "k": "penalties",
       "label": "Penalties",
-      "v": 2,
+      "v": 3,
       "rank": null
      },
      {
@@ -7176,7 +7382,7 @@
       "k": "passing_yards",
       "label": "Yds",
       "v": 13,
-      "rank": 74,
+      "rank": 76,
       "tied": 2
      },
      {
@@ -7201,14 +7407,14 @@
       "k": "passing_first_downs",
       "label": "1st downs",
       "v": 1,
-      "rank": 66,
+      "rank": 68,
       "tied": 12
      },
      {
       "k": "passing_epa",
       "label": "EPA",
       "v": 2.323,
-      "rank": 30
+      "rank": 33
      },
      {
       "k": "passing_cpoe",
@@ -7246,7 +7452,8 @@
       "k": "pt_inside_20",
       "label": "Inside 20",
       "v": 18,
-      "rank": 16
+      "rank": 19,
+      "tied": 2
      },
      {
       "k": "pt_touchback",

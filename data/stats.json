@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:08:16.317Z",
+ "updated": "2026-12-14T04:57:05.321Z",
  "season": 2026,
  "team": [
   {
@@ -1498,45 +1498,45 @@
     "label": "EPA per play",
     "side": "off",
     "higher": true,
-    "v": 0.001,
+    "v": -0.006,
     "rank": 20,
-    "nfl": 0.017
+    "nfl": 0.019
    },
    {
     "key": "sr",
     "label": "Success rate",
     "side": "off",
     "higher": true,
-    "v": 0.427,
-    "rank": 21,
-    "nfl": 0.445
+    "v": 0.42,
+    "rank": 25,
+    "nfl": 0.446
    },
    {
     "key": "pass",
     "label": "EPA per dropback",
     "side": "off",
     "higher": true,
-    "v": 0.088,
-    "rank": 15,
-    "nfl": 0.058
+    "v": 0.073,
+    "rank": 16,
+    "nfl": 0.06
    },
    {
     "key": "rush",
     "label": "EPA per rush",
     "side": "off",
     "higher": true,
-    "v": -0.149,
+    "v": -0.145,
     "rank": 31,
-    "nfl": -0.048
+    "nfl": -0.044
    },
    {
     "key": "epa",
     "label": "EPA per play allowed",
     "side": "def",
     "higher": false,
-    "v": 0.079,
+    "v": 0.094,
     "rank": 29,
-    "nfl": 0.017
+    "nfl": 0.019
    },
    {
     "key": "sr",
@@ -1545,59 +1545,59 @@
     "higher": false,
     "v": 0.499,
     "rank": 32,
-    "nfl": 0.445
+    "nfl": 0.446
    },
    {
     "key": "pass",
     "label": "EPA per dropback allowed",
     "side": "def",
     "higher": false,
-    "v": 0.156,
-    "rank": 28,
-    "nfl": 0.058
+    "v": 0.177,
+    "rank": 29,
+    "nfl": 0.06
    },
    {
     "key": "rush",
     "label": "EPA per rush allowed",
     "side": "def",
     "higher": false,
-    "v": -0.026,
-    "rank": 25,
-    "nfl": -0.048
+    "v": -0.023,
+    "rank": 24,
+    "nfl": -0.044
    }
   ],
   "passers": [
    {
     "name": "F.Mendoza",
-    "dropbacks": 106,
-    "epa": -0.057,
-    "epaRank": 29,
-    "cpoe": -6.4,
-    "cpoeRank": 38
+    "dropbacks": 144,
+    "epa": -0.075,
+    "epaRank": 30,
+    "cpoe": -9.6,
+    "cpoeRank": 40
    }
   ],
-  "fetched": "2026-12-13T13:08:16.317Z"
+  "fetched": "2026-12-14T04:57:05.321Z"
  },
  "tendencies": {
-  "charted": 1,
+  "charted": 0.941,
   "rows": [
    {
     "key": "passRate",
     "label": "Pass rate",
     "side": "off",
     "fmt": "pct",
-    "v": 0.633,
-    "rank": 10,
-    "nfl": 0.608
+    "v": 0.638,
+    "rank": 7,
+    "nfl": 0.609
    },
    {
     "key": "earlyPass",
     "label": "Early-down pass rate",
     "side": "off",
     "fmt": "pct",
-    "v": 0.583,
-    "rank": 9,
-    "nfl": 0.553
+    "v": 0.587,
+    "rank": 7,
+    "nfl": 0.554
    },
    {
     "key": "shotgun",
@@ -1649,8 +1649,8 @@
     "label": "No huddle",
     "side": "off",
     "fmt": "pct",
-    "v": 0.078,
-    "rank": 11,
+    "v": 0.083,
+    "rank": 9,
     "nfl": 0.07
    },
    {
@@ -1658,9 +1658,9 @@
     "label": "Average depth of target (yds)",
     "side": "off",
     "fmt": "num",
-    "v": 7.9,
-    "rank": 13,
-    "nfl": 7.924
+    "v": 7.962,
+    "rank": 14,
+    "nfl": 7.901
    },
    {
     "key": "blitz",
@@ -1703,18 +1703,18 @@
     "label": "Sack rate",
     "side": "def",
     "fmt": "pct",
-    "v": 0.062,
-    "rank": 18,
-    "nfl": 0.065
+    "v": 0.064,
+    "rank": 17,
+    "nfl": 0.066
    },
    {
     "key": "hitRate",
     "label": "QB hit rate",
     "side": "def",
     "fmt": "pct",
-    "v": 0.144,
+    "v": 0.143,
     "rank": 20,
-    "nfl": 0.153
+    "nfl": 0.152
    }
   ]
  }

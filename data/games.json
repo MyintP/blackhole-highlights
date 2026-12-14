@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:14:36.390Z",
+ "updated": "2026-12-14T04:57:05.321Z",
  "games": {
   "401872928": {
    "id": "401872928",
@@ -2007,7 +2007,11 @@
      }
     ]
    },
-   "recap": null,
+   "recap": {
+    "title": "Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut",
+    "link": "https://www.espn.com/nfl/recap?gameId=401873118",
+    "desc": "— Chargers coach Jim Harbaugh deflected questions about whether he should have made Shane Day the play-caller earlier in the season."
+   },
    "attendance": 62411
   }
  }

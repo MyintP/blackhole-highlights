@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:14:36.390Z",
+ "updated": "2026-12-14T04:57:05.321Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -91,7 +91,11 @@
     "line": "8 SOLO"
    }
   ],
-  "recap": null
+  "recap": {
+   "title": "Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873118",
+   "desc": "— Chargers coach Jim Harbaugh deflected questions about whether he should have made Shane Day the play-caller earlier in the season."
+  }
  },
  "schedule": {
   "bye": 13,
@@ -232,7 +236,7 @@
      "name": "Bills",
      "location": "Buffalo",
      "abbr": "BUF",
-     "record": "10-2"
+     "record": "11-2"
     },
     "tv": "CBS",
     "state": "post",
@@ -257,7 +261,7 @@
      "name": "Rams",
      "location": "Los Angeles",
      "abbr": "LAR",
-     "record": "7-5"
+     "record": "7-6"
     },
     "tv": "Fox",
     "state": "post",
@@ -307,7 +311,7 @@
      "name": "49ers",
      "location": "San Francisco",
      "abbr": "SF",
-     "record": "11-1"
+     "record": "12-1"
     },
     "tv": "Fox",
     "state": "post",
@@ -332,7 +336,7 @@
      "name": "Seahawks",
      "location": "Seattle",
      "abbr": "SEA",
-     "record": "7-5"
+     "record": "8-5"
     },
     "tv": "CBS",
     "state": "post",
@@ -627,12 +631,12 @@
    {
     "id": "2",
     "name": "Buffalo",
-    "w": 10,
+    "w": 11,
     "l": 2,
     "t": 0,
-    "pct": ".833",
+    "pct": ".846",
     "seed": 1,
-    "diff": "+106",
+    "diff": "+109",
     "us": false
    },
    {
@@ -874,7 +878,7 @@
     },
     "them": {
      "v": 20.692307692307693,
-     "rank": "11th"
+     "rank": "10th"
     },
     "higher": false
    }
@@ -938,6 +942,13 @@
     "injury": "Achilles",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
+   },
+   {
+    "name": "Jack Bech",
+    "pos": "WR",
+    "injury": "Concussion",
+    "status": "Questionable",
+    "ret": "2026-12-20"
    },
    {
     "name": "Spencer Burford",
@@ -1040,72 +1051,108 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "game 14": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-14T00:14:36.390Z"
+   "at": "2026-12-14T04:57:05.321Z"
   }
  },
- "nflverseTried": "2026-12-13T13:08:16.317Z"
+ "nflverseTried": "2026-12-14T04:57:05.321Z"
 }
