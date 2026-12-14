@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:57:05.321Z",
+ "updated": "2026-12-14T22:16:26.580Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -813,11 +813,11 @@
    {
     "label": "Points / game",
     "us": {
-     "v": 24.25,
-     "rank": "11th"
+     "v": 23.77,
+     "rank": "T-12th"
     },
     "them": {
-     "v": 23.5,
+     "v": 23.54,
      "rank": "14th"
     },
     "higher": true
@@ -825,11 +825,11 @@
    {
     "label": "Total offense",
     "us": {
-     "v": 325.667,
-     "rank": "24th"
+     "v": 334.538,
+     "rank": "22nd"
     },
     "them": {
-     "v": 296.5,
+     "v": 302.462,
      "rank": "30th"
     },
     "higher": true
@@ -837,11 +837,11 @@
    {
     "label": "Passing offense",
     "us": {
-     "v": 248.75,
-     "rank": "11th"
+     "v": 253.308,
+     "rank": "9th"
     },
     "them": {
-     "v": 199.667,
+     "v": 208.462,
      "rank": "27th"
     },
     "higher": true
@@ -849,11 +849,11 @@
    {
     "label": "Rushing offense",
     "us": {
-     "v": 76.9,
+     "v": 81.2,
      "rank": "31st"
     },
     "them": {
-     "v": 96.8,
+     "v": 94,
      "rank": "27th"
     },
     "higher": true
@@ -861,11 +861,11 @@
    {
     "label": "Yards allowed",
     "us": {
-     "v": 391.2,
+     "v": 390.4,
      "rank": null
     },
     "them": {
-     "v": 354.3,
+     "v": 350.1,
      "rank": null
     },
     "higher": false
@@ -888,23 +888,9 @@
   "gameId": "401873137",
   "us": [
    {
-    "name": "Carter Runyon",
-    "pos": "TE",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Dont'e Thornton Jr.",
-    "pos": "WR",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Dalton Johnson",
-    "pos": "S",
-    "injury": "Coach's Decision",
+    "name": "JJ Pegues",
+    "pos": "DT",
+    "injury": "Elbow",
     "status": "Out",
     "ret": "2026-12-20"
    },
@@ -916,34 +902,6 @@
     "ret": "2026-12-20"
    },
    {
-    "name": "JJ Pegues",
-    "pos": "DT",
-    "injury": "Elbow",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Malik Benson",
-    "pos": "WR",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Thomas Booker IV",
-    "pos": "DT",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Jackson Powers-Johnson",
-    "pos": "G",
-    "injury": "Achilles",
-    "status": "Injured Reserve",
-    "ret": "2027-02-15"
-   },
-   {
     "name": "Jack Bech",
     "pos": "WR",
     "injury": "Concussion",
@@ -953,40 +911,12 @@
    {
     "name": "Spencer Burford",
     "pos": "G",
-    "injury": "Head",
+    "injury": "Concussion",
     "status": "Questionable",
-    "ret": "2026-12-13"
+    "ret": "2026-12-20"
    }
   ],
   "them": [
-   {
-    "name": "Sam Ehlinger",
-    "pos": "QB",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Tyler Onyedim",
-    "pos": "DT",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Kage Casey",
-    "pos": "OT",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Dallen Bentley",
-    "pos": "TE",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2026-12-20"
-   },
    {
     "name": "Taylor Rapp",
     "pos": "S",
@@ -1015,23 +945,23 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "632",
+   "value": "843",
    "unit": "YDS",
-   "line": "52/89, 4 TD, 1 INT"
+   "line": "69/122, 4 TD, 1 INT"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "501",
+   "value": "555",
    "unit": "YDS",
-   "line": "149 CAR, 1 TD"
+   "line": "165 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
    "name": "Brock Bowers",
-   "value": "676",
+   "value": "731",
    "unit": "YDS",
-   "line": "50 REC, 6 TD"
+   "line": "53 REC, 6 TD"
   },
   {
    "cat": "Sacks",
@@ -1043,116 +973,112 @@
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "129",
+   "value": "139",
    "unit": "TOT",
-   "line": "129"
+   "line": "139"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
-  },
-  "game 14": {
-   "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse play-by-play": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse charting": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse player stats": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse PFR def": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse PFR rec": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse PFR rush": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse PFR pass": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse snap counts": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "nflverse player profiles": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "videos": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-14T04:57:05.321Z"
+   "at": "2026-12-14T22:16:26.580Z"
   }
  },
- "nflverseTried": "2026-12-14T04:57:05.321Z"
+ "nflverseTried": "2026-12-14T22:16:26.580Z"
 }

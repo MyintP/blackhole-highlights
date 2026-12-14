@@ -1,90 +1,90 @@
 {
- "updated": "2026-12-14T04:57:05.321Z",
+ "updated": "2026-12-14T22:16:26.580Z",
  "season": 2026,
  "team": [
   {
    "key": "totalPointsPerGame",
    "label": "Points per game",
-   "value": "24.3",
-   "v": 24.25,
-   "rank": "11th"
+   "value": "23.8",
+   "v": 23.77,
+   "rank": "T-12th"
   },
   {
    "key": "yardsPerGame",
    "label": "Total yards per game",
-   "value": "325.7",
-   "v": 325.667,
-   "rank": "24th"
+   "value": "334.5",
+   "v": 334.538,
+   "rank": "22nd"
   },
   {
    "key": "passingYardsPerGame",
    "label": "Passing yards per game",
-   "value": "248.8",
-   "v": 248.75,
-   "rank": "11th"
+   "value": "253.3",
+   "v": 253.308,
+   "rank": "9th"
   },
   {
    "key": "rushingYardsPerGame",
    "label": "Rushing yards per game",
-   "value": "76.9",
-   "v": 76.9,
+   "value": "81.2",
+   "v": 81.2,
    "rank": "31st"
   },
   {
    "key": "yardsPerRushAttempt",
    "label": "Yards per rush",
-   "value": "3.0",
-   "v": 3,
+   "value": "3.2",
+   "v": 3.2,
    "rank": "32nd"
   },
   {
    "key": "completionPct",
    "label": "Completion %",
-   "value": "63.0",
-   "v": 63,
-   "rank": "19th"
+   "value": "61.9",
+   "v": 61.9,
+   "rank": "24th"
   },
   {
    "key": "QBRating",
    "label": "Passer rating",
-   "value": "95.8",
-   "v": 95.8,
-   "rank": "10th"
+   "value": "94.2",
+   "v": 94.2,
+   "rank": "13th"
   },
   {
    "key": "thirdDownConvPct",
    "label": "3rd-down conversion %",
-   "value": "42.24",
-   "v": 42.236,
-   "rank": "8th"
+   "value": "42.22",
+   "v": 42.222,
+   "rank": "9th"
   },
   {
    "key": "redzoneScoringPct",
    "label": "Red-zone scoring %",
-   "value": "87.50",
-   "v": 87.5,
-   "rank": "14th"
+   "value": "86.36",
+   "v": 86.36,
+   "rank": "18th"
   },
   {
    "key": "turnOverDifferential",
    "label": "Turnover differential",
-   "value": "4",
-   "v": 4,
-   "rank": "T-9th"
+   "value": "5",
+   "v": 5,
+   "rank": "T-8th"
   },
   {
    "key": "sacks",
    "label": "Defensive sacks",
-   "value": "26",
-   "v": 26,
+   "value": "29",
+   "v": 29,
    "rank": "20th"
   },
   {
    "key": "interceptions",
    "label": "Interceptions",
-   "value": "8",
-   "v": 8,
-   "rank": "T-20th"
+   "value": "9",
+   "v": 9,
+   "rank": "T-16th"
   }
  ],
  "players": [
@@ -97,8 +97,16 @@
      "name": "Fernando Mendoza",
      "pos": "QB",
      "link": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza",
-     "value": 632,
-     "line": "632"
+     "value": 843,
+     "line": "843"
+    },
+    {
+     "id": "4260394",
+     "name": "Aidan O'Connell",
+     "pos": "QB",
+     "link": "https://www.espn.com/nfl/player/_/id/4260394/aidan-oconnell",
+     "value": 92,
+     "line": "92"
     },
     {
      "id": "3686689",
@@ -107,6 +115,14 @@
      "link": "https://www.espn.com/nfl/player/_/id/3686689/aj-cole",
      "value": 13,
      "line": "13"
+    },
+    {
+     "id": "4890973",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "link": "https://www.espn.com/nfl/player/_/id/4890973/ashton-jeanty",
+     "value": 5,
+     "line": "5"
     }
    ]
   },
@@ -119,32 +135,32 @@
      "name": "Ashton Jeanty",
      "pos": "RB",
      "link": "https://www.espn.com/nfl/player/_/id/4890973/ashton-jeanty",
-     "value": 501,
-     "line": "501"
+     "value": 555,
+     "line": "555"
     },
     {
      "id": "4686658",
      "name": "Mike Washington Jr.",
      "pos": "RB",
      "link": "https://www.espn.com/nfl/player/_/id/4686658/mike-washington-jr",
-     "value": 359,
-     "line": "359"
+     "value": 417,
+     "line": "417"
     },
     {
      "id": "4837248",
      "name": "Fernando Mendoza",
      "pos": "QB",
      "link": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza",
-     "value": 57,
-     "line": "57"
+     "value": 76,
+     "line": "76"
     },
     {
      "id": "4366963",
      "name": "Dylan Laube",
      "pos": "RB",
      "link": "https://www.espn.com/nfl/player/_/id/4366963/dylan-laube",
-     "value": 9,
-     "line": "9"
+     "value": 11,
+     "line": "11"
     },
     {
      "id": "4429086",
@@ -181,56 +197,56 @@
      "name": "Brock Bowers",
      "pos": "TE",
      "link": "https://www.espn.com/nfl/player/_/id/4432665/brock-bowers",
-     "value": 676,
-     "line": "676"
+     "value": 731,
+     "line": "731"
     },
     {
      "id": "4428718",
      "name": "Tre Tucker",
      "pos": "WR",
      "link": "https://www.espn.com/nfl/player/_/id/4428718/tre-tucker",
-     "value": 612,
-     "line": "612"
+     "value": 699,
+     "line": "699"
     },
     {
      "id": "4890973",
      "name": "Ashton Jeanty",
      "pos": "RB",
      "link": "https://www.espn.com/nfl/player/_/id/4890973/ashton-jeanty",
-     "value": 573,
-     "line": "573"
+     "value": 602,
+     "line": "602"
     },
     {
      "id": "4429086",
      "name": "Michael Mayer",
      "pos": "TE",
      "link": "https://www.espn.com/nfl/player/_/id/4429086/michael-mayer",
-     "value": 481,
-     "line": "481"
+     "value": 508,
+     "line": "508"
     },
     {
      "id": "4603186",
      "name": "Jack Bech",
      "pos": "WR",
      "link": "https://www.espn.com/nfl/player/_/id/4603186/jack-bech",
-     "value": 158,
-     "line": "158"
+     "value": 212,
+     "line": "212"
     },
     {
      "id": "4382466",
      "name": "Jalen Nailor",
      "pos": "WR",
      "link": "https://www.espn.com/nfl/player/_/id/4382466/jalen-nailor",
-     "value": 137,
-     "line": "137"
+     "value": 144,
+     "line": "144"
     },
     {
      "id": "4045305",
      "name": "Ian Thomas",
      "pos": "TE",
      "link": "https://www.espn.com/nfl/player/_/id/4045305/ian-thomas",
-     "value": 92,
-     "line": "92"
+     "value": 105,
+     "line": "105"
     }
    ]
   },
@@ -243,48 +259,48 @@
      "name": "Nakobe Dean",
      "pos": "LB",
      "link": "https://www.espn.com/nfl/player/_/id/4426340/nakobe-dean",
-     "value": 129,
-     "line": "129"
+     "value": 139,
+     "line": "139"
     },
     {
      "id": "4379416",
      "name": "Quay Walker",
      "pos": "LB",
      "link": "https://www.espn.com/nfl/player/_/id/4379416/quay-walker",
-     "value": 98,
-     "line": "98"
+     "value": 102,
+     "line": "102"
     },
     {
      "id": "4043169",
      "name": "Jeremy Chinn",
      "pos": "S",
      "link": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn",
-     "value": 83,
-     "line": "83"
+     "value": 90,
+     "line": "90"
     },
     {
      "id": "4697757",
      "name": "Treydan Stukes",
      "pos": "S",
      "link": "https://www.espn.com/nfl/player/_/id/4697757/treydan-stukes",
-     "value": 55,
-     "line": "55"
-    },
-    {
-     "id": "4259561",
-     "name": "Eric Stokes",
-     "pos": "CB",
-     "link": "https://www.espn.com/nfl/player/_/id/4259561/eric-stokes",
-     "value": 48,
-     "line": "48"
+     "value": 58,
+     "line": "58"
     },
     {
      "id": "3121003",
      "name": "Taron Johnson",
      "pos": "CB",
      "link": "https://www.espn.com/nfl/player/_/id/3121003/taron-johnson",
-     "value": 44,
-     "line": "44"
+     "value": 52,
+     "line": "52"
+    },
+    {
+     "id": "4259561",
+     "name": "Eric Stokes",
+     "pos": "CB",
+     "link": "https://www.espn.com/nfl/player/_/id/4259561/eric-stokes",
+     "value": 52,
+     "line": "52"
     },
     {
      "id": "3916655",
@@ -299,8 +315,8 @@
      "name": "Kwity Paye",
      "pos": "DE",
      "link": "https://www.espn.com/nfl/player/_/id/4258194/kwity-paye",
-     "value": 33,
-     "line": "33"
+     "value": 36,
+     "line": "36"
     }
    ]
   },
@@ -321,8 +337,8 @@
      "name": "Kwity Paye",
      "pos": "DE",
      "link": "https://www.espn.com/nfl/player/_/id/4258194/kwity-paye",
-     "value": 4,
-     "line": "4"
+     "value": 5,
+     "line": "5"
     },
     {
      "id": "4239719",
@@ -333,6 +349,14 @@
      "line": "3.5"
     },
     {
+     "id": "4379416",
+     "name": "Quay Walker",
+     "pos": "LB",
+     "link": "https://www.espn.com/nfl/player/_/id/4379416/quay-walker",
+     "value": 2.5,
+     "line": "2.5"
+    },
+    {
      "id": "4426340",
      "name": "Nakobe Dean",
      "pos": "LB",
@@ -341,34 +365,26 @@
      "line": "2.5"
     },
     {
-     "id": "4379416",
-     "name": "Quay Walker",
-     "pos": "LB",
-     "link": "https://www.espn.com/nfl/player/_/id/4379416/quay-walker",
+     "id": "4259561",
+     "name": "Eric Stokes",
+     "pos": "CB",
+     "link": "https://www.espn.com/nfl/player/_/id/4259561/eric-stokes",
      "value": 2,
      "line": "2"
+    },
+    {
+     "id": "4429109",
+     "name": "Tonka Hemingway",
+     "pos": "DT",
+     "link": "https://www.espn.com/nfl/player/_/id/4429109/tonka-hemingway",
+     "value": 1.5,
+     "line": "1.5"
     },
     {
      "id": "3045172",
      "name": "Folorunso Fatukasi",
      "pos": "DT",
      "link": "https://www.espn.com/nfl/player/_/id/3045172/folorunso-fatukasi",
-     "value": 1,
-     "line": "1"
-    },
-    {
-     "id": "4034530",
-     "name": "Chris Williams",
-     "pos": "DT",
-     "link": "https://www.espn.com/nfl/player/_/id/4034530/chris-williams",
-     "value": 1,
-     "line": "1"
-    },
-    {
-     "id": "4043169",
-     "name": "Jeremy Chinn",
-     "pos": "S",
-     "link": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn",
      "value": 1,
      "line": "1"
     }
@@ -417,6 +433,14 @@
      "link": "https://www.espn.com/nfl/player/_/id/4426340/nakobe-dean",
      "value": 1,
      "line": "1"
+    },
+    {
+     "id": "5157289",
+     "name": "Jermod McCoy",
+     "pos": "CB",
+     "link": "https://www.espn.com/nfl/player/_/id/5157289/jermod-mccoy",
+     "value": 1,
+     "line": "1"
     }
    ]
   }
@@ -457,7 +481,7 @@
    "pos": "TE",
    "posName": "Tight End",
    "group": "Offense",
-   "age": 23,
+   "age": 24,
    "ht": "6' 4\"",
    "wt": "235 lbs",
    "exp": 3,
@@ -1500,7 +1524,7 @@
     "higher": true,
     "v": -0.006,
     "rank": 20,
-    "nfl": 0.019
+    "nfl": 0.021
    },
    {
     "key": "sr",
@@ -1508,8 +1532,8 @@
     "side": "off",
     "higher": true,
     "v": 0.42,
-    "rank": 25,
-    "nfl": 0.446
+    "rank": 26,
+    "nfl": 0.447
    },
    {
     "key": "pass",
@@ -1518,7 +1542,7 @@
     "higher": true,
     "v": 0.073,
     "rank": 16,
-    "nfl": 0.06
+    "nfl": 0.062
    },
    {
     "key": "rush",
@@ -1526,7 +1550,7 @@
     "side": "off",
     "higher": true,
     "v": -0.145,
-    "rank": 31,
+    "rank": 32,
     "nfl": -0.044
    },
    {
@@ -1536,7 +1560,7 @@
     "higher": false,
     "v": 0.094,
     "rank": 29,
-    "nfl": 0.019
+    "nfl": 0.021
    },
    {
     "key": "sr",
@@ -1545,7 +1569,7 @@
     "higher": false,
     "v": 0.499,
     "rank": 32,
-    "nfl": 0.446
+    "nfl": 0.447
    },
    {
     "key": "pass",
@@ -1554,7 +1578,7 @@
     "higher": false,
     "v": 0.177,
     "rank": 29,
-    "nfl": 0.06
+    "nfl": 0.062
    },
    {
     "key": "rush",
@@ -1562,7 +1586,7 @@
     "side": "def",
     "higher": false,
     "v": -0.023,
-    "rank": 24,
+    "rank": 23,
     "nfl": -0.044
    }
   ],
@@ -1576,10 +1600,10 @@
     "cpoeRank": 40
    }
   ],
-  "fetched": "2026-12-14T04:57:05.321Z"
+  "fetched": "2026-12-14T22:16:26.580Z"
  },
  "tendencies": {
-  "charted": 0.941,
+  "charted": 0.936,
   "rows": [
    {
     "key": "passRate",
@@ -1660,7 +1684,7 @@
     "fmt": "num",
     "v": 7.962,
     "rank": 14,
-    "nfl": 7.901
+    "nfl": 7.9
    },
    {
     "key": "blitz",
@@ -1705,7 +1729,7 @@
     "fmt": "pct",
     "v": 0.064,
     "rank": 17,
-    "nfl": 0.066
+    "nfl": 0.065
    },
    {
     "key": "hitRate",
@@ -1713,7 +1737,7 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.143,
-    "rank": 20,
+    "rank": 19,
     "nfl": 0.152
    }
   ]
