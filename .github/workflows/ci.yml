@@ -4,7 +4,6 @@ name: Checks
 on:
   push:
     branches: [main]
-    paths-ignore: ["data/**"]
   pull_request:
 
 permissions:
