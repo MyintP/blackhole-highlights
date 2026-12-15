@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:58:07.121Z",
+ "updated": "2026-12-15T16:39:11.867Z",
  "season": 2026,
  "team": [
   {
@@ -1524,7 +1524,7 @@
     "higher": true,
     "v": -0.006,
     "rank": 20,
-    "nfl": 0.021
+    "nfl": 0.02
    },
    {
     "key": "sr",
@@ -1542,7 +1542,7 @@
     "higher": true,
     "v": 0.073,
     "rank": 16,
-    "nfl": 0.062
+    "nfl": 0.061
    },
    {
     "key": "rush",
@@ -1560,7 +1560,7 @@
     "higher": false,
     "v": 0.094,
     "rank": 29,
-    "nfl": 0.021
+    "nfl": 0.02
    },
    {
     "key": "sr",
@@ -1578,7 +1578,7 @@
     "higher": false,
     "v": 0.177,
     "rank": 29,
-    "nfl": 0.062
+    "nfl": 0.061
    },
    {
     "key": "rush",
@@ -1600,10 +1600,10 @@
     "cpoeRank": 40
    }
   ],
-  "fetched": "2026-12-14T22:16:26.580Z"
+  "fetched": "2026-12-15T16:39:11.867Z"
  },
  "tendencies": {
-  "charted": 0.936,
+  "charted": 0.996,
   "rows": [
    {
     "key": "passRate",
@@ -1612,7 +1612,7 @@
     "fmt": "pct",
     "v": 0.638,
     "rank": 7,
-    "nfl": 0.609
+    "nfl": 0.608
    },
    {
     "key": "earlyPass",
@@ -1620,7 +1620,7 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.587,
-    "rank": 7,
+    "rank": 6,
     "nfl": 0.554
    },
    {
@@ -1628,17 +1628,17 @@
     "label": "Shotgun or pistol",
     "side": "off",
     "fmt": "pct",
-    "v": 0.579,
-    "rank": 24,
-    "nfl": 0.625
+    "v": 0.595,
+    "rank": 23,
+    "nfl": 0.628
    },
    {
     "key": "motion",
     "label": "Motion at the snap",
     "side": "off",
     "fmt": "pct",
-    "v": 0.599,
-    "rank": 11,
+    "v": 0.574,
+    "rank": 15,
     "nfl": 0.585
    },
    {
@@ -1646,17 +1646,17 @@
     "label": "Play action (of dropbacks)",
     "side": "off",
     "fmt": "pct",
-    "v": 0.244,
+    "v": 0.237,
     "rank": 12,
-    "nfl": 0.229
+    "nfl": 0.227
    },
    {
     "key": "screen",
     "label": "Screens (of passes)",
     "side": "off",
     "fmt": "pct",
-    "v": 0.09,
-    "rank": 15,
+    "v": 0.089,
+    "rank": 16,
     "nfl": 0.085
    },
    {
@@ -1664,7 +1664,7 @@
     "label": "RPOs",
     "side": "off",
     "fmt": "pct",
-    "v": 0.033,
+    "v": 0.031,
     "rank": 23,
     "nfl": 0.055
    },
@@ -1684,24 +1684,24 @@
     "fmt": "num",
     "v": 7.962,
     "rank": 14,
-    "nfl": 7.9
+    "nfl": 7.902
    },
    {
     "key": "blitz",
     "label": "Blitz rate (of dropbacks)",
     "side": "def",
     "fmt": "pct",
-    "v": 0.285,
-    "rank": 17,
-    "nfl": 0.312
+    "v": 0.298,
+    "rank": 16,
+    "nfl": 0.313
    },
    {
     "key": "rushers",
     "label": "Pass rushers per dropback",
     "side": "def",
     "fmt": "num",
-    "v": 4.332,
-    "rank": 21,
+    "v": 4.355,
+    "rank": 20,
     "nfl": 4.393
    },
    {
@@ -1709,18 +1709,18 @@
     "label": "8+ in the box (of runs)",
     "side": "def",
     "fmt": "pct",
-    "v": 0.03,
-    "rank": 27,
-    "nfl": 0.081
+    "v": 0.049,
+    "rank": 22,
+    "nfl": 0.079
    },
    {
     "key": "box",
     "label": "Defenders in the box",
     "side": "def",
     "fmt": "num",
-    "v": 6.252,
-    "rank": 26,
-    "nfl": 6.372
+    "v": 6.271,
+    "rank": 23,
+    "nfl": 6.363
    },
    {
     "key": "sackRate",

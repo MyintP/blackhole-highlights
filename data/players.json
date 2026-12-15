@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T22:16:26.580Z",
+ "fetched": "2026-12-15T16:39:11.867Z",
  "throughWeek": 14,
  "players": [
   {
@@ -254,7 +254,7 @@
       "k": "passing_epa",
       "label": "EPA",
       "v": 1.889,
-      "rank": 34
+      "rank": 33
      },
      {
       "k": "passing_cpoe",
@@ -331,7 +331,7 @@
       "k": "passing_epa",
       "label": "EPA",
       "v": 0.077,
-      "rank": 47
+      "rank": 46
      },
      {
       "k": "passing_cpoe",
@@ -385,7 +385,7 @@
       "k": "targets",
       "label": "Tgt",
       "v": 79,
-      "rank": 34,
+      "rank": 35,
       "tied": 2
      },
      {
@@ -399,7 +399,7 @@
       "k": "receiving_yards",
       "label": "Yds",
       "v": 602,
-      "rank": 37
+      "rank": 38
      },
      {
       "k": "receiving_tds",
@@ -431,7 +431,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 10.81,
-      "rank": 77
+      "rank": 78
      }
     ],
     "Defense": [
@@ -439,8 +439,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 999,
-      "tied": 257
+      "rank": 1001,
+      "tied": 256
      },
      {
       "k": "def_tackle_assists",
@@ -620,7 +620,7 @@
       "k": "receiving_yards_after_catch",
       "label": "YAC",
       "v": 19,
-      "rank": 330,
+      "rank": 331,
       "tied": 6
      },
      {
@@ -750,14 +750,14 @@
       "k": "receptions",
       "label": "Rec",
       "v": 5,
-      "rank": 310,
-      "tied": 22
+      "rank": 311,
+      "tied": 21
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
       "v": 21,
-      "rank": 380,
+      "rank": 381,
       "tied": 3
      },
      {
@@ -771,7 +771,7 @@
       "label": "YAC",
       "v": 21,
       "rank": 319,
-      "tied": 6
+      "tied": 7
      },
      {
       "k": "receiving_first_downs",
@@ -790,7 +790,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 0.044,
-      "rank": 301
+      "rank": 300
      }
     ],
     "Defense": [
@@ -799,7 +799,7 @@
       "label": "Solo tkl",
       "v": 3,
       "rank": 793,
-      "tied": 91
+      "tied": 93
      },
      {
       "k": "def_tackle_assists",
@@ -1014,7 +1014,7 @@
       "label": "Rec",
       "v": 6,
       "rank": 289,
-      "tied": 21
+      "tied": 22
      },
      {
       "k": "receiving_yards",
@@ -1052,7 +1052,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 3.274,
-      "rank": 174
+      "rank": 173
      }
     ],
     "Defense": [
@@ -1061,7 +1061,7 @@
       "label": "Solo tkl",
       "v": 3,
       "rank": 793,
-      "tied": 91
+      "tied": 93
      },
      {
       "k": "def_tackle_assists",
@@ -1234,21 +1234,21 @@
       "k": "targets",
       "label": "Tgt",
       "v": 77,
-      "rank": 39,
+      "rank": 40,
       "tied": 3
      },
      {
       "k": "receptions",
       "label": "Rec",
       "v": 42,
-      "rank": 60,
+      "rank": 61,
       "tied": 5
      },
      {
       "k": "receiving_yards",
       "label": "Yds",
       "v": 699,
-      "rank": 31
+      "rank": 32
      },
      {
       "k": "receiving_tds",
@@ -1261,7 +1261,7 @@
       "k": "receiving_yards_after_catch",
       "label": "YAC",
       "v": 168,
-      "rank": 101,
+      "rank": 103,
       "tied": 3
      },
      {
@@ -1281,7 +1281,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 9.494,
-      "rank": 92
+      "rank": 93
      }
     ],
     "Defense": [
@@ -1289,8 +1289,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 999,
-      "tied": 257
+      "rank": 1001,
+      "tied": 256
      },
      {
       "k": "def_tackle_assists",
@@ -1429,7 +1429,7 @@
       "k": "targets",
       "label": "Tgt",
       "v": 41,
-      "rank": 120,
+      "rank": 121,
       "tied": 4
      },
      {
@@ -1510,15 +1510,15 @@
       "k": "targets",
       "label": "Tgt",
       "v": 27,
-      "rank": 172,
+      "rank": 173,
       "tied": 9
      },
      {
       "k": "receptions",
       "label": "Rec",
       "v": 19,
-      "rank": 163,
-      "tied": 11
+      "rank": 164,
+      "tied": 10
      },
      {
       "k": "receiving_yards",
@@ -1530,8 +1530,8 @@
       "k": "receiving_tds",
       "label": "TD",
       "v": 2,
-      "rank": 90,
-      "tied": 59
+      "rank": 91,
+      "tied": 58
      },
      {
       "k": "receiving_yards_after_catch",
@@ -1557,7 +1557,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 7.848,
-      "rank": 111
+      "rank": 113
      }
     ],
     "Defense": [
@@ -1565,8 +1565,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 999,
-      "tied": 257
+      "rank": 1001,
+      "tied": 256
      },
      {
       "k": "def_tackle_assists",
@@ -1753,7 +1753,7 @@
       "label": "1st downs",
       "v": 1,
       "rank": 349,
-      "tied": 67
+      "tied": 68
      },
      {
       "k": "target_share",
@@ -1765,7 +1765,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 0.602,
-      "rank": 265
+      "rank": 264
      }
     ],
     "Defense": [
@@ -1774,7 +1774,7 @@
       "label": "Solo tkl",
       "v": 5,
       "rank": 690,
-      "tied": 54
+      "tied": 55
      },
      {
       "k": "def_tackle_assists",
@@ -1822,8 +1822,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
@@ -2126,7 +2126,7 @@
       "label": "1st downs",
       "v": 1,
       "rank": 349,
-      "tied": 67
+      "tied": 68
      },
      {
       "k": "target_share",
@@ -2138,7 +2138,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 2.559,
-      "rank": 193
+      "rank": 192
      }
     ],
     "Returns": [
@@ -2187,7 +2187,7 @@
    },
    "jersey": "83",
    "link": "https://www.espn.com/nfl/player/_/id/4374187/deven-thompkins",
-   "status": "Offense"
+   "status": "Practice squad"
   },
   {
    "id": "michael-mayer",
@@ -2248,7 +2248,7 @@
       "k": "receptions",
       "label": "Rec",
       "v": 50,
-      "rank": 39,
+      "rank": 40,
       "tied": 5
      },
      {
@@ -2261,8 +2261,8 @@
       "k": "receiving_tds",
       "label": "TD",
       "v": 2,
-      "rank": 90,
-      "tied": 59
+      "rank": 91,
+      "tied": 58
      },
      {
       "k": "receiving_yards_after_catch",
@@ -2288,7 +2288,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 8.635,
-      "rank": 99
+      "rank": 102
      }
     ],
     "Defense": [
@@ -2296,8 +2296,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 999,
-      "tied": 257
+      "rank": 1001,
+      "tied": 256
      },
      {
       "k": "def_tackle_assists",
@@ -2475,14 +2475,14 @@
       "k": "targets",
       "label": "Tgt",
       "v": 78,
-      "rank": 36,
+      "rank": 37,
       "tied": 3
      },
      {
       "k": "receptions",
       "label": "Rec",
       "v": 53,
-      "rank": 34,
+      "rank": 35,
       "tied": 2
      },
      {
@@ -2508,7 +2508,7 @@
       "k": "receiving_first_downs",
       "label": "1st downs",
       "v": 38,
-      "rank": 17,
+      "rank": 18,
       "tied": 3
      },
      {
@@ -2602,15 +2602,15 @@
       "k": "receiving_yards",
       "label": "Yds",
       "v": 105,
-      "rank": 228,
-      "tied": 4
+      "rank": 229,
+      "tied": 3
      },
      {
       "k": "receiving_tds",
       "label": "TD",
       "v": 2,
-      "rank": 90,
-      "tied": 59
+      "rank": 91,
+      "tied": 58
      },
      {
       "k": "receiving_yards_after_catch",
@@ -2623,8 +2623,8 @@
       "k": "receiving_first_downs",
       "label": "1st downs",
       "v": 6,
-      "rank": 205,
-      "tied": 14
+      "rank": 206,
+      "tied": 13
      },
      {
       "k": "target_share",
@@ -2636,7 +2636,7 @@
       "k": "receiving_epa",
       "label": "EPA",
       "v": 9.385,
-      "rank": 95
+      "rank": 96
      }
     ]
    },
@@ -2669,8 +2669,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 999,
-      "tied": 257
+      "rank": 1001,
+      "tied": 256
      },
      {
       "k": "def_tackle_assists",
@@ -3213,8 +3213,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 19,
-      "rank": 272,
-      "tied": 18
+      "rank": 274,
+      "tied": 20
      },
      {
       "k": "def_tackle_assists",
@@ -3234,7 +3234,7 @@
       "label": "Sacks",
       "v": 5.5,
       "rank": 35,
-      "tied": 7
+      "tied": 8
      },
      {
       "k": "def_qb_hits",
@@ -3259,22 +3259,22 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 3,
-      "rank": 203,
-      "tied": 59
+      "rank": 204,
+      "tied": 58
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
       "rank": 23,
-      "tied": 166
+      "tied": 167
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -3383,20 +3383,20 @@
       "label": "TFL",
       "v": 5,
       "rank": 117,
-      "tied": 42
+      "tied": 43
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 5,
-      "rank": 42,
-      "tied": 13
+      "rank": 43,
+      "tied": 14
      },
      {
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 10,
-      "rank": 67,
+      "rank": 68,
       "tied": 13
      },
      {
@@ -3496,8 +3496,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 8,
-      "rank": 561,
-      "tied": 44
+      "rank": 563,
+      "tied": 42
      },
      {
       "k": "def_tackle_assists",
@@ -3509,14 +3509,14 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
       "label": "Sacks",
       "v": 3.5,
-      "rank": 86,
+      "rank": 87,
       "tied": 10
      },
      {
@@ -3549,7 +3549,7 @@
       "label": "FF",
       "v": 2,
       "rank": 18,
-      "tied": 44
+      "tied": 45
      },
      {
       "k": "fumble_recovery_opp",
@@ -3725,8 +3725,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 4,
-      "rank": 744,
-      "tied": 49
+      "rank": 745,
+      "tied": 48
      },
      {
       "k": "def_tackle_assists",
@@ -3738,8 +3738,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
@@ -3752,8 +3752,8 @@
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 2,
-      "rank": 278,
-      "tied": 97
+      "rank": 280,
+      "tied": 95
      },
      {
       "k": "def_interceptions",
@@ -3777,8 +3777,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
@@ -3882,8 +3882,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
@@ -3896,8 +3896,8 @@
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 2,
-      "rank": 278,
-      "tied": 97
+      "rank": 280,
+      "tied": 95
      },
      {
       "k": "def_interceptions",
@@ -3915,15 +3915,15 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 355,
-      "tied": 164
+      "rank": 356,
+      "tied": 163
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
@@ -4027,8 +4027,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 2,
-      "rank": 286,
-      "tied": 100
+      "rank": 287,
+      "tied": 101
      },
      {
       "k": "def_sacks",
@@ -4061,7 +4061,7 @@
       "label": "PD",
       "v": 4,
       "rank": 161,
-      "tied": 42
+      "tied": 43
      },
      {
       "k": "def_fumbles_forced",
@@ -4142,8 +4142,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 10,
-      "rank": 482,
-      "tied": 46
+      "rank": 483,
+      "tied": 47
      },
      {
       "k": "def_tackle_assists",
@@ -4155,8 +4155,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 2,
-      "rank": 286,
-      "tied": 100
+      "rank": 287,
+      "tied": 101
      },
      {
       "k": "def_sacks",
@@ -4323,7 +4323,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 2,
-      "rank": 884,
+      "rank": 886,
       "tied": 115
      },
      {
@@ -4336,8 +4336,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
@@ -4467,7 +4467,7 @@
       "label": "Solo tkl",
       "v": 3,
       "rank": 793,
-      "tied": 91
+      "tied": 93
      },
      {
       "k": "def_tackle_assists",
@@ -4515,8 +4515,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
@@ -4585,7 +4585,7 @@
       "label": "Solo tkl",
       "v": 3,
       "rank": 793,
-      "tied": 91
+      "tied": 93
      },
      {
       "k": "def_tackle_assists",
@@ -4597,8 +4597,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
@@ -4824,7 +4824,7 @@
    },
    "jersey": "90",
    "link": "https://www.espn.com/nfl/player/_/id/4685305/brandon-cleveland",
-   "status": "Defense"
+   "status": "Practice squad"
   },
   {
    "id": "nakobe-dean",
@@ -4872,7 +4872,7 @@
       "label": "INT",
       "v": 1,
       "rank": 73,
-      "tied": 115
+      "tied": 116
      },
      {
       "k": "def_interception_yards",
@@ -4885,7 +4885,7 @@
       "label": "PD",
       "v": 4,
       "rank": 161,
-      "tied": 42
+      "tied": 43
      },
      {
       "k": "def_fumbles_forced",
@@ -4899,7 +4899,7 @@
       "label": "Fum rec",
       "v": 1,
       "rank": 23,
-      "tied": 166
+      "tied": 167
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -4981,8 +4981,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 8,
-      "rank": 43,
-      "tied": 14
+      "rank": 44,
+      "tied": 16
      },
      {
       "k": "def_sacks",
@@ -5014,8 +5014,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 355,
-      "tied": 164
+      "rank": 356,
+      "tied": 163
      },
      {
       "k": "def_fumbles_forced",
@@ -5124,7 +5124,7 @@
       "label": "Solo tkl",
       "v": 11,
       "rank": 452,
-      "tied": 30
+      "tied": 31
      },
      {
       "k": "def_tackle_assists",
@@ -5166,8 +5166,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 355,
-      "tied": 164
+      "rank": 356,
+      "tied": 163
      },
      {
       "k": "def_fumbles_forced",
@@ -5275,7 +5275,7 @@
       "label": "Solo tkl",
       "v": 3,
       "rank": 793,
-      "tied": 91
+      "tied": 93
      },
      {
       "k": "def_tackle_assists",
@@ -5746,8 +5746,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 35,
-      "rank": 101,
-      "tied": 12
+      "rank": 104,
+      "tied": 13
      },
      {
       "k": "def_tackle_assists",
@@ -5760,7 +5760,7 @@
       "label": "TFL",
       "v": 3,
       "rank": 217,
-      "tied": 69
+      "tied": 70
      },
      {
       "k": "def_sacks",
@@ -5793,21 +5793,21 @@
       "label": "PD",
       "v": 4,
       "rank": 161,
-      "tied": 42
+      "tied": 43
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
       "rank": 23,
-      "tied": 166
+      "tied": 167
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -5902,8 +5902,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 33,
-      "rank": 124,
-      "tied": 10
+      "rank": 128,
+      "tied": 8
      },
      {
       "k": "def_tackle_assists",
@@ -5915,8 +5915,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 2,
-      "rank": 286,
-      "tied": 100
+      "rank": 287,
+      "tied": 101
      },
      {
       "k": "def_sacks",
@@ -5930,7 +5930,7 @@
       "label": "QB hits",
       "v": 3,
       "rank": 228,
-      "tied": 50
+      "tied": 52
      },
      {
       "k": "def_interceptions",
@@ -5949,21 +5949,21 @@
       "label": "PD",
       "v": 2,
       "rank": 262,
-      "tied": 93
+      "tied": 94
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
       "label": "Fum rec",
       "v": 1,
       "rank": 23,
-      "tied": 166
+      "tied": 167
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -6058,8 +6058,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 20,
-      "rank": 259,
-      "tied": 13
+      "rank": 260,
+      "tied": 14
      },
      {
       "k": "def_tackle_assists",
@@ -6071,8 +6071,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
@@ -6091,8 +6091,8 @@
       "k": "def_interceptions",
       "label": "INT",
       "v": 3,
-      "rank": 13,
-      "tied": 17
+      "rank": 14,
+      "tied": 16
      },
      {
       "k": "def_interception_yards",
@@ -6104,8 +6104,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 7,
-      "rank": 64,
-      "tied": 24
+      "rank": 66,
+      "tied": 23
      },
      {
       "k": "def_fumbles_forced",
@@ -6212,8 +6212,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 21,
-      "rank": 249,
-      "tied": 10
+      "rank": 252,
+      "tied": 8
      },
      {
       "k": "def_tackle_assists",
@@ -6255,8 +6255,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 5,
-      "rank": 108,
-      "tied": 53
+      "rank": 109,
+      "tied": 52
      },
      {
       "k": "def_fumbles_forced",
@@ -6269,7 +6269,7 @@
       "label": "Fum rec",
       "v": 1,
       "rank": 23,
-      "tied": 166
+      "tied": 167
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -6396,7 +6396,7 @@
       "label": "INT",
       "v": 1,
       "rank": 73,
-      "tied": 115
+      "tied": 116
      },
      {
       "k": "def_interception_yards",
@@ -6408,7 +6408,7 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 6,
-      "rank": 88,
+      "rank": 89,
       "tied": 20
      },
      {
@@ -6516,7 +6516,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 2,
-      "rank": 884,
+      "rank": 886,
       "tied": 115
      },
      {
@@ -6651,8 +6651,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
@@ -6665,15 +6665,15 @@
       "k": "def_qb_hits",
       "label": "QB hits",
       "v": 2,
-      "rank": 278,
-      "tied": 97
+      "rank": 280,
+      "tied": 95
      },
      {
       "k": "def_interceptions",
       "label": "INT",
       "v": 1,
       "rank": 73,
-      "tied": 115
+      "tied": 116
      },
      {
       "k": "def_interception_yards",
@@ -6686,14 +6686,14 @@
       "label": "PD",
       "v": 2,
       "rank": 262,
-      "tied": 93
+      "tied": 94
      },
      {
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 2,
       "rank": 18,
-      "tied": 44
+      "tied": 45
      },
      {
       "k": "fumble_recovery_opp",
@@ -6795,7 +6795,7 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 34,
-      "rank": 113,
+      "rank": 117,
       "tied": 11
      },
      {
@@ -6808,8 +6808,8 @@
       "k": "def_tackles_for_loss",
       "label": "TFL",
       "v": 1,
-      "rank": 386,
-      "tied": 172
+      "rank": 388,
+      "tied": 171
      },
      {
       "k": "def_sacks",
@@ -6840,8 +6840,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 5,
-      "rank": 108,
-      "tied": 53
+      "rank": 109,
+      "tied": 52
      },
      {
       "k": "def_fumbles_forced",
@@ -6980,7 +6980,7 @@
       "label": "INT",
       "v": 1,
       "rank": 73,
-      "tied": 115
+      "tied": 116
      },
      {
       "k": "def_interception_yards",
@@ -6992,8 +6992,8 @@
       "k": "def_pass_defended",
       "label": "PD",
       "v": 1,
-      "rank": 355,
-      "tied": 164
+      "rank": 356,
+      "tied": 163
      },
      {
       "k": "def_fumbles_forced",
@@ -7006,7 +7006,7 @@
       "label": "Fum rec",
       "v": 1,
       "rank": 23,
-      "tied": 166
+      "tied": 167
      },
      {
       "k": "fumble_recovery_yards_opp",
@@ -7101,8 +7101,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 999,
-      "tied": 257
+      "rank": 1001,
+      "tied": 256
      },
      {
       "k": "def_tackle_assists",
@@ -7150,8 +7150,8 @@
       "k": "def_fumbles_forced",
       "label": "FF",
       "v": 1,
-      "rank": 62,
-      "tied": 182
+      "rank": 63,
+      "tied": 183
      },
      {
       "k": "fumble_recovery_opp",
@@ -7204,8 +7204,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 1,
-      "rank": 999,
-      "tied": 257
+      "rank": 1001,
+      "tied": 256
      },
      {
       "k": "def_tackle_assists",
@@ -7286,7 +7286,7 @@
       "label": "FG",
       "v": 29,
       "rank": 2,
-      "tied": 4
+      "tied": 5
      },
      {
       "k": "fg_att",
@@ -7311,8 +7311,8 @@
       "k": "fg_made_50_59",
       "label": "50-59",
       "v": 5,
-      "rank": 10,
-      "tied": 6
+      "rank": 11,
+      "tied": 5
      },
      {
       "k": "pat_made",
@@ -7423,7 +7423,7 @@
       "k": "passing_epa",
       "label": "EPA",
       "v": 2.323,
-      "rank": 33
+      "rank": 32
      },
      {
       "k": "passing_cpoe",
