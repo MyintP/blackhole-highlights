@@ -148,7 +148,7 @@ section{padding-block:clamp(36px,5vw,56px);border-bottom:1px solid var(--line)}
 @media (max-width:1000px){.grid-3{grid-template-columns:1fr 1fr}}
 .split.even{grid-template-columns:repeat(2,minmax(0,1fr))}
 .split .span-all{grid-column:1/-1}
-@media (max-width:900px){.split,.split.even{grid-template-columns:1fr}}
+@media (max-width:900px){.split,.split.even{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:760px){.grid-2,.grid-3{grid-template-columns:1fr}}
 .sticky{position:sticky;top:calc(var(--head-h) + 20px)}
 @media (max-width:900px){.sticky{position:static}}
