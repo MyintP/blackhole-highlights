@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:16:26.580Z",
+ "updated": "2026-12-15T09:58:07.121Z",
  "season": 2026,
  "team": [
   {
@@ -593,7 +593,7 @@
    "pos": "RB",
    "posName": "Running Back",
    "group": "Offense",
-   "age": 26,
+   "age": 27,
    "ht": "5' 9\"",
    "wt": "204 lbs",
    "exp": 3,
@@ -741,20 +741,6 @@
    "link": "https://www.espn.com/nfl/player/_/id/4045305/ian-thomas"
   },
   {
-   "id": "4374187",
-   "name": "Deven Thompkins",
-   "jersey": "83",
-   "pos": "WR",
-   "posName": "Wide Receiver",
-   "group": "Offense",
-   "age": 26,
-   "ht": "5' 8\"",
-   "wt": "155 lbs",
-   "exp": 5,
-   "college": "Utah State",
-   "link": "https://www.espn.com/nfl/player/_/id/4374187/deven-thompkins"
-  },
-  {
    "id": "4432775",
    "name": "Dont'e Thornton Jr.",
    "jersey": "10",
@@ -867,20 +853,6 @@
    "link": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn"
   },
   {
-   "id": "4685305",
-   "name": "Brandon Cleveland",
-   "jersey": "90",
-   "pos": "DT",
-   "posName": "Defensive Tackle",
-   "group": "Defense",
-   "age": 22,
-   "ht": "6' 4\"",
-   "wt": "315 lbs",
-   "exp": 0,
-   "college": "NC State",
-   "link": "https://www.espn.com/nfl/player/_/id/4685305/brandon-cleveland"
-  },
-  {
    "id": "3916655",
    "name": "Maxx Crosby",
    "jersey": "98",
@@ -901,7 +873,7 @@
    "pos": "LB",
    "posName": "Linebacker",
    "group": "Defense",
-   "age": 25,
+   "age": 26,
    "ht": "5' 11\"",
    "wt": "230 lbs",
    "exp": 5,
@@ -1343,6 +1315,20 @@
    "link": "https://www.espn.com/nfl/player/_/id/4875295/jackson-powers-johnson"
   },
   {
+   "id": "4685305",
+   "name": "Brandon Cleveland",
+   "jersey": "90",
+   "pos": "DT",
+   "posName": "Defensive Tackle",
+   "group": "Practice squad",
+   "age": 22,
+   "ht": "6' 4\"",
+   "wt": "315 lbs",
+   "exp": 0,
+   "college": "NC State",
+   "link": "https://www.espn.com/nfl/player/_/id/4685305/brandon-cleveland"
+  },
+  {
    "id": "4693208",
    "name": "Patrick Gurd",
    "jersey": "45",
@@ -1481,6 +1467,20 @@
    "exp": 0,
    "college": "NC State",
    "link": "https://www.espn.com/nfl/player/_/id/5153665/cian-slone"
+  },
+  {
+   "id": "4374187",
+   "name": "Deven Thompkins",
+   "jersey": "83",
+   "pos": "WR",
+   "posName": "Wide Receiver",
+   "group": "Practice squad",
+   "age": 26,
+   "ht": "5' 8\"",
+   "wt": "155 lbs",
+   "exp": 5,
+   "college": "Utah State",
+   "link": "https://www.espn.com/nfl/player/_/id/4374187/deven-thompkins"
   },
   {
    "id": "4428932",
