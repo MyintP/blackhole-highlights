@@ -81,7 +81,7 @@ p{margin:0}
 /* ---------- Header ---------- */
 .site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--glass);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .site-head .bar{display:flex;align-items:center;gap:20px;min-height:var(--head-h)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none;color:var(--chrome)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;color:var(--chrome)}
 .brand svg{flex:none}
 .brand span{font-family:var(--display);font-size:21px;letter-spacing:.03em;line-height:1}
 .brand em{font-style:normal;color:var(--muted)}
@@ -119,7 +119,7 @@ p{margin:0}
   .drawer .search-form input{width:100%}
   .drawer .btn{width:100%}
 }
-@media (max-width:420px){.brand span{font-size:18px}.head-tools{gap:6px}.search-link{display:none!important}}
+@media (max-width:420px){.brand span{font-size:18px}.brand em{display:block}.head-tools{gap:6px}.search-link{display:none!important}}
 @media (max-width:360px){.site-head .bar{gap:12px}.brand{gap:8px}.brand svg{width:28px;height:28px}.brand span{font-size:15px}}
 
 /* ---------- Status notice ---------- */
@@ -164,6 +164,7 @@ section{padding-block:clamp(36px,5vw,56px);border-bottom:1px solid var(--line)}
 
 /* ---------- Tables ---------- */
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.table-wrap[tabindex]:focus-visible{outline-offset:-2px}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 caption{text-align:left}
 td,th{padding:10px 6px;border-bottom:1px solid var(--line);text-align:left;font-size:15px;vertical-align:top}

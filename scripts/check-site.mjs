@@ -59,6 +59,7 @@ try {
   // Health: critical data present, counts plausible, timestamps valid
   const when = (f, v) => { if (v == null || isNaN(new Date(v))) fail(f, `bad timestamp ${v}`); };
   when("data/site.json", site.updated);
+  if (site.checked) when("data/site.json", site.checked);
   if (games.length < 17) fail("data/site.json", `schedule has ${games.length} games (expected 17)`);
   for (const g of games) if (!g.id || !g.opp?.abbr || isNaN(new Date(g.date)) || (g.final && !g.score)) { fail("data/site.json", `bad game ${g.id}`); break; }
   if ((site.standings?.west?.length ?? 0) !== 4) fail("data/site.json", "AFC West standings should have 4 teams");
@@ -70,11 +71,17 @@ try {
   for (const n of ["odds", "stats", "games", "media", "history", "editorial"]) await data(n);
   const desk = await data("desk");
   const deskIds = new Set();
+  const sitemap = await read("sitemap.xml");
   for (const a of desk.articles || []) {
     if (!a.id || !/^[a-z0-9-]+$/.test(a.id) || !a.headline || isNaN(new Date(a.date)) || !Array.isArray(a.body) || !a.body.length) { fail("data/desk.json", `bad article ${a.id}`); continue; }
     if (deskIds.has(a.id)) fail("data/desk.json", `duplicate id ${a.id}`);
     deskIds.add(a.id);
-    for (const src of a.sources || []) if (!/^https:\/\//.test(src.url || "")) fail("data/desk.json", `${a.id}: source without https url`);
+    if (a.ai && !a.sources?.length) fail("data/desk.json", `${a.id}: AI-written article needs sources`);
+    for (const src of a.sources || []) if (!src.label || !/^https:\/\//.test(src.url || "")) fail("data/desk.json", `${a.id}: source needs a label and HTTPS URL`);
+    const file = `story-${a.id}.html`;
+    if (!html[file]?.includes('property="og:type" content="article"')) fail(file, "missing article page or metadata");
+    if (!html["story.html"].includes(`href="${file}"`)) fail("story.html", `missing archive link to ${file}`);
+    if (!sitemap.includes(`/${file}</loc>`)) fail("sitemap.xml", `missing ${file}`);
   }
   // nflverse files appear after the update job's first nflverse pass; until then pages show their empty states
   const optional = async n => { try { return await data(n); } catch (e) { if (e.code === "ENOENT") return null; throw e; } };

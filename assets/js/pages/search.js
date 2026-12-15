@@ -4,6 +4,7 @@ const { $ } = A, { esc } = L;
 
 const PAGES = [
   { title: "Home", href: "./", text: "top stories game week dashboard schedule media" },
+  { title: "The Black Hole Desk", href: "story.html", text: "original articles analysis columns recaps previews" },
   { title: "News", href: "news.html", text: "latest stories injuries roster moves analysis rumors official" },
   { title: "Game Center", href: "games.html", text: "next game schedule results box scores odds betting lines injury report tale of the tape" },
   { title: "Stats", href: "stats.html", text: "standings team stats advanced epa success rate tendencies blitz motion play action player leaders roster history seasons" },
@@ -14,9 +15,9 @@ const PAGES = [
 
 A.initChrome();
 A.runPage($("page-error"), async () => {
-  const d = await A.loadAll(["news"], ["stats", "site", "players"]);
+  const d = await A.loadAll(["news"], ["stats", "site", "players", "desk"]);
   const profiles = new Set((d.players?.players || []).map(p => p.id));
-  const data = { news: d.news.items || [], roster: d.stats?.roster || [], games: d.site?.schedule?.games || [], pages: PAGES };
+  const data = { news: d.news.items || [], desk: L.deskArticles(d.desk), roster: d.stats?.roster || [], games: d.site?.schedule?.games || [], pages: PAGES };
   A.dataNotice(d.site);
 
   const run = q => {
@@ -31,6 +32,7 @@ A.runPage($("page-error"), async () => {
       `<tr><td>${profiles.has(L.slug(p.name)) ? `<a href="players.html?p=${encodeURIComponent(L.slug(p.name))}">${esc(p.name)}</a>` : p.link ? `<a class="ext" href="${L.url(p.link)}" target="_blank" rel="noopener">${esc(p.name)}</a>` : esc(p.name)}${p.jersey ? ` <small>#${esc(p.jersey)}</small>` : ""}</td><td>${esc(p.pos)}</td><td><small>${esc(p.group)}</small></td></tr>`).join("")}</tbody></table></div>`);
     if (r.games.length) html += block(`Games (${r.games.length})`, `<ul class="stories compact">${r.games.map(g =>
       `<li class="story"><div class="story-meta"><span>Week ${esc(g.week)}</span><span>${esc(L.short(g.date))}</span></div><h3><a href="games.html${g.final ? "#g-" + esc(g.id) : "#schedule"}">${esc(L.gameLabel(g))}${g.final ? " · " + esc(L.resultText(g)) : ""}</a></h3></li>`).join("")}</ul>`);
+    if (r.articles.length) html += block(`Desk articles (${r.articles.length})`, `<ul class="stories">${r.articles.map(A.deskListItemHTML).join("")}</ul>`);
     if (r.stories.length) html += block(`Stories (${r.stories.length})`, `<ul class="stories">${r.stories.slice(0, 30).map(i => A.storyHTML(i)).join("")}</ul>${r.stories.length > 30 ? `<p class="note"><a href="news.html?q=${encodeURIComponent(q)}">See all ${r.stories.length} stories in News</a></p>` : ""}`);
     if (r.pages.length) html += block("Pages", `<ul class="stories compact">${r.pages.map(p => `<li class="story"><h3><a href="${esc(p.href)}">${esc(p.title)}</a></h3></li>`).join("")}</ul>`);
     $("s-results").innerHTML = html || A.empty("Nothing matched. Try fewer or different words.");

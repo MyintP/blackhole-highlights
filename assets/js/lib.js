@@ -55,9 +55,9 @@ export function countBy(items, key) {
 }
 
 // Site search: every query word must match somewhere; title matches weigh most; newer stories rank higher.
-export function search(q, { news = [], roster = [], games = [], pages = [] } = {}, now = Date.now()) {
+export function search(q, { news = [], desk = [], roster = [], games = [], pages = [] } = {}, now = Date.now()) {
   const toks = tokenize(q);
-  if (!toks.length) return { stories: [], players: [], games: [], pages: [], total: 0 };
+  if (!toks.length) return { stories: [], articles: [], players: [], games: [], pages: [], total: 0 };
   const score = (fields) => {
     let s = 0;
     for (const t of toks) {
@@ -72,10 +72,11 @@ export function search(q, { news = [], roster = [], games = [], pages = [] } = {
     .sort((a, b) => b.s + bonus(b.x) - (a.s + bonus(a.x))).map(r => r.x);
   const stories = rank(news, i => [[i.title, 3], [i.desc, 1], [i.cat + " " + i.kind + " " + i.src, 1]],
     i => Math.max(0, 1 - (now - new Date(i.date).getTime()) / (30 * 864e5)));
+  const articles = rank(desk, a => [[a.headline, 3], [a.deck, 1], [a.byline, 1], [a.topics?.join(" "), 2], [a.body?.map(p => typeof p === "string" ? p : p?.h).join(" "), 1]]);
   const players = rank(roster, p => [[p.name, 3], [p.pos + " " + p.posName, 2], [p.college, 1], [p.jersey != null ? "#" + p.jersey + " " + p.jersey : "", 1]]);
   const gm = rank(games, g => [[g.opp.location + " " + g.opp.name + " " + g.opp.abbr, 3], ["week " + g.week, 2]]);
   const pg = rank(pages, p => [[p.title, 3], [p.text, 1]]);
-  return { stories, players, games: gm, pages: pg, total: stories.length + players.length + gm.length + pg.length };
+  return { stories, articles, players, games: gm, pages: pg, total: stories.length + articles.length + players.length + gm.length + pg.length };
 }
 
 export const injuryClass = s => (/^(Out|Injured)/.test(s) ? "out" : /^(Doubtful|Questionable)/.test(s) ? "q" : "");

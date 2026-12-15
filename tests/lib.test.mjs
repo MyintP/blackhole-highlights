@@ -36,6 +36,15 @@ test("search ranks players, games and stories", () => {
   assert.equal(L.search("  ", { news }).total, 0);
 });
 
+test("search finds original Desk articles by their headline and body", () => {
+  const a = { id: "week-14", headline: "The Chargers won on third down", body: [{ h: "At the goal line" }, "Las Vegas settled for field goals."] };
+  const r = L.search("Chargers field goals", { news, desk: [a] });
+  assert.deepEqual(r.articles, [a]);
+  assert.deepEqual(r.stories, []);
+  assert.equal(r.total, 1);
+  assert.deepEqual(L.search("division", { desk: [a] }).articles, []);
+});
+
 test("groupByDay labels Today and Yesterday in Pacific time", () => {
   const now = new Date("2026-10-22T03:00:00Z").getTime(); // Oct 21, 8 PM PT
   const g = L.groupByDay(news, now);

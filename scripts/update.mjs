@@ -34,10 +34,13 @@ const log = (...a) => console.log("[update]", ...a);
 async function readJSON(name, fallback) {
   try { return JSON.parse(await readFile(new URL(name, dir), "utf8")); } catch { return fallback; }
 }
-// Write only when content changed (timestamps ignored), so quiet hours make no commits.
-const stable = o => JSON.stringify(o, (k, v) => (k === "updated" || k === "at" ? undefined : v));
-async function save(name, obj, prev) {
-  if (prev && stable(prev) === stable(obj)) { log(name, "unchanged"); return false; }
+// Write snapshots on content changes. The site snapshot also records periodic source checks.
+const stable = o => JSON.stringify(o, (k, v) => (k === "updated" || k === "at" || k === "checked" ? undefined : v));
+async function save(name, obj, prev, { publishCheck = false } = {}) {
+  if (prev && stable(prev) === stable(obj)) {
+    if (!publishCheck) { log(name, "unchanged"); return false; }
+    obj.updated = prev.updated;
+  }
   await writeFile(new URL(name, dir), JSON.stringify(obj, null, 1) + "\n");
   log(name, "written");
   return true;
@@ -184,12 +187,15 @@ const injuries = next ? await source("injuries", async () => {
 let espnArticles = [];
 const fresh = [];
 for (const [src, url] of NEWS_FEEDS) {
-  const items = await source(`news: ${src}`, async () => P.parseFeed(await get(url, { type: "text" })), []);
-  fresh.push(...items.map(i => P.toItem(i, src)).filter(Boolean));
+  const items = await source(`news: ${src}`, async () => {
+    const feed = P.parseFeed(await get(url, { type: "text" }));
+    return nonEmpty(src, feed.map(i => P.toItem(i, src)).filter(Boolean));
+  }, []);
+  fresh.push(...items);
 }
 await source("news: ESPN", async () => {
   const j = await get(`${SITE}/news?team=${TEAM}&limit=40`);
-  espnArticles = j.articles || [];
+  espnArticles = nonEmpty("ESPN news", j.articles);
   for (const a of espnArticles) {
     const ids = (a.categories || []).filter(c => c.type === "team").map(c => String(c.teamId));
     if (!ids.includes(TEAM) || ids.length > 3 || a.type === "Media") continue;
@@ -201,9 +207,12 @@ const newsItems = P.mergeNews(prev.news?.items, fresh, { now });
 
 const media = {
   updated: now.toISOString(),
-  youtube: await source("videos", youtube, clone(prev.media?.youtube) || []),
-  podcasts: await source("podcasts", async () => P.parseFeed(await get("https://www.raiders.com/rss/audio", { type: "text" })).filter(i => P.isWebUrl(i.link) && !isNaN(new Date(i.date))).slice(0, 12)
-    .map(i => ({ title: i.title, link: i.link, date: new Date(i.date).toISOString(), desc: i.desc.slice(0, 220), src: "Raiders.com" })), clone(prev.media?.podcasts) || []),
+  youtube: await source("videos", async () => nonEmpty("YouTube uploads", await youtube(), prev.media?.youtube), clone(prev.media?.youtube) || []),
+  podcasts: await source("podcasts", async () => {
+    const feed = P.parseFeed(await get("https://www.raiders.com/rss/audio", { type: "text" }));
+    const episodes = feed.filter(i => i.title && P.isWebUrl(i.link) && Number.isFinite(Date.parse(i.date))).slice(0, 12);
+    return nonEmpty("Raiders podcasts", episodes.map(i => ({ title: i.title, link: i.link, date: new Date(i.date).toISOString(), desc: i.desc.slice(0, 220), src: "Raiders.com" })), prev.media?.podcasts);
+  }, clone(prev.media?.podcasts) || []),
   espn: espnArticles.length ? espnArticles.filter(a => a.type === "Media" && (a.categories || []).some(c => c.type === "team" && String(c.teamId) === TEAM))
     .slice(0, 12).map(a => ({ title: a.headline, link: (a.links?.web?.href || "").replace(/^http:/, "https:"), date: a.published, desc: (a.description || "").slice(0, 220), src: "ESPN" }))
     : clone(prev.media?.espn) || [],
@@ -274,6 +283,7 @@ const lastDetail = last ? gameDetails[last.id] : null;
 
 const site = {
   updated: now.toISOString(),
+  checked: now.toISOString(),
   season: SEASON,
   record: byId[TEAM]?.record ?? keep("record") ?? null,
   divisionPlace: west.length ? P.ordinal(west.findIndex(r => r.us) + 1) + " in AFC West" : keep("divisionPlace") ?? null,
@@ -293,7 +303,9 @@ const site = {
 };
 
 const changed = {
-  site: await save("site.json", site, prev.site),
+  site: await save("site.json", site, prev.site, {
+    publishCheck: !prev.site?.checked || now - Date.parse(prev.site.checked) >= 50 * 60e3,
+  }),
   odds: await save("odds.json", odds, prev.odds),
   news: await save("news.json", { updated: now.toISOString(), items: newsItems }, prev.news),
   stats: await save("stats.json", { updated: now.toISOString(), season: SEASON, team: teamStats, players, roster, advanced: adv, tendencies: tend }, prev.stats),

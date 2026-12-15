@@ -1,6 +1,52 @@
 {
- "_help": "The Black Hole Desk: original articles. Written by AI, checked against the site's data and the linked sources, approved before publishing. body is a list of paragraphs; an item {\"h\": \"...\"} is a subheading. ai: true marks AI-written pieces (shown on the page). topics: lower-case names/subjects the piece covers; the front page shows no wire story on the same topic. Columns by named writers use section \"Column\" and their own byline.",
+ "_help": "The Black Hole Desk: original articles. Use linked sources to verify facts before publishing. body is a list of paragraphs; an item {\"h\": \"...\"} is a subheading. ai: true marks AI-written pieces (shown on the page). topics: lower-case names/subjects the piece covers; the front page shows no wire story on the same topic. Columns by named writers use section \"Column\" and their own byline.",
  "articles": [
+  {
+   "id": "week-14-chargers-third-downs",
+   "section": "The Lead",
+   "kicker": "Week 14 analysis",
+   "topics": [
+    "chargers",
+    "third down",
+    "red zone"
+   ],
+   "headline": "How the Raiders gained 400 yards and lost by 23",
+   "deck": "The Chargers converted 10 of 13 third downs. The Raiders reached the red zone four times and came away without a touchdown.",
+   "byline": "The Black Hole Desk",
+   "ai": true,
+   "date": "2026-12-15T08:32:00Z",
+   "body": [
+    "The Raiders outgained the Chargers, 400 yards to 368, and lost 41–18. The yardage edge says Las Vegas could move the ball. The red-zone and third-down numbers explain where that advantage broke down.",
+    "Los Angeles went 10-for-13 on third down and Las Vegas went 8-for-19. That left the Chargers extending drives on fewer third-down chances. It also made it harder for the Raiders to turn a defensive stop on either of the first two downs into a change of possession.",
+    {
+     "h": "The comeback stalled at field goals"
+    },
+    "The Raiders trailed 21–6 at halftime. Matt Gay made two field goals in the third quarter to cut the deficit to 21–12. Las Vegas still needed two scores when the fourth quarter began. On the first snap of the quarter, Justin Herbert found Oronde Gadsden for a 17-yard touchdown.",
+    "Las Vegas finished 0-for-4 on red-zone touchdown opportunities. Its only touchdown came from outside the red zone, on a 34-yard pass from Aidan O’Connell to Tre Tucker. The Chargers added 20 points in the fourth quarter.",
+    {
+     "h": "What to watch against Denver"
+    },
+    "Track whether the Raiders defense gets off the field once it forces third down, and whether the offense can turn possessions inside the 20 into touchdowns. Those two measures will say more about whether Las Vegas is staying in the game than the raw yardage total."
+   ],
+   "sources": [
+    {
+     "label": "Raiders.com · Third-down numbers and team yardage",
+     "url": "https://www.raiders.com/news/by-the-numbers-third-down-struggles-doom-raiders-in-loss-to-chargers"
+    },
+    {
+     "label": "Raiders.com · Game recap and red-zone results",
+     "url": "https://www.raiders.com/news/game-recap-missed-opportunities-prove-costly-in-raiders-home-loss-to-chargers"
+    },
+    {
+     "label": "Chargers game release · Week 14 scoring summary",
+     "url": "https://static.clubs.nfl.com/image/upload/chargers/o34ausog4iya8v64jdc5#page=48"
+    },
+    {
+     "label": "Black Hole Highlights · Week 14 box score",
+     "url": "https://myintp.github.io/blackhole-highlights/games.html#g-401873118-box"
+    }
+   ]
+  },
   {
    "id": "week-14-chargers",
    "section": "Game Day",

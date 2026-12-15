@@ -2,17 +2,16 @@
 import * as L from "./lib.js";
 const { esc } = L;
 
-const REPO = "MyintP/blackhole-highlights";
 export const $ = id => document.getElementById(id);
 
 // ---------- data ----------
-// Fetch data/<name>.json with a timeout and retries; never served from browser cache.
+// Revalidate on each read so unchanged snapshots can be reused.
 export async function loadJSON(name, { timeout = 10000, tries = 3 } = {}) {
   let err;
   for (let i = 0; i < tries; i++) {
     const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), timeout);
     try {
-      const r = await fetch(`data/${name}.json?t=${Date.now()}`, { cache: "no-store", signal: ctl.signal });
+      const r = await fetch(`data/${name}.json`, { cache: "no-cache", signal: ctl.signal });
       if (!r.ok) { err = new Error(`${name}.json: HTTP ${r.status}`); if (r.status < 500) break; } // a 404 won't fix itself
       else return await r.json();
     } catch (e) { err = e; } finally { clearTimeout(t); }
@@ -23,7 +22,7 @@ export async function loadJSON(name, { timeout = 10000, tries = 3 } = {}) {
 // Load several files; a failed optional file comes back as null instead of failing the page.
 export async function loadAll(required, optional = []) {
   const names = [...required, ...optional];
-  const res = await Promise.allSettled(names.map(n => loadJSON(n)));
+  const res = await Promise.allSettled(names.map((n, i) => loadJSON(n, i < required.length ? undefined : { timeout: 4000, tries: 2 })));
   const out = {};
   res.forEach((r, i) => {
     if (r.status === "rejected" && i < required.length) throw r.reason;
@@ -44,7 +43,7 @@ export async function runPage(errorEl, fn) {
     try {
       await fn(); errorEl.innerHTML = "";
       // Content above the target grew while loading (and it may sit in a tab that only exists now), so re-apply a #link
-      const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      const target = document.getElementById(hashId());
       if (target) { showSection(target); target.scrollIntoView(); }
     }
     catch (e) {
@@ -62,8 +61,11 @@ const MOVED = {
   "index.html": { schedule: "games.html#schedule", milestones: "games.html#milestones", matchup: "games.html#matchup", videos: "media.html#videos", clips: "media.html#videos" },
   "stats.html": { roster: "players.html#roster", players: "#leaders" },
 };
+function hashId() {
+  try { return decodeURIComponent(location.hash.slice(1)); } catch { return ""; }
+}
 function redirectMoved() {
-  const page = location.pathname.split("/").pop() || "index.html", to = MOVED[page]?.[decodeURIComponent(location.hash.slice(1))];
+  const page = location.pathname.split("/").pop() || "index.html", to = Object.hasOwn(MOVED[page] || {}, hashId()) ? MOVED[page][hashId()] : null;
   if (to) location.replace(to);
   return !!to;
 }
@@ -134,7 +136,7 @@ function initSections() {
   const secs = tabSections();
   if (secs.length < 2) return;
   document.body.classList.add("tabbed");
-  const fromHash = () => (location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)))) || secs[0];
+  const fromHash = () => (document.getElementById(hashId())) || secs[0];
   showSection(fromHash());
   addEventListener("hashchange", () => { const t = fromHash(); showSection(t); t.scrollIntoView(); });
   for (const x of secs) x.addEventListener("beforematch", () => { history.replaceState(null, "", "#" + x.id); showSection(x); });
@@ -162,33 +164,26 @@ export function secNote(id, text) {
   (a.querySelector("small") || a.appendChild(document.createElement("small"))).textContent = text;
 }
 
-// Notice bar: failed sources, or the update job hasn't succeeded for a while (2 hours around a game, 8 otherwise;
-// checked via the public GitHub API).
-export async function dataNotice(site) {
-  if (site) initStrip(site);
+// The freshness timestamp travels with the same published snapshot as the scores.
+export function dataNotice(site) {
+  if (!site) return;
+  initStrip(site);
   const el = $("notice");
-  if (!el) return;
+  const checked = site.checked || site.updated;
   const msgs = [];
-  // Videos are excluded: YouTube blocks its feed for GitHub's servers until a YT_API_KEY secret exists (README).
-  // That known limit is listed on the About page's source status rather than warned about on every page.
-  const bad = Object.entries(site?.sources || {}).filter(([k, s]) => !s.ok && k !== "videos").map(([k]) => k);
-  if (bad.length) msgs.push(`Some feeds didn't respond on the last check (${bad.join(", ")}). Showing the last good data for those.`);
-  try {
-    let run = JSON.parse(sessionStorage.getItem("bhh-run") || "null");
-    if (!run || Date.now() - run.t > 10 * 60e3) {
-      const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/update.yml/runs?per_page=1&status=success`, { cache: "no-store" });
-      if (r.ok) {
-        const j = await r.json(), ok = (j.workflow_runs || [])[0];
-        run = { t: Date.now(), at: ok?.updated_at || null };
-        try { sessionStorage.setItem("bhh-run", JSON.stringify(run)); } catch {}
-      }
-    }
-    if (run?.at) {
-      document.querySelectorAll("[data-checked]").forEach(n => { n.textContent = L.ago(run.at); n.title = L.dateTime(run.at); });
-      if (L.isStale(run.at, L.staleHours(site?.next))) msgs.push(`Data was last checked ${L.ago(run.at)}. Scores and news may be out of date.`);
-    }
-  } catch { /* GitHub API unavailable or rate-limited: no notice */ }
-  if (msgs.length) { el.querySelector(".wrap").textContent = msgs.join(" "); el.hidden = false; }
+  const bad = Object.entries(site.sources || {}).filter(([k, s]) => !s.ok && k !== "videos").map(([k]) => k);
+  if (bad.length) msgs.push(`Some feeds couldn't be refreshed (${bad.join(", ")}). Showing earlier data where available.`);
+  if (checked && Number.isFinite(Date.parse(checked))) {
+    document.querySelectorAll("[data-checked]").forEach(n => {
+      n.textContent = L.ago(checked);
+      n.title = L.dateTime(checked);
+    });
+    if (L.isStale(checked, L.staleHours(site.next))) msgs.push(`The latest published data check was ${L.ago(checked)}. Scores and news may be out of date.`);
+  }
+  if (el) {
+    el.querySelector(".wrap").textContent = msgs.join(" ");
+    el.hidden = !msgs.length;
+  }
 }
 
 // ---------- shared renderers ----------
@@ -340,8 +335,8 @@ export function tilesHTML(list) {
 }
 
 export function videosHTML(v) {
-  if (!v?.length) return empty("New uploads from the channel show up here automatically. Nothing is posted yet.", '<a class="btn" href="https://www.youtube.com/@BlackHoleHighlights" target="_blank" rel="noopener">Go to the channel</a>');
-  return `<div class="vids">${v.map(x => `<a class="vid" href="${L.url(x.url)}" target="_blank" rel="noopener"><img src="${L.url(x.thumb)}" alt="" loading="lazy" width="480" height="270"><h3>${esc(x.title)}</h3><span class="eyebrow">${esc(L.short(x.date))}</span></a>`).join("")}</div>`;
+  if (!v?.length) return empty("Channel uploads are currently unavailable here. Visit YouTube for the latest videos.", '<a class="btn" href="https://www.youtube.com/@BlackHoleHighlights" target="_blank" rel="noopener">Go to the channel</a>');
+  return `<div class="vids">${v.map(x => `<a class="vid" href="${L.url(x.url)}" target="_blank" rel="noopener">${x.thumb ? `<img src="${L.url(x.thumb)}" alt="" loading="lazy" width="480" height="270">` : ""}<h3>${esc(x.title)}</h3><span class="eyebrow">${esc(L.short(x.date))}</span></a>`).join("")}</div>`;
 }
 
 export function linkListHTML(items) {
@@ -506,7 +501,7 @@ export function lineHistoryHTML(odds, n) {
   if (!h?.length) return "";
   const signed = L.signed;
   return `<div class="card"><h3 class="panel-title">Line history <small class="muted">${h.length} capture${h.length === 1 ? "" : "s"}</small></h3>
-    <div class="table-wrap"><table><thead><tr><th scope="col">Captured (PT)</th><th scope="col" class="n">LV spread</th><th scope="col" class="n">LV ML</th><th scope="col" class="n">${esc(n.opp.abbr)} ML</th><th scope="col" class="n">Total</th></tr></thead><tbody>${
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Line history"><table><thead><tr><th scope="col">Captured (PT)</th><th scope="col" class="n">LV spread</th><th scope="col" class="n">LV ML</th><th scope="col" class="n">${esc(n.opp.abbr)} ML</th><th scope="col" class="n">Total</th></tr></thead><tbody>${
     h.map((c, i) => `<tr${i === h.length - 1 ? ' class="us"' : ""}><td>${esc(L.dateTime(c.asOf))}</td><td class="n">${esc(signed(c.spread))}</td><td class="n">${esc(signed(c.ml))}</td><td class="n">${esc(signed(c.oppMl))}</td><td class="n">${esc(c.total ?? "-")}</td></tr>`).join("")}</tbody></table></div>
     <p class="note">${esc(h[h.length - 1].book || "Sportsbook")} via ESPN. The last capture before the window closes is the closing line used for grading.</p></div>`;
 }
@@ -524,7 +519,7 @@ export function atsLogHTML(odds, site) {
       <td class="n ${cls(r?.ats)}">${r?.ats ? { W: "Covered", L: "Didn't cover", P: "Push" }[r.ats] : g.final ? "No line" : "Pending"}</td><td class="n">${r?.ou ? { O: "Over", U: "Under", P: "Push" }[r.ou] : g.final ? "No line" : "Pending"}</td></tr>`;
   }).join("");
   return `<div class="card"><h3 class="panel-title">Against the spread, game by game</h3>
-    <div class="table-wrap"><table><thead><tr><th scope="col">Week</th><th scope="col">Game</th><th scope="col" class="n">LV close</th><th scope="col" class="n">Total</th><th scope="col" class="n">Final</th><th scope="col" class="n">ATS</th><th scope="col" class="n">O/U</th></tr></thead><tbody>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Results against the spread and total"><table><thead><tr><th scope="col">Week</th><th scope="col">Game</th><th scope="col" class="n">LV close</th><th scope="col" class="n">Total</th><th scope="col" class="n">Final</th><th scope="col" class="n">ATS</th><th scope="col" class="n">O/U</th></tr></thead><tbody>
       ${b ? `<tr><td>Weeks 1-${esc(b.throughWeek)}</td><td colspan="4" class="muted">From public reports; lines weren't captured by this site</td><td class="n">${esc(L.recordText(b.ats))}</td><td class="n">${esc(b.ou[0])}-${esc(b.ou[1])}${b.ou[2] ? "-" + esc(b.ou[2]) : ""}</td></tr>` : ""}
       ${rows || `<tr><td colspan="7" class="muted">No closing lines captured yet. The first is taken 1 hour before the next kickoff.</td></tr>`}</tbody></table></div>
     <p class="note">Graded automatically from the captured closing line and ESPN's final score, and regraded if a score is corrected. A push counts as neither. Games without a captured line aren't graded. ${GAMBLING}</p></div>`;
@@ -590,10 +585,10 @@ export function scorecardHTML(rw) {
   return `<div class="split">
     <div>
       <div class="rw-gpa rv-gpa"><span class="eyebrow">Overall</span><b class="rw-letter g-${L.gpaGrade(rw.gpa)}">${L.gpaGrade(rw.gpa)}</b><span class="muted tnum">GPA ${rw.gpa == null ? "-" : rw.gpa.toFixed(2)} across ${rw.subjects.length} subjects</span></div>
-      <table class="rw-card tnum"><caption class="vh">Scorecard, ${weeksText(rw.weeks)}</caption>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Rewind scorecard"><table class="rw-card tnum"><caption class="vh">Scorecard, ${weeksText(rw.weeks)}</caption>
         <thead><tr><th scope="col">Subject</th><th scope="col">Grade</th><th scope="col">${weeksText(rw.weeks)}</th><th scope="col">${rw.beforeWeeks ? weeksText(rw.beforeWeeks) : "Before"}</th><th scope="col">NFL avg</th></tr></thead>
         <tbody>${rw.subjects.map(s => `<tr><th scope="row">${esc(s.label)}<small>${esc(s.what)}</small></th><td><b class="rw-g g-${s.grade}">${s.grade}</b></td><td${trend(s)}>${val(s, s.v)}</td><td class="muted">${val(s, s.before)}</td><td class="muted">${s.bench != null ? val(s, s.bench) : "-"}</td></tr>`).join("")}</tbody>
-      </table>
+      </table></div>
     </div>
     <div class="card"><h3 class="panel-title">Points by quarter, ${weeksText(rw.weeks)}</h3>
       <div class="rw-q tnum">${["1st", "2nd", "3rd", "4th"].map((q, i) => `<div><span>${q}</span><div>${bar(rw.quarters.us[i], "us")}${bar(rw.quarters.them[i], "them")}</div></div>`).join("")}</div>
@@ -606,12 +601,15 @@ export function scorecardHTML(rw) {
 }
 
 // ---------- The Black Hole Desk (original articles from data/desk.json) ----------
-export const deskHref = a => `story.html?id=${encodeURIComponent(a.id)}`;
+export const deskHref = a => `story-${encodeURIComponent(a.id)}.html`;
 export const bylineHTML = a =>
-  `By <b>${esc(a.byline || "The Black Hole Desk")}</b>${a.ai ? ' <span class="badge ai" title="Written by AI, fact-checked and approved before publishing">AI</span>' : ""} · <time datetime="${esc(a.date)}">${esc(L.fmt(a.date, { weekday: "long", month: "long", day: "numeric" }))}</time>`;
+  `By <b>${esc(a.byline || "The Black Hole Desk")}</b>${a.ai ? ' <span class="badge ai" title="Written by AI. See the article for sources.">AI</span>' : ""} · <time datetime="${esc(a.date)}">${esc(L.fmt(a.date, { weekday: "long", month: "long", day: "numeric" }))}</time>`;
 export const deskBodyHTML = (a, n = Infinity) =>
   (a.body || []).slice(0, n).map(p => (typeof p === "string" ? `<p>${esc(p)}</p>` : p?.h ? `<h2>${esc(p.h)}</h2>` : "")).join("");
 // A desk article as a front-page or list card
+export const deskListItemHTML = a =>
+  `<li class="story"><div class="story-meta"><span>${esc(a.section)}</span></div><h3><a href="${deskHref(a)}" data-desk-id="${esc(a.id)}">${esc(a.headline)}</a></h3>` +
+  `${a.deck ? `<p>${esc(a.deck)}</p>` : ""}<p class="byline">${bylineHTML(a)}</p></li>`;
 export const deskCardHTML = a =>
   `<article class="fp-second"><span class="fp-kicker">${esc(a.kicker || a.section)}</span><h3><a href="${deskHref(a)}">${esc(a.headline)}</a></h3>` +
   `${a.deck ? `<p>${esc(a.deck)}</p>` : ""}<p class="byline">${bylineHTML(a)}</p></article>`;

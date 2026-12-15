@@ -1,13 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://myintp.github.io/blackhole-highlights/about.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/games.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/media.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/news.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/players.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/rewind.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/search.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/stats.html</loc><changefreq>hourly</changefreq></url>
-  <url><loc>https://myintp.github.io/blackhole-highlights/story.html</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/about.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/games.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/media.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/news.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/players.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/rewind.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/search.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/stats.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story.html</loc></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-week-14-chargers-third-downs.html</loc><lastmod>2026-12-15T08:32:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-week-14-chargers.html</loc><lastmod>2026-12-10T06:05:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-mendoza-watch-4-preview.html</loc><lastmod>2026-12-10T06:00:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-bye-week-five-left.html</loc><lastmod>2026-12-05T06:30:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-cleveland-verdict.html</loc><lastmod>2026-12-02T00:00:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-mendoza-watch-3.html</loc><lastmod>2026-12-01T23:50:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-hot-take-sacks.html</loc><lastmod>2026-12-01T23:40:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-eleven-sacks.html</loc><lastmod>2026-11-25T00:00:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-worst-defense.html</loc><lastmod>2026-11-24T23:00:00.000Z</lastmod></url>
+  <url><loc>https://myintp.github.io/blackhole-highlights/story-week-12-cleveland.html</loc><lastmod>2026-11-24T22:00:00.000Z</lastmod></url>
 </urlset>

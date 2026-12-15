@@ -4,8 +4,9 @@ const { $ } = A, { esc } = L;
 
 A.initChrome();
 A.runPage($("page-error"), async () => {
-  const d = await A.loadAll(["site", "news"], ["desk", "odds", "editorial", "stats", "players", "history", "games", "breakdown", "rewind"]);
-  const site = d.site, n = site.next, ed = d.editorial || {}, now = Date.now();
+  const detail = A.loadAll([], ["odds", "editorial", "stats", "players", "history", "games", "breakdown", "rewind"]);
+  const d = await A.loadAll(["site"], ["news", "desk"]);
+  const site = d.site, n = site.next, now = Date.now();
   A.dataNotice(site);
 
   // Masthead: dateline and where the season stands
@@ -15,8 +16,8 @@ A.runPage($("page-error"), async () => {
   // The lead: the newest desk article from the last 4 days; otherwise the top-ranked wire story.
   const desk = L.deskArticles(d.desk, now);
   const fresh = desk.filter(a => now - new Date(a.date).getTime() < 4 * 864e5);
-  const wire = L.rankWire(d.news.items, { now, days: 4 });
-  const leadA = fresh.find(a => a.section === "The Lead") || fresh[0];
+  const wire = L.rankWire(d.news?.items, { now, days: 4 });
+  const leadA = fresh.find(a => a.section === "The Lead") || fresh[0] || (!wire.length ? desk[0] : null);
   if (leadA) {
     $("fp-kicker").textContent = leadA.kicker || leadA.section || "The Lead";
     $("fp-h1").innerHTML = `<a href="${A.deskHref(leadA)}">${esc(leadA.headline)}</a>`;
@@ -30,7 +31,7 @@ A.runPage($("page-error"), async () => {
     $("fp-deck").textContent = w.desc || "";
     $("fp-byline").innerHTML = `<span class="badge ${w.kind.toLowerCase()}">${esc(w.kind)}</span> ${esc(L.ago(w.date))}${w.also?.length ? ` · covered by ${w.also.length + 1} outlets` : ""}`;
     $("fp-body").innerHTML = "";
-  } else $("fp-deck").textContent = "No new stories in the last few days.";
+  }
 
   // One slot per topic across the whole front page: the lead, the second tier and the wire share `seen`.
   const seen = new Set();
@@ -47,9 +48,12 @@ A.runPage($("page-error"), async () => {
   // The wire: next stories by importance, each on a topic not already on the page
   const wireList = L.pickByTopic(wirePool.filter(i => !wireSeconds.includes(i)), 7, seen, known);
   $("wire").innerHTML = wireList.map(i => `<li><span class="w-meta"><span class="badge ${i.kind.toLowerCase()}">${esc(i.kind)}</span>${esc(i.src)}${i.also?.length ? ` +${i.also.length}` : ""} · ${esc(L.ago(i.date))}</span>` +
-    `<a class="ext" href="${L.url(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></li>`).join("") || `<li>${A.empty("Quiet on the wire.")}</li>`;
+    `<a class="ext" href="${L.url(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></li>`).join("") || `<li>${A.empty(d.news ? "No other recent headlines." : "The wire is temporarily unavailable.")}</li>`;
 
-  // Scoreboard for the next game (or the last result)
+  Object.assign(d, await detail);
+  const ed = d.editorial || {};
+
+  // Scoreboard for the next game
   if (n) A.liveBoard($("h-board"), site, ed); else $("h-board").innerHTML = "";
 
   // Game week

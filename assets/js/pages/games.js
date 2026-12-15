@@ -50,10 +50,10 @@ A.runPage($("page-error"), async () => {
     const leaders = (list, who) => `<div><h3 class="panel-title">${esc(who)} leaders</h3><ul class="inj">${list.map(l => `<li><span>${esc(l.name)} <small>· ${esc(l.cat)}</small></span><span class="st">${esc(l.line || l.value)}</span></li>`).join("") || "<li><span class='muted'>Not available.</span></li>"}</ul></div>`;
     return `<details class="result" id="g-${esc(g.id)}"${idx === 0 ? " open" : ""}>${head}<div class="body">
       <p class="muted">${esc(L.day(g.date))}${x.attendance ? ` · Attendance ${Number(x.attendance).toLocaleString("en-US")}` : ""}</p>
-      <div class="table-wrap"><table><caption class="vh">Score by quarter</caption><thead><tr><th scope="col">Team</th>${qh}<th class="n" scope="col">Final</th></tr></thead><tbody>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Score by quarter"><table><caption class="vh">Score by quarter</caption><thead><tr><th scope="col">Team</th>${qh}<th class="n" scope="col">Final</th></tr></thead><tbody>
         ${g.home ? row(g.opp.name, x.lines.them, g.score.them) + row("Raiders", x.lines.us, g.score.us) : row("Raiders", x.lines.us, g.score.us) + row(g.opp.name, x.lines.them, g.score.them)}</tbody></table></div>
       <div class="grid-2">
-        <div id="g-${esc(g.id)}-box"><h3 class="panel-title">Team stats</h3><div class="table-wrap"><table><thead><tr><th scope="col">Stat</th><th class="n" scope="col">Raiders</th><th class="n" scope="col">${esc(g.opp.name)}</th></tr></thead><tbody>
+        <div id="g-${esc(g.id)}-box"><h3 class="panel-title">Team stats</h3><div class="table-wrap" tabindex="0" role="region" aria-label="Team stats"><table><thead><tr><th scope="col">Stat</th><th class="n" scope="col">Raiders</th><th class="n" scope="col">${esc(g.opp.name)}</th></tr></thead><tbody>
           ${x.box.map(b => `<tr><td>${esc(BOX_LABELS[b.key] || b.key)}</td><td class="n">${esc(b.us ?? "-")}</td><td class="n">${esc(b.them ?? "-")}</td></tr>`).join("")}</tbody></table></div></div>
         <div style="display:grid;gap:20px">${leaders(x.leaders.us, "Raiders")}${leaders(x.leaders.them, g.opp.name)}</div>
       </div>
@@ -84,7 +84,7 @@ function breakdownHTML(b, g) {
     <span>${esc(text(p))}${p.pat ? ` <small class="muted">(${esc(p.pat)})</small>` : ""}</span><span class="sc">${p.score ? `LV ${esc(p.score.us)} · ${esc(g.opp.abbr)} ${esc(p.score.them)}` : ""}</span></li>`).join("")}</ol>` : A.empty("No scoring plays.");
   const swings = `<ol class="plays">${b.swings.map(p => `<li><span class="when">${esc(when(p))}</span><span>${esc(text(p))}</span>
     <span class="sc ${p.wpa > 0 ? "is-win" : "is-loss"}">${p.wpa > 0 ? "+" : "−"}${esc(Math.round(Math.abs(p.wpa) * 100))}%</span></li>`).join("")}</ol>`;
-  const drives = `<div class="table-wrap"><table><caption class="vh">Drives</caption><thead><tr><th scope="col">Team</th><th scope="col" class="n">Qtr</th><th scope="col">Start</th><th scope="col" class="n">Plays</th><th scope="col" class="n">Time</th><th scope="col">Result</th></tr></thead><tbody>${
+  const drives = `<div class="table-wrap" tabindex="0" role="region" aria-label="Drives"><table><caption class="vh">Drives</caption><thead><tr><th scope="col">Team</th><th scope="col" class="n">Qtr</th><th scope="col">Start</th><th scope="col" class="n">Plays</th><th scope="col" class="n">Time</th><th scope="col">Result</th></tr></thead><tbody>${
     b.drives.map(r => `<tr${r.team === us ? ' class="us"' : ""}><td>${r.team === us ? "Raiders" : esc(opp)}</td><td class="n">${esc(r.qtr ?? "")}</td><td>${esc(r.start ?? "")}</td><td class="n">${esc(r.plays ?? "")}</td><td class="n">${esc(r.top ?? "")}</td><td>${esc(r.result ?? "")}</td></tr>`).join("")}</tbody></table></div>`;
   const kicks = b.kicks.length ? `<p class="muted" style="margin-top:10px">Raiders field goals: ${b.kicks.map(k => `${esc(k.dist)} yds ${k.result === "made" ? "good" : esc(k.result)}`).join(", ")}</p>` : "";
   return `<div class="breakdown" id="g-${esc(g.id)}-plays"><h3 class="pl-sec">Plays and drives</h3>

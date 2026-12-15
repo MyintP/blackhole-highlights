@@ -16,7 +16,7 @@ A.runPage($("page-error"), async () => {
 
   // From the desk: the latest original articles above the feed
   const dk = L.deskArticles(desk).slice(0, 3);
-  if (dk.length) { $("desk-strip").innerHTML = `<h2 class="panel-title">From the Black Hole Desk</h2><div class="desk-row">${dk.map(A.deskCardHTML).join("")}</div>`; $("desk-strip").hidden = false; }
+  if (dk.length) { $("desk-strip").innerHTML = `<div class="sec-head"><h2>From the Black Hole Desk</h2><a class="more" href="story.html">All Desk articles</a></div><div class="desk-row">${dk.map(A.deskCardHTML).join("")}</div>`; $("desk-strip").hidden = false; }
 
   // Filters come from (and are written back to) the URL, so filtered views can be shared and survive refresh.
   const params = params0;
@@ -47,7 +47,7 @@ A.runPage($("page-error"), async () => {
     const p = new URLSearchParams();
     for (const k of ["cat", "kind", "src", "q"]) if (state[k]) p.set(k, state[k]);
     if (showNoise) p.set("all", "1");
-    history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
+    history.replaceState(null, "", (p.size ? "?" + p : location.pathname) + location.hash);
     render();
   };
 
@@ -56,7 +56,7 @@ A.runPage($("page-error"), async () => {
   $("f-q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { state.q = $("f-q").value.trim(); update(); }, 200); });
   $("f-kind").addEventListener("change", () => { state.kind = $("f-kind").value; update(); });
   $("f-src").addEventListener("change", () => { state.src = $("f-src").value; update(); });
-  $("filters").addEventListener("submit", e => { e.preventDefault(); state.q = $("f-q").value.trim(); update(); });
+  $("filters").addEventListener("submit", e => { e.preventDefault(); state.q = $("f-q").value.trim(); clearTimeout(t); update(); });
   $("noise-toggle").addEventListener("click", () => { showNoise = !showNoise; items = showNoise ? all : all.filter(i => !L.isNoise(i)); update(); });
   $("more").addEventListener("click", () => { shown += PAGE; render(); });
   render();
