@@ -53,10 +53,17 @@ jobs:
           git push
           echo "pushed=true" >> "$GITHUB_OUTPUT"
       - name: Rebuild Pages
-        if: steps.commit.outputs.pushed == 'true'
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; it will rebuild on the next push"
+          PUSHED: ${{ steps.commit.outputs.pushed }}
+        run: |
+          if [ "$PUSHED" != "true" ]; then
+            published=$(gh api "repos/${{ github.repository }}/pages/builds/latest" --jq 'select(.status == "built") | .commit')
+            current=$(git rev-parse HEAD)
+            if [ "$published" = "$current" ]; then exit 0; fi
+          fi
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
       - name: Schedule the next run (game windows only)
         if: always() && (steps.update.outputs.wait != '' || inputs.chain_test)
         env:
