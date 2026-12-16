@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-15T09:58:07.121Z",
+ "updated": "2026-12-16T07:57:16.083Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Klint Kubiak on the Broncos: 'One of the best defenses in the NFL'",
+   "link": "https://www.raiders.com/audio/klint-kubiak-broncos-defense-nfl-week-15-2026",
+   "date": "2026-12-15T20:36:13.000Z",
+   "desc": "Head Coach Klint Kubiak recaps Week 14 and looks ahead to facing the Denver Broncos in Week 15.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Raiders stumble out of the bye against division-rival Chargers",
    "link": "https://www.raiders.com/audio/recap-raiders-chargers-nfl-week-14-2026-season",
@@ -78,13 +85,6 @@
    "date": "2026-12-09T20:45:00.000Z",
    "desc": "Head Coach Klint Kubiak and QB Fernando Mendoza address the media.",
    "src": "Raiders.com"
-  },
-  {
-   "title": "Klint Kubiak on Round 2 against the Chargers: 'A whole new game'",
-   "link": "https://www.raiders.com/audio/klint-kubiak-chargers-jim-harbaugh-nfl-week-14-2026-season",
-   "date": "2026-12-08T20:00:00.000Z",
-   "desc": "Head Coach Klint Kubiak recaps the bye week and looks ahead to facing the Los Angeles Chargers in Week 14.",
-   "src": "Raiders.com"
   }
  ],
  "espn": [
@@ -93,13 +93,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50780395/raiders-fall-chargers-41-18-amid-defensive-struggles",
    "date": "2026-12-14T14:58:51Z",
    "desc": "Ryan McFadden on HC Klint Kubiak standing behind DC Rob Leonard despite Raiders' ongoing defensive struggles.",
-   "src": "ESPN"
-  },
-  {
-   "title": "Los Angeles Chargers vs. Las Vegas Raiders: Game Highlights",
-   "link": "https://www.espn.com/video/clip/_/id/50775470/game-highlights",
-   "date": "2026-12-14T00:28:57Z",
-   "desc": "Los Angeles Chargers vs. Las Vegas Raiders: Game Highlights",
    "src": "ESPN"
   }
  ]

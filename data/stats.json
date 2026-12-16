@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:39:11.867Z",
+ "updated": "2026-12-16T07:57:16.083Z",
  "season": 2026,
  "team": [
   {
@@ -1315,6 +1315,20 @@
    "link": "https://www.espn.com/nfl/player/_/id/4875295/jackson-powers-johnson"
   },
   {
+   "id": "4689988",
+   "name": "Jason Brownlee",
+   "jersey": null,
+   "pos": "WR",
+   "posName": "Wide Receiver",
+   "group": "Practice squad",
+   "age": 27,
+   "ht": "6' 3\"",
+   "wt": "202 lbs",
+   "exp": 3,
+   "college": "Southern Miss",
+   "link": "https://www.espn.com/nfl/player/_/id/4689988/jason-brownlee"
+  },
+  {
    "id": "4685305",
    "name": "Brandon Cleveland",
    "jersey": "90",
@@ -1600,10 +1614,10 @@
     "cpoeRank": 40
    }
   ],
-  "fetched": "2026-12-15T16:39:11.867Z"
+  "fetched": "2026-12-16T07:57:16.083Z"
  },
  "tendencies": {
-  "charted": 0.996,
+  "charted": 1,
   "rows": [
    {
     "key": "passRate",
@@ -1646,7 +1660,7 @@
     "label": "Play action (of dropbacks)",
     "side": "off",
     "fmt": "pct",
-    "v": 0.237,
+    "v": 0.235,
     "rank": 12,
     "nfl": 0.227
    },
@@ -1655,7 +1669,7 @@
     "label": "Screens (of passes)",
     "side": "off",
     "fmt": "pct",
-    "v": 0.089,
+    "v": 0.087,
     "rank": 16,
     "nfl": 0.085
    },
@@ -1693,7 +1707,7 @@
     "fmt": "pct",
     "v": 0.298,
     "rank": 16,
-    "nfl": 0.313
+    "nfl": 0.312
    },
    {
     "key": "rushers",
