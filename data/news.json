@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-17T19:39:27.990Z",
+ "updated": "2026-12-17T23:30:14.916Z",
  "items": [
+  {
+   "id": "lt6276",
+   "title": "How Klint Kubiak, John Spytek pivot from painful lessons this season key",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/149079/raiders-2026-week-14-correcting-mistakes-klint-kubiak",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-17T22:45:00.000Z",
+   "kind": "Opinion",
+   "cat": "Team",
+   "desc": "Klint Kubiak is living up the offensive guru moniker that he brought with him when the Las Vegas Raiders hired him to be the new head coach. The Silver & Black are 12th amongst the 32 teams in the NFL in points scored (309) and are in the top 10 in terms of gi",
+   "author": "Ray Aspuria"
+  },
+  {
+   "id": "13hrdiu",
+   "title": "Booster Club members from across Raider Nation gathered for the first-ever Raider Mecca in Las Vegas",
+   "link": "https://www.raiders.com/news/booster-club-members-from-across-raider-nation-gathered-for-the-first-ever-raider-mecca-in-las-vegas",
+   "src": "Raiders.com",
+   "date": "2026-12-17T22:30:36.000Z",
+   "kind": "Official",
+   "cat": "Team",
+   "desc": "Fans gathered together at the team's headquarters to revive a rich tradition that's spanned over decades.",
+   "author": null
+  },
+  {
+   "id": "1icu3p9",
+   "title": "Gutierrez: Jermod McCoy in the right place at the right time for Raiders",
+   "link": "https://www.raiders.com/news/gutierrez-jermod-mccoy-in-the-right-place-at-the-right-time-for-raiders",
+   "src": "Raiders.com",
+   "date": "2026-12-17T20:30:35.000Z",
+   "kind": "Official",
+   "cat": "Team",
+   "desc": "Things are falling in place for the rookie cornerback, fighting back from a devastating knee injury in college to making plays in the Raiders' secondary.",
+   "author": null
+  },
+  {
+   "id": "i7f4vn",
+   "title": "Time for Tonka Hemingway to prove himself in Las Vegas Raiders-Denver Broncos Week 15 key matchups",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149112/raiders-broncos-week-15-key-matchups-tonka-hemingway-quinn-meinerz",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-17T20:09:00.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "While the Las Vegas Raiders technically are still in the AFC Wild Card race heading into Week 15 against the Denver Broncos, let’s be honest: last week’s loss to the Los Angeles Chargers eliminated the Raiders from legitimate playoff contention. So over the ne",
+   "author": "Matt Holder"
+  },
+  {
+   "id": "kpi2aa",
+   "title": "Raiders injury news: 2 key offensive players return but 1 misses practice on Thursday",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-injuries/149250/raiders-injury-news-week-15-broncos-jack-bech-spencer-burford-trey-zuhn",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-17T19:39:13.000Z",
+   "kind": "Opinion",
+   "cat": "Injuries",
+   "desc": "The Las Vegas Raiders have two key offensive players in concussion protocol ahead of the Week 15 matchup against the Denver Broncos: wide receiver Jack Bech and guard Spencer Burford. Both players missed Wednesday’s practice but were spotted wearing the red no",
+   "author": "Matt Holder",
+   "also": [
+    {
+     "id": "6nujgw",
+     "title": "Raiders injury news: 2 key offensive players out of practice",
+     "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/149118/raiders-injury-news-jack-bech-spencer-burford-conciussion-protocol",
+     "src": "Silver & Black Pride",
+     "date": "2026-12-16T19:35:21.000Z",
+     "kind": "Opinion"
+    }
+   ]
+  },
+  {
+   "id": "gbh14o",
+   "title": "Kevin Cronin of REO Speedwagon, The War And Treaty highlight Sunday's gameday entertainment",
+   "link": "https://www.raiders.com/news/kevin-cronin-of-reo-speedwagon-the-war-and-treaty-highlight-sunday-s-gameday-entertainment",
+   "src": "Raiders.com",
+   "date": "2026-12-17T19:35:00.000Z",
+   "kind": "Official",
+   "cat": "Team",
+   "desc": "REO Speedwagon's Kevin Cronin will perform at halftime while The War And Treaty performs the National Anthem this Sunday at Allegiant Stadium.",
+   "author": null
+  },
   {
    "id": "16phj1",
    "title": "Malcolm Koonce’s Implosion Reaches New Low on Film",
@@ -220,17 +296,6 @@
    "cat": "Team",
    "desc": "On Sunday against the Broncos, Klint Kubiak might be forced to play two players... The post Raiders Might Turn to 2 Forgotten Players on Sunday appeared first on Raiders Beat .",
    "author": "Warren Mitchell"
-  },
-  {
-   "id": "6nujgw",
-   "title": "Raiders injury news: 2 key offensive players out of practice",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/149118/raiders-injury-news-jack-bech-spencer-burford-conciussion-protocol",
-   "src": "Silver & Black Pride",
-   "date": "2026-12-16T19:35:21.000Z",
-   "kind": "Opinion",
-   "cat": "Injuries",
-   "desc": "In an expected development, the Las Vegas Raiders are beginning the practice week for Sunday’s home game against the AFC West leading Denver Broncos with two key offensive players on the sideline. Las Vegas head coach Klint Kubiak said before practice Wednesda",
-   "author": "Bill Williamson"
   },
   {
    "id": "1nyxitm",
@@ -6693,61 +6758,6 @@
    "cat": "Games",
    "desc": "The Raiders host the Seattle Seahawks in their Week 10 matchup.",
    "author": null
-  },
-  {
-   "id": "hs95ee",
-   "title": "Raiders Have Quietly Been Giving Mendoza 1st-Team Reps for Months",
-   "link": "https://www.raidersbeat.com/raiders-have-quietly-been-giving-mendoza-1st-team-reps-for-months/",
-   "src": "RaidersBeat",
-   "date": "2026-11-12T16:16:22.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "For the first time in his career, Fernando Mendoza will take the field on... The post Raiders Have Quietly Been Giving Mendoza 1st-Team Reps for Months appeared first on Raiders Beat .",
-   "author": "Raiders Beat Staff"
-  },
-  {
-   "id": "s5ut0c",
-   "title": "Ashton Jeanty struggles in both running and receiving game in Week 9",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/145705/riaders-ashton-jeanty-rushing-receiving-offense",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-12T16:01:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "Here is a look at how the Las Vegas Raiders’ 2025 draft class fared in a 38-17 loss at the San Francisco 49ers on Sunday and what to look for Sunday at home against the Seattle Seahawks. Ashton Jeanty: The No. 6 overall draft pick saw his play time increase af",
-   "author": "Bill Williamson"
-  },
-  {
-   "id": "11zj5ik",
-   "title": "Kenny Loggins, Bucky Heard highlight Sunday's gameday entertainment",
-   "link": "https://www.raiders.com/news/kenny-loggins-bucky-heard-highlight-sunday-s-gameday-entertainment",
-   "src": "Raiders.com",
-   "date": "2026-11-12T16:00:30.000Z",
-   "kind": "Official",
-   "cat": "Team",
-   "desc": "Grammy Award-winning artist Kenny Loggins will take the stage at halftime while Bucky Heard performs the National Anthem.",
-   "author": null
-  },
-  {
-   "id": "1tekfe0",
-   "title": "Raiders news: Brock Bowers is an explosive playmaker",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/145494/raiders-news-brock-bowers-explosive-plays",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-12T15:05:00.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "This is a Brock Bowers’ apprecation space.We love watching this kid do his work. So, anytime we get the chance to promote and celebrate his greatness, we do. And this seems like a perfect morning to do it again. The Raiders; superstar tight end leads all NFL t",
-   "author": "Bill Williamson"
-  },
-  {
-   "id": "1h9jzs7",
-   "title": "Raiders Next Best Offer for Cousins a Late 4th?",
-   "link": "https://www.raidersbeat.com/raiders-next-best-offer-for-cousins-a-late-4th/",
-   "src": "RaidersBeat",
-   "date": "2026-11-12T03:13:20.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "Could the Raiders have gotten more than a third-round pick for Kirk Cousins? We’ll... The post Raiders Next Best Offer for Cousins a Late 4th? appeared first on Raiders Beat .",
-   "author": "Warren Mitchell"
   }
  ]
 }

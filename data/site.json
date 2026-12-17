@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T19:39:27.990Z",
- "checked": "2026-12-17T19:39:27.990Z",
+ "updated": "2026-12-17T23:30:14.916Z",
+ "checked": "2026-12-17T23:30:14.916Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -889,9 +889,9 @@
   "gameId": "401873137",
   "us": [
    {
-    "name": "Jalen Nailor",
-    "pos": "WR",
-    "injury": "Knee",
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-20"
    },
@@ -903,9 +903,23 @@
     "ret": "2026-12-20"
    },
    {
-    "name": "Brock Bowers",
-    "pos": "TE",
-    "injury": "Ankle",
+    "name": "Trey Zuhn III",
+    "pos": "C",
+    "injury": "Illness",
+    "status": "Questionable",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Connor Heyward",
+    "pos": "FB",
+    "injury": "Illness",
+    "status": "Questionable",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Jalen Nailor",
+    "pos": "WR",
+    "injury": "Knee",
     "status": "Questionable",
     "ret": "2026-12-20"
    },
@@ -936,13 +950,6 @@
     "name": "Jonathon Cooper",
     "pos": "LB",
     "injury": "Ankle",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Devon Key",
-    "pos": "S",
-    "injury": "Toe",
     "status": "Questionable",
     "ret": "2026-12-20"
    },
@@ -996,68 +1003,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-17T19:39:27.990Z",
+   "at": "2026-12-17T23:30:14.916Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-17T19:39:27.990Z"
+   "at": "2026-12-17T23:30:14.916Z"
   }
  },
  "nflverseTried": "2026-12-17T14:10:29.092Z"
