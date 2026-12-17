@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T07:57:16.083Z",
+ "fetched": "2026-12-17T00:51:28.030Z",
  "throughWeek": 14,
  "players": [
   {
@@ -178,21 +178,21 @@
     "stPct": 0
    },
    "contact": {
-    "carries": 19,
-    "ybc": 52,
-    "yac": 5,
-    "ybcPer": 2.7,
-    "yacPer": 0.3,
-    "broken": 0
+    "carries": 21,
+    "ybc": 61,
+    "yac": 15,
+    "ybcPer": 2.9,
+    "yacPer": 0.7,
+    "broken": 1
    },
    "pocket": {
-    "badThrows": 17,
-    "drops": 5,
-    "pressured": 42,
-    "blitzed": 35,
-    "hurried": 12,
-    "hit": 13,
-    "sacked": 17
+    "badThrows": 23,
+    "drops": 9,
+    "pressured": 49,
+    "blitzed": 46,
+    "hurried": 13,
+    "hit": 14,
+    "sacked": 22
    },
    "jersey": "15",
    "link": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza",
@@ -272,6 +272,15 @@
     "offPct": 0.21,
     "defPct": 0,
     "stPct": 0
+   },
+   "pocket": {
+    "badThrows": 2,
+    "drops": 0,
+    "pressured": 2,
+    "blitzed": 4,
+    "hurried": 0,
+    "hit": 0,
+    "sacked": 2
    },
    "jersey": "12",
    "link": "https://www.espn.com/nfl/player/_/id/4260394/aidan-oconnell",
@@ -526,16 +535,25 @@
     "stPct": 0
    },
    "contact": {
-    "carries": 149,
-    "ybc": 269,
-    "yac": 232,
+    "carries": 165,
+    "ybc": 289,
+    "yac": 266,
     "ybcPer": 1.8,
     "yacPer": 1.6,
     "broken": 7
    },
    "catching": {
-    "broken": 3,
-    "drops": 6
+    "broken": 4,
+    "drops": 7
+   },
+   "pocket": {
+    "badThrows": 0,
+    "drops": 0,
+    "pressured": 0,
+    "blitzed": 0,
+    "hurried": 0,
+    "hit": 0,
+    "sacked": 0
    },
    "jersey": "2",
    "link": "https://www.espn.com/nfl/player/_/id/4890973/ashton-jeanty",
@@ -679,10 +697,10 @@
     "stPct": 0
    },
    "contact": {
-    "carries": 97,
-    "ybc": 184,
-    "yac": 175,
-    "ybcPer": 1.9,
+    "carries": 105,
+    "ybc": 225,
+    "yac": 192,
+    "ybcPer": 2.1,
     "yacPer": 1.8,
     "broken": 2
    },
@@ -944,11 +962,11 @@
     "stPct": 0.835
    },
    "contact": {
-    "carries": 5,
-    "ybc": 9,
-    "yac": 0,
-    "ybcPer": 1.8,
-    "yacPer": 0,
+    "carries": 6,
+    "ybc": 10,
+    "yac": 1,
+    "ybcPer": 1.7,
+    "yacPer": 0.2,
     "broken": 0
    },
    "jersey": "23",
@@ -1492,7 +1510,7 @@
    },
    "catching": {
     "broken": 0,
-    "drops": 1
+    "drops": 2
    },
    "jersey": "9",
    "link": "https://www.espn.com/nfl/player/_/id/4382466/jalen-nailor",
@@ -2570,7 +2588,7 @@
    },
    "catching": {
     "broken": 1,
-    "drops": 1
+    "drops": 2
    },
    "jersey": "89",
    "link": "https://www.espn.com/nfl/player/_/id/4432665/brock-bowers",
@@ -2651,7 +2669,7 @@
    },
    "catching": {
     "broken": 1,
-    "drops": 0
+    "drops": 1
    },
    "jersey": "80",
    "link": "https://www.espn.com/nfl/player/_/id/4045305/ian-thomas",
@@ -3343,15 +3361,15 @@
    },
    "passRush": {
     "blitzes": 0,
-    "pressures": 39,
+    "pressures": 40,
     "hurries": 18,
-    "hits": 14,
+    "hits": 15,
     "sacks": 5.5
    },
    "tackling": {
     "tackles": 37,
-    "missed": 2,
-    "missedPct": 0.051
+    "missed": 3,
+    "missedPct": 0.075
    },
    "jersey": "98",
    "link": "https://www.espn.com/nfl/player/_/id/3916655/maxx-crosby",
@@ -3470,15 +3488,15 @@
    },
    "passRush": {
     "blitzes": 0,
-    "pressures": 14,
+    "pressures": 15,
     "hurries": 5,
     "hits": 4,
-    "sacks": 4
+    "sacks": 5
    },
    "tackling": {
-    "tackles": 25,
+    "tackles": 28,
     "missed": 3,
-    "missedPct": 0.107
+    "missedPct": 0.097
    },
    "jersey": "95",
    "link": "https://www.espn.com/nfl/player/_/id/4258194/kwity-paye",
@@ -3587,14 +3605,14 @@
     "stPct": 0.037
    },
    "coverage": {
-    "targets": 5,
-    "completions": 5,
-    "yards": 57,
+    "targets": 6,
+    "completions": 6,
+    "yards": 62,
     "td": 0,
     "int": 0,
     "cmpPct": 1,
-    "ydsPerTgt": 11.4,
-    "rating": 114.2
+    "ydsPerTgt": 10.3,
+    "rating": 109.7
    },
    "passRush": {
     "blitzes": 0,
@@ -3604,9 +3622,9 @@
     "sacks": 3.5
    },
    "tackling": {
-    "tackles": 13,
+    "tackles": 14,
     "missed": 1,
-    "missedPct": 0.071
+    "missedPct": 0.067
    },
    "jersey": "51",
    "link": "https://www.espn.com/nfl/player/_/id/4239719/malcolm-koonce",
@@ -3849,9 +3867,9 @@
     "sacks": 0.5
    },
    "tackling": {
-    "tackles": 11,
-    "missed": 1,
-    "missedPct": 0.083
+    "tackles": 14,
+    "missed": 3,
+    "missedPct": 0.176
    },
    "jersey": "69",
    "link": "https://www.espn.com/nfl/player/_/id/2972342/adam-butler",
@@ -4116,15 +4134,15 @@
    },
    "passRush": {
     "blitzes": 0,
-    "pressures": 9,
+    "pressures": 10,
     "hurries": 5,
     "hits": 3,
-    "sacks": 1
+    "sacks": 1.5
    },
    "tackling": {
-    "tackles": 15,
+    "tackles": 16,
     "missed": 1,
-    "missedPct": 0.063
+    "missedPct": 0.059
    },
    "jersey": "97",
    "link": "https://www.espn.com/nfl/player/_/id/4429109/tonka-hemingway",
@@ -4931,26 +4949,26 @@
     "stPct": 0
    },
    "coverage": {
-    "targets": 35,
-    "completions": 27,
-    "yards": 255,
+    "targets": 36,
+    "completions": 28,
+    "yards": 262,
     "td": 2,
     "int": 1,
-    "cmpPct": 0.771,
+    "cmpPct": 0.778,
     "ydsPerTgt": 7.3,
     "rating": 103.9
    },
    "passRush": {
-    "blitzes": 39,
+    "blitzes": 48,
     "pressures": 4,
     "hurries": 0,
     "hits": 1,
     "sacks": 2.5
    },
    "tackling": {
-    "tackles": 129,
-    "missed": 9,
-    "missedPct": 0.065
+    "tackles": 139,
+    "missed": 10,
+    "missedPct": 0.067
    },
    "jersey": "17",
    "link": "https://www.espn.com/nfl/player/_/id/4426340/nakobe-dean",
@@ -5086,26 +5104,26 @@
     "stPct": 0
    },
    "coverage": {
-    "targets": 38,
-    "completions": 28,
-    "yards": 300,
+    "targets": 39,
+    "completions": 29,
+    "yards": 308,
     "td": 1,
     "int": 0,
-    "cmpPct": 0.737,
+    "cmpPct": 0.744,
     "ydsPerTgt": 7.9,
-    "rating": 105.2
+    "rating": 105.5
    },
    "passRush": {
-    "blitzes": 48,
-    "pressures": 6,
+    "blitzes": 55,
+    "pressures": 8,
     "hurries": 4,
-    "hits": 0,
-    "sacks": 2
+    "hits": 1,
+    "sacks": 2.5
    },
    "tackling": {
-    "tackles": 98,
+    "tackles": 102,
     "missed": 2,
-    "missedPct": 0.02
+    "missedPct": 0.019
    },
    "jersey": "7",
    "link": "https://www.espn.com/nfl/player/_/id/4379416/quay-walker",
@@ -5747,7 +5765,7 @@
       "label": "Solo tkl",
       "v": 35,
       "rank": 104,
-      "tied": 13
+      "tied": 12
      },
      {
       "k": "def_tackle_assists",
@@ -5865,26 +5883,26 @@
     "stPct": 0
    },
    "coverage": {
-    "targets": 60,
-    "completions": 37,
-    "yards": 501,
+    "targets": 63,
+    "completions": 39,
+    "yards": 521,
     "td": 4,
     "int": 0,
-    "cmpPct": 0.617,
-    "ydsPerTgt": 8.4,
-    "rating": 110.5
+    "cmpPct": 0.619,
+    "ydsPerTgt": 8.3,
+    "rating": 109.3
    },
    "passRush": {
     "blitzes": 4,
-    "pressures": 2,
+    "pressures": 3,
     "hurries": 1,
     "hits": 0,
-    "sacks": 1
+    "sacks": 2
    },
    "tackling": {
-    "tackles": 48,
+    "tackles": 52,
     "missed": 4,
-    "missedPct": 0.077
+    "missedPct": 0.071
    },
    "jersey": "5",
    "link": "https://www.espn.com/nfl/player/_/id/4259561/eric-stokes",
@@ -6021,14 +6039,14 @@
     "stPct": 0.003
    },
    "coverage": {
-    "targets": 44,
-    "completions": 29,
-    "yards": 270,
+    "targets": 50,
+    "completions": 35,
+    "yards": 353,
     "td": 3,
     "int": 0,
-    "cmpPct": 0.659,
-    "ydsPerTgt": 6.1,
-    "rating": 105.3
+    "cmpPct": 0.7,
+    "ydsPerTgt": 7.1,
+    "rating": 109.8
    },
    "passRush": {
     "blitzes": 20,
@@ -6038,9 +6056,9 @@
     "sacks": 0.5
    },
    "tackling": {
-    "tackles": 44,
+    "tackles": 52,
     "missed": 4,
-    "missedPct": 0.083
+    "missedPct": 0.071
    },
    "jersey": "3",
    "link": "https://www.espn.com/nfl/player/_/id/3121003/taron-johnson",
@@ -6058,8 +6076,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 20,
-      "rank": 260,
-      "tied": 14
+      "rank": 261,
+      "tied": 13
      },
      {
       "k": "def_tackle_assists",
@@ -6213,7 +6231,7 @@
       "label": "Solo tkl",
       "v": 21,
       "rank": 252,
-      "tied": 8
+      "tied": 9
      },
      {
       "k": "def_tackle_assists",
@@ -6479,14 +6497,14 @@
     "stPct": 0.284
    },
    "coverage": {
-    "targets": 12,
-    "completions": 7,
-    "yards": 141,
-    "td": 1,
-    "int": 0,
-    "cmpPct": 0.583,
-    "ydsPerTgt": 11.8,
-    "rating": 127.4
+    "targets": 18,
+    "completions": 9,
+    "yards": 175,
+    "td": 2,
+    "int": 1,
+    "cmpPct": 0.5,
+    "ydsPerTgt": 9.7,
+    "rating": 98.1
    },
    "passRush": {
     "blitzes": 1,
@@ -6496,7 +6514,7 @@
     "sacks": 0
    },
    "tackling": {
-    "tackles": 13,
+    "tackles": 14,
     "missed": 0,
     "missedPct": 0
    },
@@ -6758,26 +6776,26 @@
     "stPct": 0.023
    },
    "coverage": {
-    "targets": 31,
-    "completions": 25,
-    "yards": 312,
-    "td": 1,
+    "targets": 34,
+    "completions": 28,
+    "yards": 391,
+    "td": 2,
     "int": 1,
-    "cmpPct": 0.806,
-    "ydsPerTgt": 10.1,
-    "rating": 105.9
+    "cmpPct": 0.824,
+    "ydsPerTgt": 11.5,
+    "rating": 121.9
    },
    "passRush": {
-    "blitzes": 14,
+    "blitzes": 17,
     "pressures": 1,
     "hurries": 0,
     "hits": 0,
     "sacks": 1
    },
    "tackling": {
-    "tackles": 84,
-    "missed": 6,
-    "missedPct": 0.067
+    "tackles": 91,
+    "missed": 8,
+    "missedPct": 0.081
    },
    "jersey": "11",
    "link": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn",
@@ -6795,8 +6813,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 34,
-      "rank": 117,
-      "tied": 11
+      "rank": 116,
+      "tied": 12
      },
      {
       "k": "def_tackle_assists",
@@ -6911,14 +6929,14 @@
     "stPct": 0.241
    },
    "coverage": {
-    "targets": 40,
-    "completions": 24,
-    "yards": 371,
-    "td": 3,
+    "targets": 44,
+    "completions": 26,
+    "yards": 407,
+    "td": 4,
     "int": 2,
-    "cmpPct": 0.6,
+    "cmpPct": 0.591,
     "ydsPerTgt": 9.3,
-    "rating": 94.9
+    "rating": 101.2
    },
    "passRush": {
     "blitzes": 7,
@@ -6928,9 +6946,9 @@
     "sacks": 0
    },
    "tackling": {
-    "tackles": 55,
-    "missed": 6,
-    "missedPct": 0.098
+    "tackles": 58,
+    "missed": 7,
+    "missedPct": 0.108
    },
    "jersey": "31",
    "link": "https://www.espn.com/nfl/player/_/id/4697757/treydan-stukes",

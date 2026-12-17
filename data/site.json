@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T18:50:07.864Z",
- "checked": "2026-12-16T18:50:07.864Z",
+ "updated": "2026-12-17T00:51:28.030Z",
+ "checked": "2026-12-17T00:51:28.030Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -889,9 +889,23 @@
   "gameId": "401873137",
   "us": [
    {
-    "name": "JJ Pegues",
-    "pos": "DT",
-    "injury": "Elbow",
+    "name": "Jalen Nailor",
+    "pos": "WR",
+    "injury": "Knee",
+    "status": "Questionable",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Jack Bech",
+    "pos": "WR",
+    "injury": "Concussion",
+    "status": "Questionable",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-20"
    },
@@ -908,13 +922,6 @@
     "injury": "Concussion",
     "status": "Questionable",
     "ret": "2026-12-20"
-   },
-   {
-    "name": "Jack Bech",
-    "pos": "WR",
-    "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-20"
    }
   ],
   "them": [
@@ -924,6 +931,13 @@
     "injury": "Foot",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
+   },
+   {
+    "name": "Devon Key",
+    "pos": "S",
+    "injury": "Toe",
+    "status": "Questionable",
+    "ret": "2026-12-20"
    },
    {
     "name": "Taylor Rapp",
@@ -982,69 +996,105 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-16T18:50:07.864Z",
+   "at": "2026-12-17T00:51:28.030Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-16T18:50:07.864Z"
+   "at": "2026-12-17T00:51:28.030Z"
   }
  },
- "nflverseTried": "2026-12-16T07:57:16.083Z"
+ "nflverseTried": "2026-12-17T00:51:28.030Z"
 }
