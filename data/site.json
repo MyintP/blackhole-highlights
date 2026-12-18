@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T23:30:14.916Z",
- "checked": "2026-12-17T23:30:14.916Z",
+ "updated": "2026-12-18T05:00:42.428Z",
+ "checked": "2026-12-18T05:00:42.428Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -42,7 +42,7 @@
    "name": "Chargers",
    "location": "Los Angeles",
    "abbr": "LAC",
-   "record": "2-11"
+   "record": "2-12"
   },
   "tv": "CBS",
   "state": "post",
@@ -137,7 +137,7 @@
      "name": "Chargers",
      "location": "Los Angeles",
      "abbr": "LAC",
-     "record": "2-11"
+     "record": "2-12"
     },
     "tv": "CBS",
     "state": "post",
@@ -312,7 +312,7 @@
      "name": "49ers",
      "location": "San Francisco",
      "abbr": "SF",
-     "record": "12-1"
+     "record": "13-1"
     },
     "tv": "Fox",
     "state": "post",
@@ -412,7 +412,7 @@
      "name": "Chargers",
      "location": "Los Angeles",
      "abbr": "LAC",
-     "record": "2-11"
+     "record": "2-12"
     },
     "tv": "CBS",
     "state": "post",
@@ -522,20 +522,20 @@
    {
     "id": "401873124",
     "date": "2026-12-18T01:15Z",
-    "state": "pre",
-    "final": false,
-    "detail": "12/17 - 8:15 PM EST",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "25",
      "abbr": "SF",
-     "score": null,
-     "winner": false
+     "score": 31,
+     "winner": true
     },
     "home": {
      "id": "24",
      "abbr": "LAC",
-     "score": null,
+     "score": 21,
      "winner": false
     },
     "link": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers"
@@ -621,10 +621,10 @@
     "id": "24",
     "name": "LA Chargers",
     "w": 2,
-    "l": 11,
+    "l": 12,
     "t": 0,
-    "pct": ".154",
-    "diff": "-108",
+    "pct": ".143",
+    "diff": "-118",
     "us": false
    }
   ],
@@ -773,25 +773,25 @@
     "us": false
    },
    {
-    "id": "24",
-    "name": "LA Chargers",
-    "w": 2,
-    "l": 11,
-    "t": 0,
-    "pct": ".154",
-    "seed": 14,
-    "diff": "-108",
-    "us": false
-   },
-   {
     "id": "10",
     "name": "Tennessee",
     "w": 2,
     "l": 11,
     "t": 0,
     "pct": ".154",
-    "seed": 15,
+    "seed": 14,
     "diff": "-110",
+    "us": false
+   },
+   {
+    "id": "24",
+    "name": "LA Chargers",
+    "w": 2,
+    "l": 12,
+    "t": 0,
+    "pct": ".143",
+    "seed": 15,
+    "diff": "-118",
     "us": false
    },
    {
@@ -1003,69 +1003,105 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-17T23:30:14.916Z",
+   "at": "2026-12-18T05:00:42.428Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-17T23:30:14.916Z"
+   "at": "2026-12-18T05:00:42.428Z"
   }
  },
- "nflverseTried": "2026-12-17T14:10:29.092Z"
+ "nflverseTried": "2026-12-18T05:00:42.428Z"
 }
