@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:44:17.714Z",
+ "updated": "2026-12-18T21:02:45.292Z",
  "season": 2026,
  "team": [
   {
@@ -1526,7 +1526,7 @@
   }
  ],
  "advanced": {
-  "throughWeek": 14,
+  "throughWeek": 15,
   "teams": 32,
   "qualifiedQbs": 40,
   "minDropbacks": 100,
@@ -1565,7 +1565,7 @@
     "higher": true,
     "v": -0.145,
     "rank": 32,
-    "nfl": -0.044
+    "nfl": -0.045
    },
    {
     "key": "epa",
@@ -1601,7 +1601,7 @@
     "higher": false,
     "v": -0.023,
     "rank": 23,
-    "nfl": -0.044
+    "nfl": -0.045
    }
   ],
   "passers": [
@@ -1614,10 +1614,10 @@
     "cpoeRank": 40
    }
   ],
-  "fetched": "2026-12-18T05:00:42.428Z"
+  "fetched": "2026-12-18T21:02:45.292Z"
  },
  "tendencies": {
-  "charted": 1,
+  "charted": 0.995,
   "rows": [
    {
     "key": "passRate",
@@ -1626,7 +1626,7 @@
     "fmt": "pct",
     "v": 0.638,
     "rank": 7,
-    "nfl": 0.608
+    "nfl": 0.609
    },
    {
     "key": "earlyPass",
@@ -1689,7 +1689,7 @@
     "fmt": "pct",
     "v": 0.083,
     "rank": 9,
-    "nfl": 0.07
+    "nfl": 0.071
    },
    {
     "key": "adot",
@@ -1698,7 +1698,7 @@
     "fmt": "num",
     "v": 7.962,
     "rank": 14,
-    "nfl": 7.902
+    "nfl": 7.901
    },
    {
     "key": "blitz",
