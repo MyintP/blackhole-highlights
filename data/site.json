@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T21:02:45.292Z",
- "checked": "2026-12-18T21:02:45.292Z",
+ "updated": "2026-12-19T00:18:04.101Z",
+ "checked": "2026-12-19T00:18:04.101Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -889,16 +889,16 @@
   "gameId": "401873137",
   "us": [
    {
-    "name": "Jack Bech",
-    "pos": "WR",
-    "injury": "Concussion",
+    "name": "JJ Pegues",
+    "pos": "DT",
+    "injury": "Elbow",
     "status": "Questionable",
     "ret": "2026-12-20"
    },
    {
-    "name": "Brock Bowers",
-    "pos": "TE",
-    "injury": "Ankle",
+    "name": "Jack Bech",
+    "pos": "WR",
+    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2026-12-20"
    },
@@ -910,55 +910,27 @@
     "ret": "2026-12-20"
    },
    {
-    "name": "Connor Heyward",
-    "pos": "FB",
-    "injury": "Illness",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Jalen Nailor",
-    "pos": "WR",
-    "injury": "Knee",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
     "name": "Darrell Luter Jr.",
     "pos": "CB",
     "injury": "Hamstring",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Spencer Burford",
-    "pos": "G",
-    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2026-12-20"
    }
   ],
   "them": [
    {
+    "name": "Jonathon Cooper",
+    "pos": "LB",
+    "injury": "Ankle",
+    "status": "Out",
+    "ret": "2026-12-27"
+   },
+   {
     "name": "Caleb Lohner",
     "pos": "TE",
     "injury": "Foot",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
-   },
-   {
-    "name": "Jonathon Cooper",
-    "pos": "LB",
-    "injury": "Ankle",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Taylor Rapp",
-    "pos": "S",
-    "injury": "Personal",
-    "status": "Questionable",
-    "ret": "2026-12-20"
    }
   ],
   "opp": "Broncos"
@@ -1003,104 +975,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-18T21:02:45.292Z",
+   "at": "2026-12-19T00:18:04.101Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-18T21:02:45.292Z"
+   "at": "2026-12-19T00:18:04.101Z"
   }
  },
  "nflverseTried": "2026-12-18T21:02:45.292Z"
