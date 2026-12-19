@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:18:04.101Z",
+ "updated": "2026-12-19T06:03:20.603Z",
  "youtube": [],
  "podcasts": [
   {
@@ -87,5 +87,13 @@
    "src": "Raiders.com"
   }
  ],
- "espn": []
+ "espn": [
+  {
+   "title": "Jack Bech listed as questionable vs. Broncos",
+   "link": "https://www.espn.com/video/clip/_/id/50822716/jack-bech-listed-questionable-vs-broncos",
+   "date": "2026-12-19T03:47:40Z",
+   "desc": "Darren McFadden reports on the Raiders' options for wide receivers after listing Jack Bech as questionable.",
+   "src": "ESPN"
+  }
+ ]
 }

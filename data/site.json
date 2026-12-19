@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T00:18:04.101Z",
- "checked": "2026-12-19T00:18:04.101Z",
+ "updated": "2026-12-19T06:03:20.603Z",
+ "checked": "2026-12-19T06:03:20.603Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -889,16 +889,9 @@
   "gameId": "401873137",
   "us": [
    {
-    "name": "JJ Pegues",
-    "pos": "DT",
-    "injury": "Elbow",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
-    "name": "Jack Bech",
-    "pos": "WR",
-    "injury": "Concussion",
+    "name": "Darrell Luter Jr.",
+    "pos": "CB",
+    "injury": "Hamstring",
     "status": "Questionable",
     "ret": "2026-12-20"
    },
@@ -910,9 +903,16 @@
     "ret": "2026-12-20"
    },
    {
-    "name": "Darrell Luter Jr.",
-    "pos": "CB",
-    "injury": "Hamstring",
+    "name": "JJ Pegues",
+    "pos": "DT",
+    "injury": "Elbow",
+    "status": "Questionable",
+    "ret": "2026-12-20"
+   },
+   {
+    "name": "Jack Bech",
+    "pos": "WR",
+    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2026-12-20"
    }
@@ -975,68 +975,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-19T00:18:04.101Z",
+   "at": "2026-12-19T06:03:20.603Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-19T00:18:04.101Z"
+   "at": "2026-12-19T06:03:20.603Z"
   }
  },
  "nflverseTried": "2026-12-18T21:02:45.292Z"
