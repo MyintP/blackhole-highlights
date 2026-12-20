@@ -1,16 +1,26 @@
 {
- "updated": "2026-12-20T21:41:13.598Z",
+ "updated": "2026-12-20T22:02:03.555Z",
  "items": [
   {
-   "id": "1ctfso2",
-   "title": "Las Vegas Raiders-Denver Broncos live updates",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147845/las-vegas-raiders-denver-broncos-live-updates-week-15",
-   "src": "Silver & Black Pride",
-   "date": "2026-12-20T21:35:09.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "The Las Vegas Raiders are hosting the Denver Broncos on Sunday. Here is everything to need to know about the contest: First quarter The Raiders won the con toss for the 13th time in 14 games and deferred. The Broncos convert on a 55-yard field to take a 3-0 le",
-   "author": "Bill Williamson"
+   "id": "1xb68md",
+   "title": "Live Game Updates: Raiders vs. Broncos | Week 15",
+   "link": "https://www.raiders.com/news/live-game-updates-raiders-vs-broncos-nfl-week-15-2026-season",
+   "src": "Raiders.com",
+   "date": "2026-12-20T21:46:00.000Z",
+   "kind": "Official",
+   "cat": "Games",
+   "desc": "Follow along for live updates during the game.",
+   "author": null,
+   "also": [
+    {
+     "id": "1ctfso2",
+     "title": "Las Vegas Raiders-Denver Broncos live updates",
+     "link": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147845/las-vegas-raiders-denver-broncos-live-updates-week-15",
+     "src": "Silver & Black Pride",
+     "date": "2026-12-20T21:35:09.000Z",
+     "kind": "Opinion"
+    }
+   ]
   },
   {
    "id": "nf547x",

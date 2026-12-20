@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T21:51:39.029Z",
- "checked": "2026-12-20T21:51:39.029Z",
+ "updated": "2026-12-20T22:02:03.555Z",
+ "checked": "2026-12-20T22:02:03.555Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -20,11 +20,11 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "1:57 - 1st",
+  "detail": "14:56 - 2nd",
   "postponed": false,
   "score": {
    "us": 3,
-   "them": 3
+   "them": 10
   },
   "win": null,
   "tie": false,
@@ -445,11 +445,11 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "1:57 - 1st",
+    "detail": "14:56 - 2nd",
     "postponed": false,
     "score": {
      "us": 3,
-     "them": 3
+     "them": 10
     },
     "win": null,
     "tie": false
@@ -551,12 +551,12 @@
     "date": "2026-12-20T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "1:57 - 1st",
+    "detail": "14:56 - 2nd",
     "postponed": false,
     "away": {
      "id": "7",
      "abbr": "DEN",
-     "score": 3,
+     "score": 10,
      "winner": false
     },
     "home": {
@@ -923,6 +923,13 @@
     "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2026-12-27"
+   },
+   {
+    "name": "Trey Zuhn III",
+    "pos": "C",
+    "injury": "Illness",
+    "status": "Questionable",
+    "ret": "2026-12-20"
    }
   ],
   "them": [
@@ -1004,68 +1011,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T21:51:39.029Z",
+   "at": "2026-12-20T22:02:03.555Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T21:51:39.029Z"
+   "at": "2026-12-20T22:02:03.555Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"
