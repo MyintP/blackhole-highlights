@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T22:22:59.652Z",
- "checked": "2026-12-20T22:22:59.652Z",
+ "updated": "2026-12-20T22:33:25.781Z",
+ "checked": "2026-12-20T22:33:25.781Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -20,10 +20,10 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "6:36 - 2nd",
+  "detail": "3:53 - 2nd",
   "postponed": false,
   "score": {
-   "us": 10,
+   "us": 13,
    "them": 10
   },
   "win": null,
@@ -445,10 +445,10 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "6:36 - 2nd",
+    "detail": "3:53 - 2nd",
     "postponed": false,
     "score": {
-     "us": 10,
+     "us": 13,
      "them": 10
     },
     "win": null,
@@ -551,7 +551,7 @@
     "date": "2026-12-20T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "5:55 - 2nd",
+    "detail": "3:53 - 2nd",
     "postponed": false,
     "away": {
      "id": "7",
@@ -562,7 +562,7 @@
     "home": {
      "id": "13",
      "abbr": "LV",
-     "score": 10,
+     "score": 13,
      "winner": false
     },
     "link": null
@@ -1017,76 +1017,76 @@
   {
    "cat": "Tackles",
    "name": "Maxx Crosby",
-   "value": "3",
+   "value": "4",
    "unit": "TOT",
-   "line": "2 SOLO"
+   "line": "3 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T22:22:59.652Z",
+   "at": "2026-12-20T22:33:25.781Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T22:22:59.652Z"
+   "at": "2026-12-20T22:33:25.781Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"
