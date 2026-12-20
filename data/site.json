@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T05:44:07.242Z",
- "checked": "2026-12-20T05:44:07.242Z",
+ "updated": "2026-12-20T06:44:40.050Z",
+ "checked": "2026-12-20T06:44:40.050Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -982,68 +982,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T05:44:07.242Z",
-   "error": "404 https://www.youtube.com/feeds/videos.xml?…"
+   "at": "2026-12-20T06:44:40.050Z",
+   "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T05:44:07.242Z"
+   "at": "2026-12-20T06:44:40.050Z"
   }
  },
  "nflverseTried": "2026-12-20T04:43:38.094Z"
