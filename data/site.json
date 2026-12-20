@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T20:57:40.905Z",
- "checked": "2026-12-20T20:57:40.905Z",
+ "updated": "2026-12-20T21:41:13.598Z",
+ "checked": "2026-12-20T21:41:13.598Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -18,11 +18,14 @@
    "record": "10-3"
   },
   "tv": "CBS",
-  "state": "pre",
+  "state": "in",
   "final": false,
-  "detail": null,
+  "detail": "4:59 - 1st",
   "postponed": false,
-  "score": null,
+  "score": {
+   "us": 0,
+   "them": 3
+  },
   "win": null,
   "tie": false,
   "oppRecord": "10-3",
@@ -162,7 +165,7 @@
      "name": "Saints",
      "location": "New Orleans",
      "abbr": "NO",
-     "record": "3-10"
+     "record": "4-10"
     },
     "tv": "CBS",
     "state": "post",
@@ -387,7 +390,7 @@
      "name": "Browns",
      "location": "Cleveland",
      "abbr": "CLE",
-     "record": "8-5"
+     "record": "8-6"
     },
     "tv": "NBC",
     "state": "post",
@@ -440,11 +443,14 @@
      "record": "10-3"
     },
     "tv": "CBS",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": null,
+    "detail": "4:59 - 1st",
     "postponed": false,
-    "score": null,
+    "score": {
+     "us": 0,
+     "them": 3
+    },
     "win": null,
     "tie": false
    },
@@ -459,7 +465,7 @@
      "name": "Titans",
      "location": "Tennessee",
      "abbr": "TEN",
-     "record": "2-11"
+     "record": "3-11"
     },
     "tv": "Fox",
     "state": "pre",
@@ -543,23 +549,23 @@
    {
     "id": "401873137",
     "date": "2026-12-20T21:25Z",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": "12/20 - 4:25 PM EST",
+    "detail": "4:59 - 1st",
     "postponed": false,
     "away": {
      "id": "7",
      "abbr": "DEN",
-     "score": null,
+     "score": 3,
      "winner": false
     },
     "home": {
      "id": "13",
      "abbr": "LV",
-     "score": null,
+     "score": 0,
      "winner": false
     },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873137/broncos-raiders"
+    "link": null
    },
    {
     "id": "401873139",
@@ -654,23 +660,23 @@
    {
     "id": "30",
     "name": "Jacksonville",
-    "w": 9,
+    "w": 10,
     "l": 4,
     "t": 0,
-    "pct": ".692",
+    "pct": ".714",
     "seed": 3,
-    "diff": "+137",
+    "diff": "+143",
     "us": false
    },
    {
     "id": "4",
     "name": "Cincinnati",
     "w": 9,
-    "l": 4,
+    "l": 5,
     "t": 0,
-    "pct": ".692",
+    "pct": ".643",
     "seed": 4,
-    "diff": "+86",
+    "diff": "+61",
     "us": false
    },
    {
@@ -685,25 +691,25 @@
     "us": false
    },
    {
-    "id": "5",
-    "name": "Cleveland",
-    "w": 8,
-    "l": 5,
-    "t": 0,
-    "pct": ".615",
-    "seed": 6,
-    "diff": "-4",
-    "us": false
-   },
-   {
     "id": "23",
     "name": "Pittsburgh",
     "w": 8,
     "l": 5,
-    "t": 0,
-    "pct": ".615",
-    "seed": 7,
+    "t": 1,
+    "pct": ".607",
+    "seed": 6,
     "diff": "+20",
+    "us": false
+   },
+   {
+    "id": "5",
+    "name": "Cleveland",
+    "w": 8,
+    "l": 6,
+    "t": 0,
+    "pct": ".571",
+    "seed": 7,
+    "diff": "-12",
     "us": false
    },
    {
@@ -718,26 +724,37 @@
     "us": false
    },
    {
-    "id": "34",
-    "name": "Houston",
-    "w": 5,
-    "l": 8,
-    "t": 0,
-    "pct": ".385",
-    "seed": 9,
-    "diff": "+34",
-    "us": false
-   },
-   {
     "id": "13",
     "name": "Las Vegas",
     "w": 5,
     "l": 8,
     "t": 0,
     "pct": ".385",
-    "seed": 10,
+    "seed": 9,
     "diff": "-72",
     "us": true
+   },
+   {
+    "id": "34",
+    "name": "Houston",
+    "w": 5,
+    "l": 9,
+    "t": 0,
+    "pct": ".357",
+    "seed": 10,
+    "diff": "+28",
+    "us": false
+   },
+   {
+    "id": "33",
+    "name": "Baltimore",
+    "w": 4,
+    "l": 9,
+    "t": 1,
+    "pct": ".321",
+    "seed": 11,
+    "diff": "-56",
+    "us": false
    },
    {
     "id": "20",
@@ -746,41 +763,30 @@
     "l": 9,
     "t": 0,
     "pct": ".308",
-    "seed": 11,
-    "diff": "-48",
-    "us": false
-   },
-   {
-    "id": "33",
-    "name": "Baltimore",
-    "w": 4,
-    "l": 9,
-    "t": 0,
-    "pct": ".308",
     "seed": 12,
-    "diff": "-56",
+    "diff": "-48",
     "us": false
    },
    {
     "id": "11",
     "name": "Indianapolis",
     "w": 4,
-    "l": 9,
+    "l": 10,
     "t": 0,
-    "pct": ".308",
+    "pct": ".286",
     "seed": 13,
-    "diff": "-63",
+    "diff": "-69",
     "us": false
    },
    {
     "id": "10",
     "name": "Tennessee",
-    "w": 2,
+    "w": 3,
     "l": 11,
     "t": 0,
-    "pct": ".154",
+    "pct": ".214",
     "seed": 14,
-    "diff": "-110",
+    "diff": "-104",
     "us": false
    },
    {
@@ -858,18 +864,6 @@
      "rank": "27th"
     },
     "higher": true
-   },
-   {
-    "label": "Yards allowed",
-    "us": {
-     "v": 390.4,
-     "rank": null
-    },
-    "them": {
-     "v": 350.1,
-     "rank": null
-    },
-    "higher": false
    },
    {
     "label": "Points allowed",
@@ -986,106 +980,85 @@
  },
  "leaders": [
   {
-   "cat": "Passing Yards",
-   "name": "Fernando Mendoza",
-   "value": "843",
-   "unit": "YDS",
-   "line": "69/122, 4 TD, 1 INT"
-  },
-  {
    "cat": "Rushing Yards",
-   "name": "Ashton Jeanty",
-   "value": "555",
+   "name": "Mike Washington Jr.",
+   "value": "28",
    "unit": "YDS",
-   "line": "165 CAR, 1 TD"
-  },
-  {
-   "cat": "Receiving Yards",
-   "name": "Brock Bowers",
-   "value": "731",
-   "unit": "YDS",
-   "line": "53 REC, 6 TD"
-  },
-  {
-   "cat": "Sacks",
-   "name": "Maxx Crosby",
-   "value": "5.5",
-   "unit": "SACKS",
-   "line": "5.5"
+   "line": "1 CAR"
   },
   {
    "cat": "Tackles",
-   "name": "Nakobe Dean",
-   "value": "139",
+   "name": "Maxx Crosby",
+   "value": "3",
    "unit": "TOT",
-   "line": "139"
+   "line": "3 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T20:57:40.905Z",
+   "at": "2026-12-20T21:41:13.598Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T20:57:40.905Z"
+   "at": "2026-12-20T21:41:13.598Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"

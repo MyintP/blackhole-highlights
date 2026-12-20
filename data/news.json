@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T20:47:15.432Z",
+ "updated": "2026-12-20T21:41:13.598Z",
  "items": [
+  {
+   "id": "1ctfso2",
+   "title": "Las Vegas Raiders-Denver Broncos live updates",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147845/las-vegas-raiders-denver-broncos-live-updates-week-15",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-20T21:35:09.000Z",
+   "kind": "Opinion",
+   "cat": "Team",
+   "desc": "The Las Vegas Raiders are hosting the Denver Broncos on Sunday. Here is everything to need to know about the contest: First quarter The Raiders won the con toss for the 13th time in 14 games and deferred. The Broncos convert on a 55-yard field to take a 3-0 le",
+   "author": "Bill Williamson"
+  },
   {
    "id": "nf547x",
    "title": "Las Vegas Raiders discussion: Week 15 live chat during Broncos game",
@@ -1507,6 +1518,14 @@
    "desc": "Follow along for live updates during the game.",
    "author": null,
    "also": [
+    {
+     "id": "wv0qsr",
+     "title": "Live Game Updates: Raiders vs. Broncos | Week 15",
+     "link": "https://www.raiders.com/news/live-game-updates-raiders-vs-broncos-week-15",
+     "src": "Raiders.com",
+     "date": "2026-12-13T21:04:45.000Z",
+     "kind": "Official"
+    },
     {
      "id": "yxtprw",
      "title": "Las Vegas Raiders-Los Angeles Chargers live updates",
@@ -6747,17 +6766,6 @@
    "cat": "Games",
    "desc": "The Las Vegas Raiders are about to enter a new era of their franchise. Fernando Mendoza will make his first start and hopes to make an impact on the field. They’ll face one of the toughest defenses in football. Of course, after five of their last six games, an",
    "author": "Marcus Johnson"
-  },
-  {
-   "id": "v2iz08",
-   "title": "The Fernando Mendoza era marks a sizeable shift for rebuilding Raiders",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/145732/raiders-2026-week-10-seahawks-fernando-mendoza",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-14T21:11:00.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "Nandomania is upon Raider Nation. By trading former starter Kirk Cousins for a third-round pick in the 2027 NFL Draft, the Las Vegas Raiders are turning to the top pick in the 2026 draft Fernando Mendoza at quarterback. The move from a 38-year-old veteran to t",
-   "author": "Ray Aspuria"
   }
  ]
 }
