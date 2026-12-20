@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T18:31:09.520Z",
- "checked": "2026-12-20T19:31:48.772Z",
+ "updated": "2026-12-20T20:17:25.148Z",
+ "checked": "2026-12-20T20:17:25.148Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -889,48 +889,90 @@
   "gameId": "401873137",
   "us": [
    {
-    "name": "Jeremy Chinn",
-    "pos": "S",
-    "injury": "Back",
-    "status": "Questionable",
-    "ret": "2026-12-20"
+    "name": "Jack Bech",
+    "pos": "WR",
+    "injury": "Concussion",
+    "status": "Out",
+    "ret": "2026-12-27"
    },
    {
-    "name": "Darrell Luter Jr.",
-    "pos": "CB",
-    "injury": "Hamstring",
-    "status": "Questionable",
-    "ret": "2026-12-20"
+    "name": "Dont'e Thornton Jr.",
+    "pos": "WR",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": null
    },
    {
-    "name": "Trey Zuhn III",
-    "pos": "C",
-    "injury": "Illness",
-    "status": "Questionable",
-    "ret": "2026-12-20"
+    "name": "Carter Runyon",
+    "pos": "TE",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-27"
    },
    {
     "name": "JJ Pegues",
     "pos": "DT",
     "injury": "Elbow",
-    "status": "Questionable",
-    "ret": "2026-12-20"
+    "status": "Out",
+    "ret": "2026-12-27"
    },
    {
-    "name": "Jack Bech",
-    "pos": "WR",
-    "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2026-12-20"
+    "name": "Dalton Johnson",
+    "pos": "S",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": null
+   },
+   {
+    "name": "Darrell Luter Jr.",
+    "pos": "CB",
+    "injury": "Hamstring",
+    "status": "Out",
+    "ret": "2026-12-27"
    }
   ],
   "them": [
+   {
+    "name": "Sam Ehlinger",
+    "pos": "QB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-25"
+   },
+   {
+    "name": "Taylor Rapp",
+    "pos": "S",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": null
+   },
+   {
+    "name": "Kage Casey",
+    "pos": "OT",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-25"
+   },
    {
     "name": "Jonathon Cooper",
     "pos": "LB",
     "injury": "Ankle",
     "status": "Out",
-    "ret": "2026-12-27"
+    "ret": "2026-12-25"
+   },
+   {
+    "name": "Dallen Bentley",
+    "pos": "TE",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-25"
+   },
+   {
+    "name": "Lil'Jordan Humphrey",
+    "pos": "WR",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2026-12-25"
    },
    {
     "name": "Caleb Lohner",
@@ -982,68 +1024,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T19:31:48.772Z",
+   "at": "2026-12-20T20:17:25.148Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T19:31:48.772Z"
+   "at": "2026-12-20T20:17:25.148Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"
