@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:43:38.094Z",
+ "updated": "2026-12-20T05:44:07.242Z",
  "season": 2026,
  "team": [
   {
@@ -21,7 +21,7 @@
    "label": "Passing yards per game",
    "value": "253.3",
    "v": 253.308,
-   "rank": "9th"
+   "rank": "10th"
   },
   {
    "key": "rushingYardsPerGame",
@@ -49,14 +49,14 @@
    "label": "Passer rating",
    "value": "94.2",
    "v": 94.2,
-   "rank": "13th"
+   "rank": "14th"
   },
   {
    "key": "thirdDownConvPct",
    "label": "3rd-down conversion %",
    "value": "42.22",
    "v": 42.222,
-   "rank": "9th"
+   "rank": "10th"
   },
   {
    "key": "redzoneScoringPct",
