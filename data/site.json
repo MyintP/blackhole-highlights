@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T16:54:23.406Z",
- "checked": "2026-12-19T23:48:55.076Z",
+ "updated": "2026-12-20T04:43:38.094Z",
+ "checked": "2026-12-20T04:43:38.094Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -237,7 +237,7 @@
      "name": "Bills",
      "location": "Buffalo",
      "abbr": "BUF",
-     "record": "11-2"
+     "record": "12-2"
     },
     "tv": "CBS",
     "state": "post",
@@ -337,7 +337,7 @@
      "name": "Seahawks",
      "location": "Seattle",
      "abbr": "SEA",
-     "record": "8-5"
+     "record": "9-5"
     },
     "tv": "CBS",
     "state": "post",
@@ -632,12 +632,12 @@
    {
     "id": "2",
     "name": "Buffalo",
-    "w": 11,
+    "w": 12,
     "l": 2,
     "t": 0,
-    "pct": ".846",
+    "pct": ".857",
     "seed": 1,
-    "diff": "+109",
+    "diff": "+115",
     "us": false
    },
    {
@@ -879,7 +879,7 @@
     },
     "them": {
      "v": 20.692307692307693,
-     "rank": "10th"
+     "rank": "9th"
     },
     "higher": false
    }
@@ -888,6 +888,13 @@
  "injuries": {
   "gameId": "401873137",
   "us": [
+   {
+    "name": "Jeremy Chinn",
+    "pos": "S",
+    "injury": "Back",
+    "status": "Questionable",
+    "ret": "2026-12-20"
+   },
    {
     "name": "Darrell Luter Jr.",
     "pos": "CB",
@@ -975,69 +982,105 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-19T23:48:55.076Z",
+   "at": "2026-12-20T04:43:38.094Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-19T23:48:55.076Z"
+   "at": "2026-12-20T04:43:38.094Z"
   }
  },
- "nflverseTried": "2026-12-19T11:52:08.843Z"
+ "nflverseTried": "2026-12-20T04:43:38.094Z"
 }
