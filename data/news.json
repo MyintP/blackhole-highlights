@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-20T16:30:12.375Z",
+ "updated": "2026-12-20T17:30:34.946Z",
  "items": [
+  {
+   "id": "zkm6kk",
+   "title": "LIVE UPDATES: Raiders playing for pride, host Broncos at Allegiant Stadium",
+   "link": "https://www.reviewjournal.com/sports/raiders/live-updates-raiders-playing-for-pride-host-broncos-at-allegiant-stadium-3929349/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-20T17:00:15.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "The Las Vegas Raiders host the Denver Broncos on Sunday at Allegiant Stadium. Check back for updates.",
+   "author": "David Schoen"
+  },
+  {
+   "id": "1fzembv",
+   "title": "Keys to the Game: Raiders must stay cool under pressure, finish strong against Broncos",
+   "link": "https://www.raiders.com/news/keys-to-the-game-raiders-must-stay-cool-under-pressure-finish-strong-against-broncos",
+   "src": "Raiders.com",
+   "date": "2026-12-20T17:00:11.000Z",
+   "kind": "Official",
+   "cat": "Games",
+   "desc": "NFL Media’s Bucky Brooks breaks down the Raiders’ Week 15 matchup against the Denver Broncos.",
+   "author": null
+  },
+  {
+   "id": "n1h20",
+   "title": "What channel is Raiders vs. Broncos: TV channel, streaming, kickoff time for Week 15 matchup",
+   "link": "https://www.reviewjournal.com/sports/raiders/what-channel-is-raiders-vs-broncos-tv-channel-streaming-kickoff-time-for-week-15-matchup-3929343/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-20T16:37:14.000Z",
+   "kind": "Reporting",
+   "cat": "Games",
+   "desc": "The Las Vegas Raiders return to Allegiant Stadium on Sunday for an AFC West showdown against the Denver Broncos, looking to avenge a loss to their division rivals earlier this season.",
+   "author": "Las Vegas Review-Journal"
+  },
   {
    "id": "1pzn3js",
    "title": "Raiders vs. Broncos: How to watch, TV schedule, streaming and more",
@@ -6725,39 +6758,6 @@
    "cat": "Games",
    "desc": "Kirk Cousins’ time with the Raiders came to an abrupt end on Tuesday, but... The post Raiders Should Have a “Mulligan” Ready for Mendoza in Week 10 appeared first on Raiders Beat .",
    "author": "Warren Mitchell"
-  },
-  {
-   "id": "td913d",
-   "title": "Sources: Vikings made initial Kirk Cousins trade call to Raiders before MNF",
-   "link": "https://www.espn.com/nfl/story/_/id/50479874/sources-vikings-first-called-kirk-cousins-mnf",
-   "src": "ESPN",
-   "date": "2026-11-14T15:58:40.000Z",
-   "kind": "Reporting",
-   "cat": "Roster",
-   "desc": "The Vikings initially reached out to the Raiders about a Kirk Cousins trade before their MNF game against the Bills, sources told ESPN and NFL Network.",
-   "author": null
-  },
-  {
-   "id": "b4n0wp",
-   "title": "Raiders-Seahawks predictions",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/145654/raiders-seahawks-predictions-week-10",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-14T15:01:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "It’s time for our weekly tradition of picking the Las Vegas Raiders’ games. The 4-5 Raiders are going to try to beat a quality team for the first time this season in Fernando Mendoza’s starting debut when they host the Seattle Seahawks at Allegiant Stadium on ",
-   "author": "Bill Williamson"
-  },
-  {
-   "id": "1wosaah",
-   "title": "Kubiak, Raiders put emotions aside for Super Bowl reunion with Seahawks",
-   "link": "https://www.reviewjournal.com/sports/raiders/kubiak-raiders-put-emotions-aside-for-super-bowl-reunion-with-seahawks-3914295/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-14T15:00:11.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "Coach Klint Kubiak and several Raiders players and coaches will see familiar faces when the Seattle Seahawks come to town, but want to treat it like any other game.",
-   "author": "Adam Hill"
   }
  ]
 }

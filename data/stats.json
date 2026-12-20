@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:44:07.242Z",
+ "updated": "2026-12-20T17:30:34.946Z",
  "season": 2026,
  "team": [
   {
@@ -1538,7 +1538,7 @@
     "higher": true,
     "v": -0.006,
     "rank": 20,
-    "nfl": 0.02
+    "nfl": 0.021
    },
    {
     "key": "sr",
@@ -1556,7 +1556,7 @@
     "higher": true,
     "v": 0.073,
     "rank": 16,
-    "nfl": 0.061
+    "nfl": 0.064
    },
    {
     "key": "rush",
@@ -1574,7 +1574,7 @@
     "higher": false,
     "v": 0.094,
     "rank": 29,
-    "nfl": 0.02
+    "nfl": 0.021
    },
    {
     "key": "sr",
@@ -1592,7 +1592,7 @@
     "higher": false,
     "v": 0.177,
     "rank": 29,
-    "nfl": 0.061
+    "nfl": 0.064
    },
    {
     "key": "rush",
@@ -1614,10 +1614,10 @@
     "cpoeRank": 40
    }
   ],
-  "fetched": "2026-12-20T04:43:38.094Z"
+  "fetched": "2026-12-20T17:30:34.946Z"
  },
  "tendencies": {
-  "charted": 0.995,
+  "charted": 0.986,
   "rows": [
    {
     "key": "passRate",
@@ -1698,7 +1698,7 @@
     "fmt": "num",
     "v": 7.962,
     "rank": 14,
-    "nfl": 7.901
+    "nfl": 7.923
    },
    {
     "key": "blitz",
@@ -1743,7 +1743,7 @@
     "fmt": "pct",
     "v": 0.064,
     "rank": 17,
-    "nfl": 0.065
+    "nfl": 0.066
    },
    {
     "key": "hitRate",
