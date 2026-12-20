@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T23:04:39.452Z",
- "checked": "2026-12-20T23:04:39.452Z",
+ "updated": "2026-12-20T23:14:59.480Z",
+ "checked": "2026-12-20T23:14:59.480Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -20,7 +20,7 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "Halftime",
+  "detail": "9:53 - 3rd",
   "postponed": false,
   "score": {
    "us": 20,
@@ -445,7 +445,7 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "Halftime",
+    "detail": "9:53 - 3rd",
     "postponed": false,
     "score": {
      "us": 20,
@@ -551,7 +551,7 @@
     "date": "2026-12-20T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "Halftime",
+    "detail": "9:53 - 3rd",
     "postponed": false,
     "away": {
      "id": "7",
@@ -983,18 +983,18 @@
     "ret": "2027-02-15"
    },
    {
-    "name": "Alex Singleton",
-    "pos": "LB",
-    "injury": "Ankle",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
     "name": "Mike McGlinchey",
     "pos": "OT",
     "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-25"
+   },
+   {
+    "name": "Alex Singleton",
+    "pos": "LB",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-12-20"
    }
   ],
   "opp": "Broncos"
@@ -1010,9 +1010,9 @@
   {
    "cat": "Rushing Yards",
    "name": "Mike Washington Jr.",
-   "value": "49",
+   "value": "52",
    "unit": "YDS",
-   "line": "6 CAR"
+   "line": "7 CAR"
   },
   {
    "cat": "Receiving Yards",
@@ -1024,7 +1024,7 @@
   {
    "cat": "Tackles",
    "name": "Maxx Crosby",
-   "value": "4",
+   "value": "5",
    "unit": "TOT",
    "line": "3 SOLO"
   }
@@ -1032,68 +1032,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T23:04:39.452Z",
+   "at": "2026-12-20T23:14:59.480Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T23:04:39.452Z"
+   "at": "2026-12-20T23:14:59.480Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"
