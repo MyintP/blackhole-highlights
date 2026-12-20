@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T23:46:25.961Z",
- "checked": "2026-12-20T23:46:25.961Z",
+ "updated": "2026-12-20T23:56:51.613Z",
+ "checked": "2026-12-20T23:56:51.613Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -20,10 +20,10 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "15:00 - 4th",
+  "detail": "10:31 - 4th",
   "postponed": false,
   "score": {
-   "us": 27,
+   "us": 30,
    "them": 24
   },
   "win": null,
@@ -445,10 +445,10 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "15:00 - 4th",
+    "detail": "10:31 - 4th",
     "postponed": false,
     "score": {
-     "us": 27,
+     "us": 30,
      "them": 24
     },
     "win": null,
@@ -551,7 +551,7 @@
     "date": "2026-12-20T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "15:00 - 4th",
+    "detail": "10:31 - 4th",
     "postponed": false,
     "away": {
      "id": "7",
@@ -562,7 +562,7 @@
     "home": {
      "id": "13",
      "abbr": "LV",
-     "score": 27,
+     "score": 30,
      "winner": false
     },
     "link": null
@@ -925,6 +925,13 @@
     "ret": "2026-12-27"
    },
    {
+    "name": "Maxx Crosby",
+    "pos": "DE",
+    "injury": "Shoulder",
+    "status": "Questionable",
+    "ret": "2026-12-20"
+   },
+   {
     "name": "Trey Zuhn III",
     "pos": "C",
     "injury": "Illness",
@@ -983,6 +990,13 @@
     "ret": "2027-02-15"
    },
    {
+    "name": "Alex Singleton",
+    "pos": "LB",
+    "injury": "Ankle",
+    "status": "Questionable",
+    "ret": "2026-12-25"
+   },
+   {
     "name": "Mike McGlinchey",
     "pos": "OT",
     "injury": "Ankle",
@@ -996,9 +1010,9 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "179",
+   "value": "212",
    "unit": "YDS",
-   "line": "11/15, 2 TD"
+   "line": "15/20, 2 TD"
   },
   {
    "cat": "Rushing Yards",
@@ -1010,9 +1024,9 @@
   {
    "cat": "Receiving Yards",
    "name": "Brock Bowers",
-   "value": "80",
+   "value": "98",
    "unit": "YDS",
-   "line": "5 REC"
+   "line": "7 REC"
   },
   {
    "cat": "Tackles",
@@ -1025,68 +1039,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T23:46:25.961Z",
+   "at": "2026-12-20T23:56:51.613Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T23:46:25.961Z"
+   "at": "2026-12-20T23:56:51.613Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"
