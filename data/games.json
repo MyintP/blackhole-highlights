@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:57:05.321Z",
+ "updated": "2026-12-21T00:38:28.331Z",
  "games": {
   "401872928": {
    "id": "401872928",
@@ -2013,6 +2013,152 @@
     "desc": "— Chargers coach Jim Harbaugh deflected questions about whether he should have made Shane Day the play-caller earlier in the season."
    },
    "attendance": 62411
+  },
+  "401873137": {
+   "id": "401873137",
+   "week": 15,
+   "date": "2026-12-20T21:25Z",
+   "home": true,
+   "opp": {
+    "id": "7",
+    "name": "Broncos",
+    "location": "Denver",
+    "abbr": "DEN",
+    "record": "11-3"
+   },
+   "score": {
+    "us": 30,
+    "them": 31
+   },
+   "win": false,
+   "tie": false,
+   "lines": {
+    "us": [
+     3,
+     17,
+     7,
+     3
+    ],
+    "them": [
+     3,
+     14,
+     7,
+     7
+    ]
+   },
+   "box": [
+    {
+     "key": "totalYards",
+     "us": "382",
+     "them": "398"
+    },
+    {
+     "key": "netPassingYards",
+     "us": "204",
+     "them": "326"
+    },
+    {
+     "key": "rushingYards",
+     "us": "178",
+     "them": "72"
+    },
+    {
+     "key": "firstDowns",
+     "us": "19",
+     "them": "24"
+    },
+    {
+     "key": "thirdDownEff",
+     "us": "6-15",
+     "them": "6-12"
+    },
+    {
+     "key": "turnovers",
+     "us": "1",
+     "them": "2"
+    },
+    {
+     "key": "totalPenaltiesYards",
+     "us": "5-38",
+     "them": "6-46"
+    },
+    {
+     "key": "possessionTime",
+     "us": "31:33",
+     "them": "28:27"
+    }
+   ],
+   "leaders": {
+    "us": [
+     {
+      "cat": "Passing Yards",
+      "name": "Fernando Mendoza",
+      "value": "224",
+      "unit": "YDS",
+      "line": "17/24, 2 TD, 1 INT"
+     },
+     {
+      "cat": "Rushing Yards",
+      "name": "Fernando Mendoza",
+      "value": "70",
+      "unit": "YDS",
+      "line": "4 CAR, 1 TD"
+     },
+     {
+      "cat": "Receiving Yards",
+      "name": "Brock Bowers",
+      "value": "110",
+      "unit": "YDS",
+      "line": "9 REC"
+     },
+     {
+      "cat": "Tackles",
+      "name": "Nakobe Dean",
+      "value": "9",
+      "unit": "TOT",
+      "line": "5 SOLO"
+     }
+    ],
+    "them": [
+     {
+      "cat": "Passing Yards",
+      "name": "Bo Nix",
+      "value": "326",
+      "unit": "YDS",
+      "line": "30/42, 3 TD, 2 INT"
+     },
+     {
+      "cat": "Rushing Yards",
+      "name": "Jonah Coleman",
+      "value": "48",
+      "unit": "YDS",
+      "line": "10 CAR, 1 TD"
+     },
+     {
+      "cat": "Receiving Yards",
+      "name": "Pat Bryant",
+      "value": "84",
+      "unit": "YDS",
+      "line": "7 REC, 1 TD"
+     },
+     {
+      "cat": "Sacks",
+      "name": "Dondrea Tillman",
+      "value": "2",
+      "unit": "SACKS",
+      "line": "2"
+     },
+     {
+      "cat": "Tackles",
+      "name": "Justin Strnad",
+      "value": "7",
+      "unit": "TOT",
+      "line": "3 SOLO"
+     }
+    ]
+   },
+   "recap": null,
+   "attendance": 62553
   }
  }
 }
