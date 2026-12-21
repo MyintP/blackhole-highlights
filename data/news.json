@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-21T00:17:41.915Z",
+ "updated": "2026-12-21T05:14:40.093Z",
  "items": [
+  {
+   "id": "1u7mrft",
+   "title": "Game Recap: Raiders fight to the finish, fall short in home rematch with Broncos",
+   "link": "https://www.raiders.com/news/game-recap-raiders-fight-to-the-finish-fall-short-in-home-rematch-with-broncos",
+   "src": "Raiders.com",
+   "date": "2026-12-21T04:30:00.000Z",
+   "kind": "Official",
+   "cat": "Games",
+   "desc": "Las Vegas lets a victory slip out of their hands late, still trying to find ways to string together a complete four quarter showing.",
+   "author": null
+  },
+  {
+   "id": "1yan5f9",
+   "title": "Vegas Sports Sunday: Broncos edge Raiders",
+   "link": "https://www.reviewjournal.com/sports/raiders/vegas-sports-sunday-broncos-edge-raiders-3929530/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-21T04:26:40.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "In this episode of Vegas Sports Sunday, the Review-Journal’s Dominic Lavoie and Heidi Fang recap the Raiders’ 31-30 loss to the Denver Broncos and more.",
+   "author": "Las Vegas Review-Journal"
+  },
+  {
+   "id": "17zob6y",
+   "title": "Raiders star finishes game vs. Broncos despite shoulder injury, status uncertain",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-star-finishes-game-vs-broncos-despite-shoulder-injury-status-uncertain-3929518/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-21T04:09:12.000Z",
+   "kind": "Reporting",
+   "cat": "Injuries",
+   "desc": "Raiders star Maxx Crosby returned to Sunday’s game despite a shoulder injury to try to help secure a victory, but his presence was not enough to hold off the Denver Broncos.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "j4tyxr",
+   "title": "‘Hard not to fangirl’: Raiders rave about Fernando Mendoza’s ‘miracle’ TD run",
+   "link": "https://www.reviewjournal.com/sports/raiders/hard-not-to-fangirl-raiders-rave-about-fernando-mendozas-miracle-td-run-3929508/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-21T03:32:39.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "Raiders rookie quarterback Fernando Mendoza produced an unforgettable highlight in Sunday’s loss to the Denver Broncos at Allegiant Stadium.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "182oldu",
+   "title": "RJ reporter Adam Hill’s favorite articles of 2026",
+   "link": "https://www.reviewjournal.com/sports/sports-columns/adam-hill/rj-reporter-adam-hills-favorite-articles-of-2026-3929505/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-21T03:19:56.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "Review-Journal reporter/columnist Adam Hill spent the year writing about everything from Fernando Mendoza to “Grand Theft Auto VI.” Here are five of his favorite stories from 2026.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "d29tic",
+   "title": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873137",
+   "src": "ESPN",
+   "date": "2026-12-21T03:07:32.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "— Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession.",
+   "author": null
+  },
+  {
+   "id": "kalwmf",
+   "title": "Raiders doomed by flat 4th quarter as Broncos muster more one-score magic",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-doomed-by-flat-4th-quarter-as-broncos-muster-more-one-score-magic-3929498/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-21T03:03:27.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "The Raiders wasted a bounce-back showing by rookie quarterback Fernando Mendoza and two interceptions by rookie cornerback Jermod McCoy against the Denver Broncos.",
+   "author": "Sam Gordon"
+  },
+  {
+   "id": "1ecd0cc",
+   "title": "Raiders vs. Titans odds: Opening lines for Week 16 matchup",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-odds/149433/raiders-vs-titans-odds-week-16-opening-lines-point-spread-total",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-21T03:00:00.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "The Las Vegas Raiders had a heartbreaking loss to the Denver Broncos on Sunday. The 31-30 loss makes their playoff hopes almost nonexistent. Next week, they will try to bounce back against the Tennessee Titans. The Titans are finding their groove on offense, a",
+   "author": "David Fucillo"
+  },
+  {
+   "id": "vwdnju",
+   "title": "Klint Kubiak’s Punt Decision on Fourth-and-2 Under Scrutiny after Raiders’ Loss to Broncos",
+   "link": "https://www.raidersbeat.com/klint-kubiaks-punt-decision-on-fourth-and-2-under-scrutiny-after-raiders-loss-to-broncos/",
+   "src": "RaidersBeat",
+   "date": "2026-12-21T02:51:26.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "Klint Kubiak’s decision to punt on fourth-and-2 has become a major talking point after... The post Klint Kubiak’s Punt Decision on Fourth-and-2 Under Scrutiny after Raiders’ Loss to Broncos appeared first on Raiders Beat .",
+   "author": "Warren Mitchell"
+  },
+  {
+   "id": "n0otnq",
+   "title": "AFC playoff picture: Raiders still clinging to Wild Card hopes",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/149536/afc-playoff-picture-raiders-wild-card-standings-week-15",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-21T02:41:00.000Z",
+   "kind": "Opinion",
+   "cat": "Team",
+   "desc": "When it comes to the AFC Playoff picture, the Las Vegas Raiders didn’t do themselves any favors by losing to the Denver Broncos in Week 15. However, the Raiders have had other games go their way so far, with the Cleveland Browns losing to the New York Giants a",
+   "author": "Matt Holder"
+  },
+  {
+   "id": "1ecq1fb",
+   "title": "Raiders-Broncos: 19 Things we learned",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147843/raiders-broncos-week-15-recap",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-21T01:53:39.000Z",
+   "kind": "Opinion",
+   "cat": "Team",
+   "desc": "This is a journey, and as such, there’s have highs and lows. Sunday displayed both. A week after they were embarrassed and played poorly against the hapless Los Angeles Chargers, the Las Vegas Raiders, and their key young players, gave the AFC West-leading Den",
+   "author": "Bill Williamson"
+  },
+  {
+   "id": "12okw2s",
+   "title": "Raiders grades: Strong effort by Mendoza, offense not enough in dramatic loss to Denver",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-grades-strong-effort-by-mendoza-offense-not-enough-in-dramatic-loss-to-denver-3929462/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-21T00:59:42.000Z",
+   "kind": "Reporting",
+   "cat": "Games",
+   "desc": "Here’s how the Las Vegas Raiders graded out in a loss to the Denver Broncos at Allegiant Stadium in Week 15.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "1qngsm1",
+   "title": "Inspired Raiders can’t finish off Broncos, fall short in upset bid — PHOTOS",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-play-inspired-football-but-fall-short-to-broncos-in-upset-bid-3929427/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-21T00:40:47.000Z",
+   "kind": "Reporting",
+   "cat": "Games",
+   "desc": "The Raiders held a fourth-quarter lead against the Denver Broncos, but Bo Nix led a game-winning drive and Fernando Mendoza threw an interception in a loss on Sunday.",
+   "author": "Sam Gordon"
+  },
   {
    "id": "ma969f",
    "title": "‘Mendoza Miracle’ TD gives Raiders 2nd-half lead over Broncos — WATCH",
@@ -6615,167 +6758,6 @@
    "cat": "Injuries",
    "desc": "Raiders star tight end Brock Bowers was in and out of the locker room and medical tent with an ankle injury suffered against the Seattle Seahawks.",
    "author": "Adam Hill"
-  },
-  {
-   "id": "1oq3il",
-   "title": "Fernando Mendoza rushing TD got Raiders off to early lead in first start",
-   "link": "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-rushing-td-got-raiders-off-to-early-lead-in-first-start-3914655/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-15T21:30:38.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "The No. 1 pick took advantage of an early turnover and ran for a touchdown to put the Raiders ahad of the Seahawks at Allegiant Stadium",
-   "author": "Adam Hill"
-  },
-  {
-   "id": "mc55zb",
-   "title": "Live Game Updates: Raiders vs. Seahawks | Week 10",
-   "link": "https://www.raiders.com/news/live-game-updates-raiders-vs-seahawks-week-10",
-   "src": "Raiders.com",
-   "date": "2026-11-15T21:02:20.000Z",
-   "kind": "Official",
-   "cat": "Games",
-   "desc": "Follow along for live updates during game.",
-   "author": null,
-   "also": [
-    {
-     "id": "1duqrk4",
-     "title": "Las Vegas Raiders-Seattle Seahawks live updates",
-     "link": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/146271/las-vegas-raiders-seattle-seahawks-live-updates-week-10",
-     "src": "Silver & Black Pride",
-     "date": "2026-11-15T21:19:20.000Z",
-     "kind": "Opinion"
-    },
-    {
-     "id": "pweikc",
-     "title": "Las Vegas Raiders-Seattle Seahawks live updates",
-     "link": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/145037/las-vegas-raiders-seattle-seahawks-live-updates",
-     "src": "Silver & Black Pride",
-     "date": "2026-11-15T17:33:00.000Z",
-     "kind": "Opinion"
-    }
-   ]
-  },
-  {
-   "id": "m63ip2",
-   "title": "Las Vegas Raiders discussion: Week 10 live chat during Seahawks game",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/137241/raiders-seahawks-week-10-life-discussion",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-15T20:25:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "The Las Vegas Raiders host the Seattle Seahawks at 105 p.m. PT. Discuss it all here.",
-   "author": "Bill Williamson"
-  },
-  {
-   "id": "ox1bzq",
-   "title": "Potential Raiders emergency QB candidates on the roster for Sunday",
-   "link": "https://www.reviewjournal.com/sports/raiders/potential-raiders-emergency-qb-candidates-on-the-roster-for-sunday-3914629/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-15T19:56:20.000Z",
-   "kind": "Reporting",
-   "cat": "Roster",
-   "desc": "The Las Vegas Raiders are still exploring options for a third quarterback after trading away Kirk Cousins this week, though coach Klint Kubiak hopes they don’t have to explore “Plan C.”",
-   "author": "Adam Hill"
-  },
-  {
-   "id": "kxmf42",
-   "title": "Las Vegas Raiders Week 10 Inactives vs. Seattle Seahawks",
-   "link": "https://www.raiders.com/news/las-vegas-raiders-week-10-inactives-vs-seattle-seahawks",
-   "src": "Raiders.com",
-   "date": "2026-11-15T19:35:00.000Z",
-   "kind": "Official",
-   "cat": "Games",
-   "desc": "Before the Raiders take the field for Week 10, view the inactive players for today's game.",
-   "author": null
-  },
-  {
-   "id": "8ja6hz",
-   "title": "Keys to the Game: Raiders need to play smart, sharp to knock off Seahawks",
-   "link": "https://www.raiders.com/news/keys-to-the-game-raiders-need-to-play-smart-sharp-to-knock-off-seahawks",
-   "src": "Raiders.com",
-   "date": "2026-11-15T19:20:39.000Z",
-   "kind": "Official",
-   "cat": "Games",
-   "desc": "NFL Media’s Bucky Brooks breaks down the Raiders’ game against the Seattle Seahawks.",
-   "author": null
-  },
-  {
-   "id": "4twwez",
-   "title": "What channel is Raiders vs. Seahawks? TV channel, streaming, kickoff time for Week 10 game",
-   "link": "https://www.reviewjournal.com/sports/raiders/what-channel-is-raiders-vs-seahawks-tv-channel-streaming-kickoff-time-for-week-10-game-3914618/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-15T18:00:14.000Z",
-   "kind": "Reporting",
-   "cat": "Games",
-   "desc": "The game will be the first NFL start for Raiders rookie quarterback Fernando Mendoza, who took over after Kirk Cousins was traded to the Minnesota Vikings on Tuesday.",
-   "author": "Las Vegas Review-Journal"
-  },
-  {
-   "id": "mrsijh",
-   "title": "LIVE UPDATES: Fernando Mendoza makes 1st start for Raiders vs. Seahawks",
-   "link": "https://www.reviewjournal.com/sports/raiders/live-updates-fernando-mendoza-makes-1st-start-for-raiders-vs-seahawks-3914598/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-15T17:00:10.000Z",
-   "kind": "Reporting",
-   "cat": "Games",
-   "desc": "Rookie Fernando Mendoza makes his first NFL start when the Las Vegas Raiders host the Seattle Seahawks on Sunday at Allegiant Stadium. Check back for updates.",
-   "author": "David Schoen"
-  },
-  {
-   "id": "1h4fni3",
-   "title": "Raiders vs. Seahawks: How to watch, TV schedule, streaming and more",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/137918/raiders-vs-seahawks-how-watch-tv-schedule",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-15T15:37:47.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "The Las Vegas Raiders will be playing their 10th game of the season, their fifth at home, as they host the Seattle Seahawks on Sunday. Here are all the details you need to know how to follow the game before, during and after the action. Game info: Records: The",
-   "author": "Bill Williamson"
-  },
-  {
-   "id": "1dosje1",
-   "title": "Raiders news: Raiders elevate Carter Runyon from the practice squad",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/146239/raiders-news-raiders-elevate-carter-runyon-from-the-practice-squad",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-15T15:00:00.000Z",
-   "kind": "Opinion",
-   "cat": "Roster",
-   "desc": "The Las Vegas Raiders are about to have the debut of their franchise quarterback on Sunday. Fernando Mendoza will make his first career start for the Silver and Black, and it is an exciting time for Raider Nation. To help the young quarterback, the Raiders are",
-   "author": "Marcus Johnson"
-  },
-  {
-   "id": "khx4pf",
-   "title": "Raiders vs. Seahawks preview: How they match up as Fernando Mendoza starts",
-   "link": "https://www.reviewjournal.com/sports/raiders/raiders-vs-seahawks-preview-how-they-match-up-as-fernando-mendoza-starts-3914576/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-15T14:00:28.000Z",
-   "kind": "Reporting",
-   "cat": "Games",
-   "desc": "The Fernando Mendoza era officially begins as the No. 1 pick will start for the Raiders against the defending champion Seattle Seahawks at Allegiant Stadium on Sunday.",
-   "author": "Adam Hill"
-  },
-  {
-   "id": "1wri5oj",
-   "title": "Sources: Raiders planned to start Fernando Mendoza soon even if no Cousins trade",
-   "link": "https://www.espn.com/nfl/story/_/id/50485164/sources-raiders-had-fernando-mendoza-plan-even-no-cousins-trade",
-   "src": "ESPN",
-   "date": "2026-11-15T12:18:34.000Z",
-   "kind": "Reporting",
-   "cat": "Roster",
-   "desc": "The Raiders had a plan to start Fernando Mendoza in Week 12 against the Browns even if they had not traded Kirk Cousins, sources told NFL Network.",
-   "author": null
-  },
-  {
-   "id": "1jnwe83",
-   "title": "Raiders Fan Asks 64k at Allegiant Stadium to Honor Fernando Mendoza’s Mother by Staying Seated",
-   "link": "https://www.raidersbeat.com/raiders-fan-asks-64k-at-allegiant-stadium-to-honor-fernando-mendozas-mother-by-staying-seated/",
-   "src": "RaidersBeat",
-   "date": "2026-11-15T04:46:19.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "Fernando Mendoza will get his first NFL start on Sunday and in attendance at... The post Raiders Fan Asks 64k at Allegiant Stadium to Honor Fernando Mendoza’s Mother by Staying Seated appeared first on Raiders Beat .",
-   "author": "Warren Mitchell"
   }
  ]
 }

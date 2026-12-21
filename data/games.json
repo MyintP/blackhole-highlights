@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:38:28.331Z",
+ "updated": "2026-12-21T05:14:40.093Z",
  "games": {
   "401872928": {
    "id": "401872928",
@@ -2157,7 +2157,11 @@
      }
     ]
    },
-   "recap": null,
+   "recap": {
+    "title": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
+    "link": "https://www.espn.com/nfl/recap?gameId=401873137",
+    "desc": "— Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession."
+   },
    "attendance": 62553
   }
  }
