@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T23:56:51.613Z",
- "checked": "2026-12-20T23:56:51.613Z",
+ "updated": "2026-12-21T00:07:17.439Z",
+ "checked": "2026-12-21T00:07:17.439Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -20,7 +20,7 @@
   "tv": "CBS",
   "state": "in",
   "final": false,
-  "detail": "10:31 - 4th",
+  "detail": "6:46 - 4th",
   "postponed": false,
   "score": {
    "us": 30,
@@ -445,7 +445,7 @@
     "tv": "CBS",
     "state": "in",
     "final": false,
-    "detail": "10:31 - 4th",
+    "detail": "6:46 - 4th",
     "postponed": false,
     "score": {
      "us": 30,
@@ -551,7 +551,7 @@
     "date": "2026-12-20T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "10:31 - 4th",
+    "detail": "6:46 - 4th",
     "postponed": false,
     "away": {
      "id": "7",
@@ -1017,9 +1017,9 @@
   {
    "cat": "Rushing Yards",
    "name": "Fernando Mendoza",
-   "value": "67",
+   "value": "70",
    "unit": "YDS",
-   "line": "3 CAR, 1 TD"
+   "line": "4 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
@@ -1039,68 +1039,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-20T23:56:51.613Z",
+   "at": "2026-12-21T00:07:17.439Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-20T23:56:51.613Z"
+   "at": "2026-12-21T00:07:17.439Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"
