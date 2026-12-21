@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:14:40.093Z",
+ "updated": "2026-12-21T14:54:07.351Z",
  "season": 2026,
  "team": [
   {
@@ -1528,7 +1528,7 @@
  "advanced": {
   "throughWeek": 15,
   "teams": 32,
-  "qualifiedQbs": 40,
+  "qualifiedQbs": 44,
   "minDropbacks": 100,
   "metrics": [
    {
@@ -1536,54 +1536,54 @@
     "label": "EPA per play",
     "side": "off",
     "higher": true,
-    "v": -0.006,
-    "rank": 20,
-    "nfl": 0.021
+    "v": 0.001,
+    "rank": 19,
+    "nfl": 0.02
    },
    {
     "key": "sr",
     "label": "Success rate",
     "side": "off",
     "higher": true,
-    "v": 0.42,
+    "v": 0.421,
     "rank": 26,
-    "nfl": 0.447
+    "nfl": 0.446
    },
    {
     "key": "pass",
     "label": "EPA per dropback",
     "side": "off",
     "higher": true,
-    "v": 0.073,
+    "v": 0.078,
     "rank": 16,
-    "nfl": 0.064
+    "nfl": 0.062
    },
    {
     "key": "rush",
     "label": "EPA per rush",
     "side": "off",
     "higher": true,
-    "v": -0.145,
-    "rank": 32,
-    "nfl": -0.045
+    "v": -0.132,
+    "rank": 30,
+    "nfl": -0.044
    },
    {
     "key": "epa",
     "label": "EPA per play allowed",
     "side": "def",
     "higher": false,
-    "v": 0.094,
+    "v": 0.097,
     "rank": 29,
-    "nfl": 0.021
+    "nfl": 0.02
    },
    {
     "key": "sr",
     "label": "Success rate allowed",
     "side": "def",
     "higher": false,
-    "v": 0.499,
-    "rank": 32,
-    "nfl": 0.447
+    "v": 0.502,
+    "rank": 31,
+    "nfl": 0.446
    },
    {
     "key": "pass",
@@ -1591,51 +1591,51 @@
     "side": "def",
     "higher": false,
     "v": 0.177,
-    "rank": 29,
-    "nfl": 0.064
+    "rank": 28,
+    "nfl": 0.062
    },
    {
     "key": "rush",
     "label": "EPA per rush allowed",
     "side": "def",
     "higher": false,
-    "v": -0.023,
-    "rank": 23,
-    "nfl": -0.045
+    "v": -0.018,
+    "rank": 25,
+    "nfl": -0.044
    }
   ],
   "passers": [
    {
     "name": "F.Mendoza",
-    "dropbacks": 144,
-    "epa": -0.075,
-    "epaRank": 30,
-    "cpoe": -9.6,
-    "cpoeRank": 40
+    "dropbacks": 173,
+    "epa": -0.056,
+    "epaRank": 32,
+    "cpoe": -7.3,
+    "cpoeRank": 43
    }
   ],
-  "fetched": "2026-12-20T17:30:34.946Z"
+  "fetched": "2026-12-21T14:54:07.351Z"
  },
  "tendencies": {
-  "charted": 0.986,
+  "charted": 0.938,
   "rows": [
    {
     "key": "passRate",
     "label": "Pass rate",
     "side": "off",
     "fmt": "pct",
-    "v": 0.638,
-    "rank": 7,
-    "nfl": 0.609
+    "v": 0.631,
+    "rank": 9,
+    "nfl": 0.607
    },
    {
     "key": "earlyPass",
     "label": "Early-down pass rate",
     "side": "off",
     "fmt": "pct",
-    "v": 0.587,
-    "rank": 6,
-    "nfl": 0.554
+    "v": 0.578,
+    "rank": 8,
+    "nfl": 0.553
    },
    {
     "key": "shotgun",
@@ -1662,7 +1662,7 @@
     "fmt": "pct",
     "v": 0.235,
     "rank": 12,
-    "nfl": 0.227
+    "nfl": 0.226
    },
    {
     "key": "screen",
@@ -1671,7 +1671,7 @@
     "fmt": "pct",
     "v": 0.087,
     "rank": 16,
-    "nfl": 0.085
+    "nfl": 0.084
    },
    {
     "key": "rpo",
@@ -1687,18 +1687,18 @@
     "label": "No huddle",
     "side": "off",
     "fmt": "pct",
-    "v": 0.083,
-    "rank": 9,
-    "nfl": 0.071
+    "v": 0.078,
+    "rank": 12,
+    "nfl": 0.072
    },
    {
     "key": "adot",
     "label": "Average depth of target (yds)",
     "side": "off",
     "fmt": "num",
-    "v": 7.962,
+    "v": 7.805,
     "rank": 14,
-    "nfl": 7.923
+    "nfl": 7.892
    },
    {
     "key": "blitz",
@@ -1725,7 +1725,7 @@
     "fmt": "pct",
     "v": 0.049,
     "rank": 22,
-    "nfl": 0.079
+    "nfl": 0.078
    },
    {
     "key": "box",
@@ -1734,24 +1734,24 @@
     "fmt": "num",
     "v": 6.271,
     "rank": 23,
-    "nfl": 6.363
+    "nfl": 6.362
    },
    {
     "key": "sackRate",
     "label": "Sack rate",
     "side": "def",
     "fmt": "pct",
-    "v": 0.064,
-    "rank": 17,
-    "nfl": 0.066
+    "v": 0.059,
+    "rank": 20,
+    "nfl": 0.065
    },
    {
     "key": "hitRate",
     "label": "QB hit rate",
     "side": "def",
     "fmt": "pct",
-    "v": 0.143,
-    "rank": 19,
+    "v": 0.135,
+    "rank": 24,
     "nfl": 0.152
    }
   ]
