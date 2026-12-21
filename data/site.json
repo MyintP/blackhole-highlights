@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T00:17:41.915Z",
- "checked": "2026-12-21T00:17:41.915Z",
+ "updated": "2026-12-21T00:28:04.634Z",
+ "checked": "2026-12-21T00:28:04.634Z",
  "season": 2026,
  "record": "5-8",
  "divisionPlace": "3rd in AFC West",
@@ -18,13 +18,13 @@
    "record": "10-3"
   },
   "tv": "CBS",
-  "state": "in",
+  "state": "post",
   "final": false,
-  "detail": "1:56 - 4th",
+  "detail": null,
   "postponed": false,
   "score": {
    "us": 30,
-   "them": 24
+   "them": 31
   },
   "win": null,
   "tie": false,
@@ -265,7 +265,7 @@
      "name": "Rams",
      "location": "Los Angeles",
      "abbr": "LAR",
-     "record": "7-6"
+     "record": "8-6"
     },
     "tv": "Fox",
     "state": "post",
@@ -443,13 +443,13 @@
      "record": "10-3"
     },
     "tv": "CBS",
-    "state": "in",
+    "state": "post",
     "final": false,
-    "detail": "1:56 - 4th",
+    "detail": null,
     "postponed": false,
     "score": {
      "us": 30,
-     "them": 24
+     "them": 31
     },
     "win": null,
     "tie": false
@@ -549,15 +549,15 @@
    {
     "id": "401873137",
     "date": "2026-12-20T21:25Z",
-    "state": "in",
-    "final": false,
-    "detail": "1:56 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "7",
      "abbr": "DEN",
-     "score": 24,
-     "winner": false
+     "score": 31,
+     "winner": true
     },
     "home": {
      "id": "13",
@@ -565,7 +565,7 @@
      "score": 30,
      "winner": false
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873137/broncos-raiders"
    },
    {
     "id": "401873139",
@@ -932,13 +932,6 @@
     "ret": "2026-12-20"
    },
    {
-    "name": "Maxx Crosby",
-    "pos": "DE",
-    "injury": "Shoulder",
-    "status": "Questionable",
-    "ret": "2026-12-20"
-   },
-   {
     "name": "Trey Zuhn III",
     "pos": "C",
     "injury": "Illness",
@@ -1017,9 +1010,9 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "217",
+   "value": "224",
    "unit": "YDS",
-   "line": "16/21, 2 TD"
+   "line": "17/24, 2 TD, 1 INT"
   },
   {
    "cat": "Rushing Yards",
@@ -1031,83 +1024,83 @@
   {
    "cat": "Receiving Yards",
    "name": "Brock Bowers",
-   "value": "103",
+   "value": "110",
    "unit": "YDS",
-   "line": "8 REC"
+   "line": "9 REC"
   },
   {
    "cat": "Tackles",
-   "name": "Quay Walker",
-   "value": "7",
+   "name": "Nakobe Dean",
+   "value": "9",
    "unit": "TOT",
-   "line": "4 SOLO"
+   "line": "5 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-21T00:17:41.915Z",
+   "at": "2026-12-21T00:28:04.634Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-21T00:17:41.915Z"
+   "at": "2026-12-21T00:28:04.634Z"
   }
  },
  "nflverseTried": "2026-12-20T17:30:34.946Z"
