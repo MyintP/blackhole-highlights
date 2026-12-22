@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:54:07.351Z",
+ "updated": "2026-12-22T03:47:35.916Z",
  "season": 2026,
  "team": [
   {
@@ -739,20 +739,6 @@
    "exp": 9,
    "college": "Indiana",
    "link": "https://www.espn.com/nfl/player/_/id/4045305/ian-thomas"
-  },
-  {
-   "id": "4374187",
-   "name": "Deven Thompkins",
-   "jersey": "83",
-   "pos": "WR",
-   "posName": "Wide Receiver",
-   "group": "Offense",
-   "age": 26,
-   "ht": "5' 8\"",
-   "wt": "155 lbs",
-   "exp": 5,
-   "college": "Utah State",
-   "link": "https://www.espn.com/nfl/player/_/id/4374187/deven-thompkins"
   },
   {
    "id": "4432775",
@@ -1497,6 +1483,20 @@
    "link": "https://www.espn.com/nfl/player/_/id/5153665/cian-slone"
   },
   {
+   "id": "4374187",
+   "name": "Deven Thompkins",
+   "jersey": "83",
+   "pos": "WR",
+   "posName": "Wide Receiver",
+   "group": "Practice squad",
+   "age": 26,
+   "ht": "5' 8\"",
+   "wt": "155 lbs",
+   "exp": 5,
+   "college": "Utah State",
+   "link": "https://www.espn.com/nfl/player/_/id/4374187/deven-thompkins"
+  },
+  {
    "id": "4428932",
    "name": "A.J. Woods",
    "jersey": null,
@@ -1614,10 +1614,10 @@
     "cpoeRank": 43
    }
   ],
-  "fetched": "2026-12-21T14:54:07.351Z"
+  "fetched": "2026-12-22T03:47:35.916Z"
  },
  "tendencies": {
-  "charted": 0.938,
+  "charted": 0.947,
   "rows": [
    {
     "key": "passRate",
@@ -1644,7 +1644,7 @@
     "fmt": "pct",
     "v": 0.595,
     "rank": 23,
-    "nfl": 0.628
+    "nfl": 0.622
    },
    {
     "key": "motion",
@@ -1652,8 +1652,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.574,
-    "rank": 15,
-    "nfl": 0.585
+    "rank": 14,
+    "nfl": 0.58
    },
    {
     "key": "playAction",
@@ -1661,8 +1661,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.235,
-    "rank": 12,
-    "nfl": 0.226
+    "rank": 11,
+    "nfl": 0.224
    },
    {
     "key": "screen",
@@ -1670,7 +1670,7 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.087,
-    "rank": 16,
+    "rank": 15,
     "nfl": 0.084
    },
    {
@@ -1680,7 +1680,7 @@
     "fmt": "pct",
     "v": 0.031,
     "rank": 23,
-    "nfl": 0.055
+    "nfl": 0.054
    },
    {
     "key": "noHuddle",
@@ -1707,7 +1707,7 @@
     "fmt": "pct",
     "v": 0.298,
     "rank": 16,
-    "nfl": 0.312
+    "nfl": 0.309
    },
    {
     "key": "rushers",

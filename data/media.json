@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-21T22:29:21.563Z",
+ "updated": "2026-12-22T03:47:35.916Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Young Raiders ball out, but the Silver and Black fall in crunch time against Denver",
+   "link": "https://www.raiders.com/audio/recap-raiders-broncos-nfl-week-15-2026-season",
+   "date": "2026-12-22T00:00:00.000Z",
+   "desc": "Kirk Morrison and Q Myers recap the Raiders' Week 15 matchup against the Denver Broncos on Raiders Roundtable.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Klint Kubiak Presser - 12.21.26",
    "link": "https://www.raiders.com/audio/klint-kubiak-recap-presser-nfl-week-15-2026-season",
@@ -78,13 +85,6 @@
    "date": "2026-12-15T01:15:00.000Z",
    "desc": "Jason Horowitz and Kirk Morrison recap the Raiders' Week 14 matchup against the Los Angeles Chargers on Raiders Roundtable.",
    "src": "Raiders.com"
-  },
-  {
-   "title": "Klint Kubiak Presser - 12.14.26",
-   "link": "https://www.raiders.com/audio/klint-kubiak-recap-presser-nfl-week-14-chargers-2026-season",
-   "date": "2026-12-14T22:34:00.000Z",
-   "desc": "Head Coach Klint Kubiak addresses the media to recap the Raiders' Week 14 matchup against the Los Angeles Chargers.",
-   "src": "Raiders.com"
   }
  ],
  "espn": [
@@ -100,13 +100,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50843393/game-highlights",
    "date": "2026-12-21T00:35:43Z",
    "desc": "Denver Broncos vs. Las Vegas Raiders: Game Highlights",
-   "src": "ESPN"
-  },
-  {
-   "title": "Jack Bech listed as questionable vs. Broncos",
-   "link": "https://www.espn.com/video/clip/_/id/50822716/jack-bech-listed-questionable-vs-broncos",
-   "date": "2026-12-19T03:47:40Z",
-   "desc": "Darren McFadden reports on the Raiders' options for wide receivers after listing Jack Bech as questionable.",
    "src": "ESPN"
   }
  ]
