@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:19:14.841Z",
+ "updated": "2026-12-22T19:07:56.375Z",
  "season": 2026,
  "team": [
   {
@@ -1609,15 +1609,15 @@
     "name": "F.Mendoza",
     "dropbacks": 173,
     "epa": -0.056,
-    "epaRank": 32,
+    "epaRank": 33,
     "cpoe": -7.3,
     "cpoeRank": 43
    }
   ],
-  "fetched": "2026-12-22T03:47:35.916Z"
+  "fetched": "2026-12-22T19:07:56.375Z"
  },
  "tendencies": {
-  "charted": 0.947,
+  "charted": 0.995,
   "rows": [
    {
     "key": "passRate",
@@ -1635,34 +1635,34 @@
     "fmt": "pct",
     "v": 0.578,
     "rank": 8,
-    "nfl": 0.553
+    "nfl": 0.552
    },
    {
     "key": "shotgun",
     "label": "Shotgun or pistol",
     "side": "off",
     "fmt": "pct",
-    "v": 0.595,
+    "v": 0.588,
     "rank": 23,
-    "nfl": 0.622
+    "nfl": 0.628
    },
    {
     "key": "motion",
     "label": "Motion at the snap",
     "side": "off",
     "fmt": "pct",
-    "v": 0.574,
-    "rank": 14,
-    "nfl": 0.58
+    "v": 0.583,
+    "rank": 15,
+    "nfl": 0.584
    },
    {
     "key": "playAction",
     "label": "Play action (of dropbacks)",
     "side": "off",
     "fmt": "pct",
-    "v": 0.235,
+    "v": 0.249,
     "rank": 11,
-    "nfl": 0.224
+    "nfl": 0.227
    },
    {
     "key": "screen",
@@ -1670,7 +1670,7 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.087,
-    "rank": 15,
+    "rank": 18,
     "nfl": 0.084
    },
    {
@@ -1678,9 +1678,9 @@
     "label": "RPOs",
     "side": "off",
     "fmt": "pct",
-    "v": 0.031,
+    "v": 0.032,
     "rank": 23,
-    "nfl": 0.054
+    "nfl": 0.055
    },
    {
     "key": "noHuddle",
@@ -1698,33 +1698,33 @@
     "fmt": "num",
     "v": 7.805,
     "rank": 14,
-    "nfl": 7.892
+    "nfl": 7.878
    },
    {
     "key": "blitz",
     "label": "Blitz rate (of dropbacks)",
     "side": "def",
     "fmt": "pct",
-    "v": 0.298,
-    "rank": 16,
-    "nfl": 0.309
+    "v": 0.311,
+    "rank": 15,
+    "nfl": 0.312
    },
    {
     "key": "rushers",
     "label": "Pass rushers per dropback",
     "side": "def",
     "fmt": "num",
-    "v": 4.355,
+    "v": 4.367,
     "rank": 20,
-    "nfl": 4.393
+    "nfl": 4.392
    },
    {
     "key": "box8",
     "label": "8+ in the box (of runs)",
     "side": "def",
     "fmt": "pct",
-    "v": 0.049,
-    "rank": 22,
+    "v": 0.046,
+    "rank": 23,
     "nfl": 0.078
    },
    {
@@ -1732,9 +1732,9 @@
     "label": "Defenders in the box",
     "side": "def",
     "fmt": "num",
-    "v": 6.271,
-    "rank": 23,
-    "nfl": 6.362
+    "v": 6.273,
+    "rank": 24,
+    "nfl": 6.357
    },
    {
     "key": "sackRate",
@@ -1742,8 +1742,8 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.059,
-    "rank": 20,
-    "nfl": 0.065
+    "rank": 21,
+    "nfl": 0.066
    },
    {
     "key": "hitRate",
@@ -1751,7 +1751,7 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.135,
-    "rank": 24,
+    "rank": 25,
     "nfl": 0.152
    }
   ]
