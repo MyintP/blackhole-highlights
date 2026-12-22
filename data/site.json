@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T04:19:10.696Z",
- "checked": "2026-12-22T04:19:10.696Z",
+ "updated": "2026-12-22T04:29:55.978Z",
+ "checked": "2026-12-22T04:29:55.978Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -180,7 +180,7 @@
      "name": "Chiefs",
      "location": "Kansas City",
      "abbr": "KC",
-     "record": "9-4"
+     "record": "9-5"
     },
     "tv": "CBS",
     "state": "post",
@@ -205,7 +205,7 @@
      "name": "Patriots",
      "location": "New England",
      "abbr": "NE",
-     "record": "7-6"
+     "record": "8-6"
     },
     "tv": "CBS",
     "state": "post",
@@ -499,7 +499,7 @@
      "name": "Chiefs",
      "location": "Kansas City",
      "abbr": "KC",
-     "record": "9-4"
+     "record": "9-5"
     },
     "tv": null,
     "state": "pre",
@@ -560,15 +560,15 @@
    {
     "id": "401873139",
     "date": "2026-12-22T01:15Z",
-    "state": "in",
-    "final": false,
-    "detail": "0:08 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "17",
      "abbr": "NE",
      "score": 23,
-     "winner": false
+     "winner": true
     },
     "home": {
      "id": "12",
@@ -576,7 +576,7 @@
      "score": 20,
      "winner": false
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs"
    }
   ],
   "byes": []
@@ -597,10 +597,10 @@
     "id": "12",
     "name": "Kansas City",
     "w": 9,
-    "l": 4,
+    "l": 5,
     "t": 0,
-    "pct": ".692",
-    "diff": "+102",
+    "pct": ".643",
+    "diff": "+99",
     "us": false
    },
    {
@@ -673,11 +673,11 @@
     "id": "12",
     "name": "Kansas City",
     "w": 9,
-    "l": 4,
+    "l": 5,
     "t": 0,
-    "pct": ".692",
+    "pct": ".643",
     "seed": 5,
-    "diff": "+102",
+    "diff": "+99",
     "us": false
    },
    {
@@ -692,25 +692,25 @@
     "us": false
    },
    {
+    "id": "17",
+    "name": "New England",
+    "w": 8,
+    "l": 6,
+    "t": 0,
+    "pct": ".571",
+    "seed": 7,
+    "diff": "+8",
+    "us": false
+   },
+   {
     "id": "5",
     "name": "Cleveland",
     "w": 8,
     "l": 6,
     "t": 0,
     "pct": ".571",
-    "seed": 7,
-    "diff": "-12",
-    "us": false
-   },
-   {
-    "id": "17",
-    "name": "New England",
-    "w": 7,
-    "l": 6,
-    "t": 0,
-    "pct": ".538",
     "seed": 8,
-    "diff": "+5",
+    "diff": "-12",
     "us": false
    },
    {
@@ -1013,68 +1013,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-22T04:19:10.696Z",
-   "error": "503 https://www.youtube.com/feeds/videos.xml?…"
+   "at": "2026-12-22T04:29:55.978Z",
+   "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-22T04:19:10.696Z"
+   "at": "2026-12-22T04:29:55.978Z"
   }
  },
  "nflverseTried": "2026-12-22T03:47:35.916Z"
