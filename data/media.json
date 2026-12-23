@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-23T00:20:16.759Z",
+ "updated": "2026-12-23T07:03:07.682Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Raiders are showing progress ahead of Titans matchup",
+   "link": "https://www.raiders.com/audio/preview-raiders-titans-nfl-week-16-2026-season",
+   "date": "2026-12-23T02:30:00.000Z",
+   "desc": "JT The Brick and Q Myers are joined by Lincoln Kennedy and Cynthia Frelund to preview Week 16 against the Tennessee Titans on Raiders Weekly.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Klint Kubiak on the Titans: 'They're playing their best football right now'",
    "link": "https://www.raiders.com/audio/klint-kubiak-preview-cam-ward-titans-nfl-week-16-2026-season",
@@ -78,13 +85,6 @@
    "date": "2026-12-17T00:00:00.000Z",
    "desc": "JT The Brick and Q Myers are joined by Hall of Famer Eric Allen and Cynthia Frelund to preview Week 15 against the Denver Broncos on Raiders Weekly.",
    "src": "Raiders.com"
-  },
-  {
-   "title": "Jermod McCoy is finding his stride in rookie campaign",
-   "link": "https://www.raiders.com/audio/jermod-mccoy-rookie-cornerback-defense-nfl-2026-season",
-   "date": "2026-12-16T22:00:00.000Z",
-   "desc": "Rookie cornerback Jermod McCoy recorded his first career NFL interception off Chargers quarterback Justin Herbert in Week 14. The Raiders' fourth-round pick joins Paul Gutierrez to discuss his aspirations of becoming the",
-   "src": "Raiders.com"
   }
  ],
  "espn": [
@@ -93,13 +93,6 @@
    "link": "https://www.espn.com/video/clip/_/id/50846080/raiders-strong-foundation-loss",
    "date": "2026-12-21T06:45:05Z",
    "desc": "Ryan Mcfadden discusses how the Raiders have established a strong foundation with four key players even after losing to the Broncos.",
-   "src": "ESPN"
-  },
-  {
-   "title": "Denver Broncos vs. Las Vegas Raiders: Game Highlights",
-   "link": "https://www.espn.com/video/clip/_/id/50843393/game-highlights",
-   "date": "2026-12-21T00:35:43Z",
-   "desc": "Denver Broncos vs. Las Vegas Raiders: Game Highlights",
    "src": "ESPN"
   }
  ]
