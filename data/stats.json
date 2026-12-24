@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:46:19.528Z",
+ "updated": "2026-12-24T08:40:37.601Z",
  "season": 2026,
  "team": [
   {
@@ -1489,7 +1489,7 @@
    "pos": "WR",
    "posName": "Wide Receiver",
    "group": "Practice squad",
-   "age": 26,
+   "age": 27,
    "ht": "5' 8\"",
    "wt": "155 lbs",
    "exp": 5,
@@ -1614,7 +1614,7 @@
     "cpoeRank": 43
    }
   ],
-  "fetched": "2026-12-23T14:46:19.528Z"
+  "fetched": "2026-12-24T08:40:37.601Z"
  },
  "tendencies": {
   "charted": 1,
