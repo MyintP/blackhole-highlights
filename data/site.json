@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T20:33:33.422Z",
- "checked": "2026-12-23T20:33:33.422Z",
+ "updated": "2026-12-24T01:19:26.770Z",
+ "checked": "2026-12-24T01:19:26.770Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -906,23 +906,30 @@
   "gameId": "401873152",
   "us": [
    {
-    "name": "Darrell Luter Jr.",
-    "pos": "CB",
-    "injury": "Hamstring",
+    "name": "Jeremy Chinn",
+    "pos": "S",
+    "injury": "Back",
     "status": "Questionable",
     "ret": "2026-12-27"
    },
    {
-    "name": "JJ Pegues",
+    "name": "Folorunso Fatukasi",
     "pos": "DT",
-    "injury": "Elbow",
+    "injury": "Knee",
     "status": "Questionable",
     "ret": "2026-12-27"
    },
    {
-    "name": "Jack Bech",
-    "pos": "WR",
-    "injury": "Concussion",
+    "name": "Michael Mayer",
+    "pos": "TE",
+    "injury": "Knee",
+    "status": "Questionable",
+    "ret": "2026-12-27"
+   },
+   {
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2026-12-27"
    },
@@ -932,23 +939,16 @@
     "injury": "Shoulder",
     "status": "Questionable",
     "ret": "2026-12-27"
-   },
-   {
-    "name": "Bryce Cabeldue",
-    "pos": "G",
-    "injury": "Undisclosed",
-    "status": "Questionable",
-    "ret": "2026-12-27"
-   },
-   {
-    "name": "Trey Zuhn III",
-    "pos": "C",
-    "injury": "Illness",
-    "status": "Questionable",
-    "ret": "2026-12-27"
    }
   ],
   "them": [
+   {
+    "name": "Jackson Slater",
+    "pos": "G",
+    "injury": "Foot",
+    "status": "Injured Reserve",
+    "ret": "2027-02-15"
+   },
    {
     "name": "Wan'Dale Robinson",
     "pos": "WR",
@@ -959,21 +959,14 @@
    {
     "name": "Tommy Townsend",
     "pos": "P",
-    "injury": "Knee",
+    "injury": "Achilles",
     "status": "Injured Reserve",
     "ret": "2026-12-27"
    },
    {
-    "name": "Jackson Slater",
-    "pos": "G",
-    "injury": "Foot",
-    "status": "Injured Reserve",
-    "ret": "2027-02-15"
-   },
-   {
     "name": "James Williams Sr.",
     "pos": "LB",
-    "injury": "Groin",
+    "injury": "Hamstring",
     "status": "Injured Reserve",
     "ret": "2026-12-27"
    },
@@ -1041,68 +1034,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-23T20:33:33.422Z",
+   "at": "2026-12-24T01:19:26.770Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-23T20:33:33.422Z"
+   "at": "2026-12-24T01:19:26.770Z"
   }
  },
  "nflverseTried": "2026-12-23T14:46:19.528Z"
