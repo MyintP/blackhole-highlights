@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-25T10:11:52.236Z",
+ "updated": "2026-12-25T17:37:02.099Z",
  "items": [
+  {
+   "id": "lzdapc",
+   "title": "Expert Game Picks: Can Raiders defend Allegiant Stadium against Titans in home finale?",
+   "link": "https://www.raiders.com/news/expert-game-picks-can-raiders-defend-allegiant-stadium-against-titans-in-home-finale",
+   "src": "Raiders.com",
+   "date": "2026-12-25T17:00:37.000Z",
+   "kind": "Official",
+   "cat": "Team",
+   "desc": "Take a look at who the experts are picking to win Sunday's game.",
+   "author": null
+  },
+  {
+   "id": "urt4df",
+   "title": "Raiders-Titans Week 16: 5 things to watch",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149563/raiders-titans-week-16-preview",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-25T16:01:00.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "The 5-9 Las Vegas Raiders host the 3-11 Tennessee Titans on Sunday. Kickoff is at 1:05 pm. PT. Hre are five keys to victory for Las Vegas: Stop Ward: Titans’ second-year quarterback Cam Ward, who was the No. 1 overall draft pick in 2025, has been on a tear lat",
+   "author": "Bill Williamson"
+  },
+  {
+   "id": "x6fnx9",
+   "title": "Raiders Points Allowed Average Puts the Team Against a Bills-Level Offense Every Week",
+   "link": "https://www.raidersbeat.com/raiders-points-allowed/",
+   "src": "RaidersBeat",
+   "date": "2026-12-25T15:36:19.000Z",
+   "kind": "Opinion",
+   "cat": "Team",
+   "desc": "The Raiders points allowed total of 412 is the most in the AFC, 29.4 per game. That's close to what the Bills offense scores every week, at 30.3. The post Raiders Points Allowed Average Puts the Team Against a Bills-Level Offense Every Week appeared first on R",
+   "author": "Josh Liles"
+  },
+  {
+   "id": "160y8oz",
+   "title": "Raiders WR Dont’e Thornton Jr. looking for a chance to provide a spark",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-wr-donte-thornton-jr-looking-for-a-chance-to-provide-a-spark-3931417/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-25T14:00:31.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "Dont’e Thornton Jr., a second-year wide receiver, has all the physical traits the Raiders appear to need to provide a spark, but has not yet been activated for a game this season.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "1s6jwqn",
+   "title": "Aidan O’Connell on extension with Raiders: ‘We believe in the organization’",
+   "link": "https://www.reviewjournal.com/sports/raiders/aidan-oconnell-on-extension-with-raiders-we-believe-in-the-organization-3931411/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-25T14:00:14.000Z",
+   "kind": "Reporting",
+   "cat": "Roster",
+   "desc": "Aidan O’Connell inked the three-year contract Wednesday that keeps him with the Raiders as Fernando Mendoza’s understudy, sounding board and study buddy.",
+   "author": "Sam Gordon"
+  },
   {
    "id": "dast4i",
    "title": "Raiders 2027 Draft Pick: How High and How Low Can Las Vegas Go?",
@@ -6683,61 +6738,6 @@
    "cat": "Games",
    "desc": "The 4-6 Las Vegas Raiders play at the 7-2 Denver Broncos on Sunday. Here are five keys to victory: Be better late in the game: The Raiders have had trouble in the third quarter for most of the season and they were badly beaten in the entire second half by Seat",
    "author": "Bill Williamson"
-  },
-  {
-   "id": "1rm06mm",
-   "title": "Raiders’ Fernando Mendoza impresses Broncos ahead of 1st road start",
-   "link": "https://www.reviewjournal.com/sports/raiders/raiders-fernando-mendoza-impresses-broncos-ahead-of-1st-road-start-3916971/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-20T15:00:47.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "The Denver Broncos will look to make things difficult for Raiders rookie quarterback Fernando Mendoza, who will make his first career road start Sunday.",
-   "author": "Donovan Hicks"
-  },
-  {
-   "id": "15bp45v",
-   "title": "Raiders news: Kirk Cousins and Fernando Mendoza are keeping in touch",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/146895/raiders-news-kirk-cousins-fernando-mendoza",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-20T14:41:51.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "The Las Vegas Raiders moved to Fernando Mendoza last week after nine weeks with Kirk Cousins. Cousins was brought in to help mentor Mendoza and help him grow as a rookie quarterback. The bond became more than a mentorship and a true friendship. It helped Mendo",
-   "author": "Marcus Johnson"
-  },
-  {
-   "id": "cmw76n",
-   "title": "Raiders QB went from juco coach, wedding attendee to Fernando Mendoza backup",
-   "link": "https://www.reviewjournal.com/sports/raiders/raiders-qb-went-from-juco-coach-wedding-attendee-to-fernando-mendoza-backup-3916938/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-20T14:00:56.000Z",
-   "kind": "Reporting",
-   "cat": "Coaching",
-   "desc": "Journeyman Brett Rypien was signed to the practice squad after Klint Kubiak and the Raiders became the 11th NFL franchise to give him an opportunity.",
-   "author": "Sam Gordon"
-  },
-  {
-   "id": "1tcs5tz",
-   "title": "Nakobe Dean, Raiders hope focus on details leads to improvements on defense",
-   "link": "https://www.reviewjournal.com/sports/raiders/nakobe-dean-raiders-hope-focus-on-details-leads-to-improvements-on-defense-3916931/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-20T14:00:38.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "Nakobe Dean is tied for the NFL lead in tackles, but the linebacker is more concerned with helping the Raiders defense find a way to win games.",
-   "author": "Adam Hill"
-  },
-  {
-   "id": "4a9cvr",
-   "title": "Raiders look for insurance policy for injured kicker",
-   "link": "https://www.reviewjournal.com/sports/raiders/raiders-look-for-insurance-policy-for-injured-kicker-3916645/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-20T02:30:05.000Z",
-   "kind": "Reporting",
-   "cat": "Injuries",
-   "desc": "The Raiders worked out three kickers on Thursday with Matt Gay dealing with a hip injury, but star tight end Brock Bowers was back on the practice field.",
-   "author": "Adam Hill"
   }
  ]
 }
