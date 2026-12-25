@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T23:14:51.847Z",
- "checked": "2026-12-25T23:14:51.847Z",
+ "updated": "2026-12-25T23:25:16.352Z",
+ "checked": "2026-12-25T23:25:16.352Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -520,7 +520,7 @@
     "date": "2026-12-25T21:30Z",
     "state": "in",
     "final": false,
-    "detail": "Halftime",
+    "detail": "12:48 - 3rd",
     "postponed": false,
     "away": {
      "id": "2",
@@ -1034,68 +1034,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-25T23:14:51.847Z",
+   "at": "2026-12-25T23:25:16.352Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-25T23:14:51.847Z"
+   "at": "2026-12-25T23:25:16.352Z"
   }
  },
  "nflverseTried": "2026-12-25T22:43:22.022Z"
