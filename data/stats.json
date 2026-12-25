@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:55:46.064Z",
+ "updated": "2026-12-25T10:11:52.236Z",
  "season": 2026,
  "team": [
   {
@@ -28,7 +28,7 @@
    "label": "Rushing yards per game",
    "value": "88.1",
    "v": 88.1,
-   "rank": "29th"
+   "rank": "30th"
   },
   {
    "key": "yardsPerRushAttempt",
@@ -49,7 +49,7 @@
    "label": "Passer rating",
    "value": "95.0",
    "v": 95,
-   "rank": "11th"
+   "rank": "T-10th"
   },
   {
    "key": "thirdDownConvPct",
@@ -1526,7 +1526,7 @@
   }
  ],
  "advanced": {
-  "throughWeek": 15,
+  "throughWeek": 16,
   "teams": 32,
   "qualifiedQbs": 44,
   "minDropbacks": 100,
@@ -1538,7 +1538,7 @@
     "higher": true,
     "v": 0.001,
     "rank": 19,
-    "nfl": 0.02
+    "nfl": 0.019
    },
    {
     "key": "sr",
@@ -1546,7 +1546,7 @@
     "side": "off",
     "higher": true,
     "v": 0.421,
-    "rank": 26,
+    "rank": 25,
     "nfl": 0.446
    },
    {
@@ -1556,7 +1556,7 @@
     "higher": true,
     "v": 0.078,
     "rank": 16,
-    "nfl": 0.062
+    "nfl": 0.061
    },
    {
     "key": "rush",
@@ -1565,7 +1565,7 @@
     "higher": true,
     "v": -0.132,
     "rank": 30,
-    "nfl": -0.044
+    "nfl": -0.045
    },
    {
     "key": "epa",
@@ -1574,7 +1574,7 @@
     "higher": false,
     "v": 0.097,
     "rank": 29,
-    "nfl": 0.02
+    "nfl": 0.019
    },
    {
     "key": "sr",
@@ -1592,7 +1592,7 @@
     "higher": false,
     "v": 0.177,
     "rank": 28,
-    "nfl": 0.062
+    "nfl": 0.061
    },
    {
     "key": "rush",
@@ -1601,7 +1601,7 @@
     "higher": false,
     "v": -0.018,
     "rank": 25,
-    "nfl": -0.044
+    "nfl": -0.045
    }
   ],
   "passers": [
@@ -1614,10 +1614,10 @@
     "cpoeRank": 43
    }
   ],
-  "fetched": "2026-12-24T21:55:46.064Z"
+  "fetched": "2026-12-25T10:11:52.236Z"
  },
  "tendencies": {
-  "charted": 1,
+  "charted": 0.996,
   "rows": [
    {
     "key": "passRate",
@@ -1698,7 +1698,7 @@
     "fmt": "num",
     "v": 7.805,
     "rank": 14,
-    "nfl": 7.878
+    "nfl": 7.877
    },
    {
     "key": "blitz",
@@ -1742,8 +1742,8 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.059,
-    "rank": 21,
-    "nfl": 0.066
+    "rank": 20,
+    "nfl": 0.065
    },
    {
     "key": "hitRate",
