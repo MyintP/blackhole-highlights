@@ -1,16 +1,92 @@
 {
- "updated": "2026-12-24T21:55:46.064Z",
+ "updated": "2026-12-25T02:22:39.098Z",
  "items": [
   {
-   "id": "5a3e6a",
-   "title": "Raiders-Titans Week 16: Fernando Mendoza vs. Cam Ward",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149865/raides-titans-week-16ernando-mendoza-cam-ward",
+   "id": "1c2vt21",
+   "title": "Fernando Mendoza, Cam Ward set for 1st NFL meeting after college clashes",
+   "link": "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-cam-ward-set-for-1st-nfl-meeting-after-college-clashes-3931269/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-25T01:05:46.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "As Fernando Mendoza and the Raiders prepare for their Week 16 matchup with the Titans, the rookie quarterback will see a familiar face on the opposite sideline in Cam Ward.",
+   "author": "Donovan Hicks"
+  },
+  {
+   "id": "1jaheok",
+   "title": "Raiders have several key needs on 2027 NFL draft wish list",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-have-several-key-needs-on-2027-nfl-draft-wish-list-3931258/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-24T23:51:51.000Z",
+   "kind": "Reporting",
+   "cat": "Draft",
+   "desc": "Here is an early look at some of the reinforcements the Raiders could have on their NFL draft wish list now that the organization is starting to turn the page to the offseason.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "z34jy",
+   "title": "Key Matchups: Top picks Fernando Mendoza, Cam Ward square off as Raiders host Titans",
+   "link": "https://www.raiders.com/news/key-matchups-top-picks-fernando-mendoza-cam-ward-square-off-as-raiders-host-titans",
+   "src": "Raiders.com",
+   "date": "2026-12-24T23:30:15.000Z",
+   "kind": "Official",
+   "cat": "Team",
+   "desc": "A look at two storylines to follow as Raiders enter Week 16 showdown with Tennessee Titans.",
+   "author": null
+  },
+  {
+   "id": "1vliaqg",
+   "title": "Titans' Cam Ward faces Raiders' Fernando Mendoza in a rare matchup of No. 1 pick QBs",
+   "link": "https://www.espn.com/nfl/preview?gameId=401873152",
+   "src": "ESPN",
+   "date": "2026-12-24T23:05:33.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "— If their college history is any indication, Sunday's meeting involving quarterbacks Cam Ward of Tennessee and Fernando Mendoza of Las Vegas should make for quite an offensive show.",
+   "author": null,
+   "also": [
+    {
+     "id": "5a3e6a",
+     "title": "Raiders-Titans Week 16: Fernando Mendoza vs. Cam Ward",
+     "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149865/raides-titans-week-16ernando-mendoza-cam-ward",
+     "src": "Silver & Black Pride",
+     "date": "2026-12-24T20:08:00.000Z",
+     "kind": "Opinion"
+    }
+   ]
+  },
+  {
+   "id": "6wopru",
+   "title": "Kubiak takes ownership of Raiders struggles with 3 games left to show improvement",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/149713/raiders-2026-klint-kubiak-offnese",
    "src": "Silver & Black Pride",
-   "date": "2026-12-24T20:08:00.000Z",
+   "date": "2026-12-24T22:42:00.000Z",
+   "kind": "Opinion",
+   "cat": "Team",
+   "desc": "There’s a reason why Klint Kubiak kept saying the Denver Broncos were best in the business in the fourth quarter and closing out ball games. Kubiak’s Las Vegas Raiders are latest team to get bucked by the Broncos — 31-30 this past Sunday — as Denver is riding ",
+   "author": "Ray Aspuria"
+  },
+  {
+   "id": "55qdn1",
+   "title": "NFL predictions: 2 young, promising teams face off in Week 16 Las Vegas Raiders-Tennessee Titans matchup",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-odds/149694/raiders-vs-titans-predictions-week-16-picks",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-24T21:34:00.000Z",
    "kind": "Opinion",
    "cat": "Games",
-   "desc": "The (5-9) Las Vegas Raiders take on the (3-11) Tennessee Titans, winners of two of their last three games. On paper, it looks like a toilet-bowl game between two teams battling for one of two things: respect or draft selection spots. For the non-casual fans wh",
-   "author": "Philip Robinson"
+   "desc": "The Las Vegas Raiders and Tennessee Titans enter Week 16 in similar situations. Both are young teams with No. 1 picks at quarterback — the last two No. 1 picks, at that — and are looking to build momentum for the future after getting eliminated from playoff co",
+   "author": "Matt Holder"
+  },
+  {
+   "id": "1hb8gls",
+   "title": "DJ Glaze needs bounce-back performance in Las Vegas Raiders’ Week 16 key matchups vs. Tennessee Titans",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149879/raiders-titans-week-16-preview-key-matchups-dj-glaze",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-24T21:02:06.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "The Las Vegas Raiders and Tennessee Titans have been eliminated from the playoffs heading into Week 16, but both clubs are young teams looking to build momentum heading into 2027. That’s reflected in this week’s key matchups, especially for the Raiders. Glaze ",
+   "author": "Matt Holder"
   },
   {
    "id": "16cggxk",
@@ -6662,82 +6738,6 @@
    "cat": "Team",
    "desc": "The Raiders offensive line continues to be a major talking point, with questions surrounding... The post Spencer Burford Becoming the Teflon Don of the Raiders’ Offensive Line? appeared first on Raiders Beat .",
    "author": "Warren Mitchell"
-  },
-  {
-   "id": "ba856l",
-   "title": "Vance Joseph’s Praise of Raiders HC Klint Kubiak May Have Come with Subtle Warning",
-   "link": "https://www.raidersbeat.com/vance-josephs-praise-of-raiders-hc-klint-kubiak-may-have-come-with-subtle-warning/",
-   "src": "RaidersBeat",
-   "date": "2026-11-20T00:22:10.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "Broncos defensive coordinator Vance Joseph knows what makes a great offensive play caller, and... The post Vance Joseph’s Praise of Raiders HC Klint Kubiak May Have Come with Subtle Warning appeared first on Raiders Beat .",
-   "author": "Raiders Beat Staff"
-  },
-  {
-   "id": "10syk2",
-   "title": "All eyes on not only Fernando Mendoza’s growth, but Klint Kubiak too",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/146601/raiders-2026-week-10-improvement-growth-klint-kubiak",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-19T22:41:00.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "In terms of accountability, the Las Vegas Raiders have that locked down at the all-important head coach and quarterback spot with Klint Kubiak and Fernando Mendoza, respectively. After the team’s 21-13 defeat at hands of the visiting Seattle Seahawks this past",
-   "author": "Ray Aspuria"
-  },
-  {
-   "id": "xsf9mk",
-   "title": "Brock Bowers returns to practice, Matt Gay dealing with injury ahead of Las Vegas Raiders’ Week 11 matchup against Denver Broncos",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-injuries/146836/raiders-broncos-week-11-injury-report-brock-bowers-matt-gay",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-19T22:18:34.000Z",
-   "kind": "Opinion",
-   "cat": "Injuries",
-   "desc": "The Las Vegas Raiders received good news ahead of their Week 11 matchup against the Denver Broncos. ESPN’s Ryan McFadden posted a video of tight end Brock Bowers in full pads and participating in warmups ahead of Thursday’s practice, noting that Bowers is retu",
-   "author": "Matt Holder",
-   "also": [
-    {
-     "id": "17y5p4b",
-     "title": "Brock Bowers returns to practice ahead of Las Vegas Raiders’ Week 11 matchup against Denver Broncos",
-     "link": "https://www.silverandblackpride.com/las-vegas-raiders-injuries/146836/raiders-broncos-week-11-injury-report-brock-bowers",
-     "src": "Silver & Black Pride",
-     "date": "2026-11-19T19:47:25.000Z",
-     "kind": "Opinion"
-    }
-   ]
-  },
-  {
-   "id": "cya0ky",
-   "title": "Raiders’ Top Cornerback “Just Not Getting it Done”",
-   "link": "https://www.raidersbeat.com/raiders-top-cornerback-just-not-getting-it-done/",
-   "src": "RaidersBeat",
-   "date": "2026-11-19T21:15:32.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "Since the beginning of October, the Raiders have not been impressive on the defensive... The post Raiders’ Top Cornerback “Just Not Getting it Done” appeared first on Raiders Beat .",
-   "author": "Warren Mitchell"
-  },
-  {
-   "id": "azheye",
-   "title": "Las Vegas Raiders must protect Fernando Mendoza against Denver Broncos’ pass rush in Week 11 key matchups",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/146689/raiders-broncos-week-11-preview-offensive-line-pass-rush-fernando-mendoza",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-19T21:10:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "Week 11 is the start of a stretch where the Las Vegas Raiders will face a divisional opponent in three of their next four games, beginning and ending that stretch with the Denver Broncos. It will also mark rookie quarterback Fernando Mendoza’s second career st",
-   "author": "Matt Holder"
-  },
-  {
-   "id": "ujxtne",
-   "title": "How the Las Vegas Raiders offense can earn a tough win",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/146655/raiders-offense-broncos-defense-week-11-preview",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-19T20:02:00.000Z",
-   "kind": "Opinion",
-   "cat": "Team",
-   "desc": "The Las Vegas Raiders head on the road to Empower Field to take on the division-leading Denver Broncos in a renewal of an AFC West rivalry. A win against the Broncos will go a long way to instilling confidence in rookie quarterback Fernando Mendoza and the def",
-   "author": "Philip Robinson"
   }
  ]
 }

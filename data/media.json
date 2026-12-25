@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-24T08:40:37.601Z",
+ "updated": "2026-12-25T02:22:39.098Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Rob Leonard and Andrew Janocko Presser - 12.24.26",
+   "link": "https://www.raiders.com/audio/rob-leonard-andrew-janocko-presser-nfl-week-16-2026-season",
+   "date": "2026-12-24T22:00:00.000Z",
+   "desc": "Offensive coordinator Andrew Janocko and defensive coordinator Rob Leonard address the media.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Matt Gay's mindset centers around the process",
    "link": "https://www.raiders.com/audio/matt-gay-kicker-mindset-process-nfl-2026-season",
@@ -77,13 +84,6 @@
    "link": "https://www.raiders.com/audio/rich-eisen-fernando-mendoza-raiders-broncos-nfl-week-15-2026-season",
    "date": "2026-12-19T17:00:00.000Z",
    "desc": "Rich Eisen previews Raiders-Broncos, discusses what he's seen from rookie quarterback Fernando Mendoza and more Week 15 storylines.",
-   "src": "Raiders.com"
-  },
-  {
-   "title": "Klint Kubiak and Joe DeCamillis Presser - 12.18.26",
-   "link": "https://www.raiders.com/audio/klint-kubiak-joe-decamillis-presser-nfl-week-15-2026-season",
-   "date": "2026-12-18T20:05:00.000Z",
-   "desc": "Head Coach Klint Kubiak and special teams coordinator Joe DeCamillis address the media.",
    "src": "Raiders.com"
   }
  ],
