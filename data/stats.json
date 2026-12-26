@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:42:02.521Z",
+ "updated": "2026-12-26T16:13:20.165Z",
  "season": 2026,
  "team": [
   {
@@ -1538,7 +1538,7 @@
     "higher": true,
     "v": 0.001,
     "rank": 19,
-    "nfl": 0.019
+    "nfl": 0.02
    },
    {
     "key": "sr",
@@ -1555,7 +1555,7 @@
     "side": "off",
     "higher": true,
     "v": 0.078,
-    "rank": 16,
+    "rank": 15,
     "nfl": 0.061
    },
    {
@@ -1565,7 +1565,7 @@
     "higher": true,
     "v": -0.132,
     "rank": 30,
-    "nfl": -0.045
+    "nfl": -0.044
    },
    {
     "key": "epa",
@@ -1574,7 +1574,7 @@
     "higher": false,
     "v": 0.097,
     "rank": 29,
-    "nfl": 0.019
+    "nfl": 0.02
    },
    {
     "key": "sr",
@@ -1600,8 +1600,8 @@
     "side": "def",
     "higher": false,
     "v": -0.018,
-    "rank": 25,
-    "nfl": -0.045
+    "rank": 26,
+    "nfl": -0.044
    }
   ],
   "passers": [
@@ -1614,10 +1614,10 @@
     "cpoeRank": 43
    }
   ],
-  "fetched": "2026-12-25T22:43:22.022Z"
+  "fetched": "2026-12-26T16:13:20.165Z"
  },
  "tendencies": {
-  "charted": 0.996,
+  "charted": 0.982,
   "rows": [
    {
     "key": "passRate",
@@ -1689,7 +1689,7 @@
     "fmt": "pct",
     "v": 0.078,
     "rank": 12,
-    "nfl": 0.072
+    "nfl": 0.071
    },
    {
     "key": "adot",
@@ -1698,7 +1698,7 @@
     "fmt": "num",
     "v": 7.805,
     "rank": 14,
-    "nfl": 7.877
+    "nfl": 7.87
    },
    {
     "key": "blitz",
@@ -1742,7 +1742,7 @@
     "side": "def",
     "fmt": "pct",
     "v": 0.059,
-    "rank": 20,
+    "rank": 19,
     "nfl": 0.065
    },
    {

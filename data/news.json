@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-26T09:42:02.521Z",
+ "updated": "2026-12-26T16:13:20.165Z",
  "items": [
+  {
+   "id": "1ukcq7a",
+   "title": "Raiders vs. Titans preview: QB battle of No. 1 overall NFL draft picks",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-vs-titans-preview-qb-battle-of-no-1-overall-nfl-draft-picks-3931597/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-26T15:24:43.000Z",
+   "kind": "Reporting",
+   "cat": "Draft",
+   "desc": "The Las Vegas Raiders don’t have much on the line when they host the Tennessee Titans at Allegiant Stadium on Sunday, but fans of both teams can get a look at the likely faces of the franchise for years to come.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "14nf06r",
+   "title": "Why the Raiders hired an Army veteran to lead Fernando Mendoza",
+   "link": "https://www.reviewjournal.com/sports/raiders/why-the-raiders-hired-an-army-veteran-to-lead-fernando-mendoza-3931589/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-26T15:20:18.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "Meet the Raiders’ Mike Sullivan, a former Army Ranger who has coached and counseled Fernando Mendoza while bringing “a work ethic that you can’t even believe.”",
+   "author": "Sam Gordon"
+  },
+  {
+   "id": "ox1um",
+   "title": "Raiders-Titans predictions",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/149644/raiders-titans-predictions-week-16",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-26T15:01:00.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "It’s time for our Saturday tradition of predicting Las Vegas Raiders games. The 5-9 Raiders host the 3-11 Tennessee Titans on Sunday at Allegiant Stadium, in the Raiders’ final home game of the season. The Titans are playing better and the Raiders had an encou",
+   "author": "Bill Williamson"
+  },
+  {
+   "id": "rhk16",
+   "title": "Nakobe Dean on the state of the Raiders' defense, his health in 2026",
+   "link": "https://www.espn.com/nfl/story/_/id/50871065/las-vegas-raiders-nakobe-dean-leader-defense",
+   "src": "ESPN",
+   "date": "2026-12-26T11:00:03.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "We spoke with Nakobe Dean about his return to health and his first season in Las Vegas.",
+   "author": null
+  },
   {
    "id": "1jkwxtd",
    "title": "Will Raiders rookie Dalton Johnson get more playing time down the stretch?",
@@ -6684,60 +6728,6 @@
    "cat": "Coaching",
    "desc": "Here's what the opposing team had to say about the Silver and Black going into this Week 11 matchup.",
    "author": null
-  },
-  {
-   "id": "1nsb54",
-   "title": "Brock Bowers is questionable to play Sunday at Denver",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-news/146932/raiders-news-brock-bowers-questionable-play-week-11",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-20T20:36:54.000Z",
-   "kind": "Opinion",
-   "cat": "Injuries",
-   "desc": "Las Vegas Raiders star tight end Brock Bowers is questionable to play Sunday at the Denver Broncos, according to head coach Klint Kubiak. Bowers didn’t practice Wednesday, but he was limited in practice on both Thursday and Friday. Kubiak said Wednesday there ",
-   "author": "Bill Williamson",
-   "also": [
-    {
-     "id": "7tdj2y",
-     "title": "Brock Bowers (Ankle) No Lock to Play on Sunday",
-     "link": "https://www.raidersbeat.com/brock-bowers-ankle-no-lock-to-play-on-sunday/",
-     "src": "RaidersBeat",
-     "date": "2026-11-19T17:08:43.000Z",
-     "kind": "Opinion"
-    }
-   ]
-  },
-  {
-   "id": "fq21fm",
-   "title": "Raiders list 3 starters as questionable to play vs. Broncos",
-   "link": "https://www.reviewjournal.com/sports/raiders/raiders-list-3-starters-as-questionable-to-play-vs-broncos-3917122/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-20T20:25:33.000Z",
-   "kind": "Reporting",
-   "cat": "Injuries",
-   "desc": "Raiders star tight end Brock Bowers returned to practice after suffering an ankle injury, but his status for Sunday against the Denver Broncos is uncertain.",
-   "author": "Adam Hill"
-  },
-  {
-   "id": "1bpzhsl",
-   "title": "Klint Kubiak speaks to media ahead of Raiders game vs. Broncos",
-   "link": "https://www.reviewjournal.com/sports/raiders/klint-kubiak-speaks-ahead-of-raiders-game-vs-broncos-watch-live-3917110/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-20T20:12:50.000Z",
-   "kind": "Reporting",
-   "cat": "Games",
-   "desc": "Las Vegas Raiders coach Klint Kubiak met with the media Friday at team headquarters in Henderson as the Silver and Black prepare to visit the Denver Broncos.",
-   "author": "Las Vegas Review-Journal"
-  },
-  {
-   "id": "ny3qtd",
-   "title": "Raiders defense can beat the Denver Broncos offense",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/146781/raiders-broncos-week-12-preview",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-20T20:01:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "Defensively, the Las Vegas Raiders are trending up after holding the defending champion Seattle Seahawks to under 30 points and a respectable 21 points. Creating two turnovers, with the first being two plays into the first possession and the other deep inside ",
-   "author": "Philip Robinson"
   }
  ]
 }
