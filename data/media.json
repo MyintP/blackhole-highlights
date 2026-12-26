@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-25T02:22:39.098Z",
+ "updated": "2026-12-26T09:42:02.521Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Klint Kubiak Presser - 12.25.26",
+   "link": "https://www.raiders.com/audio/klint-kubiak-presser-nfl-titans-week-16-2026-season",
+   "date": "2026-12-25T23:00:00.000Z",
+   "desc": "Head Coach Klint Kubiak and addresses the media.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Rob Leonard and Andrew Janocko Presser - 12.24.26",
    "link": "https://www.raiders.com/audio/rob-leonard-andrew-janocko-presser-nfl-week-16-2026-season",
@@ -78,16 +85,16 @@
    "date": "2026-12-19T18:00:00.000Z",
    "desc": "Quarterback Fernando Mendoza on his rookie season so far, modeling his game after Tom Brady, the Raiders' second matchup with the Broncos and more.",
    "src": "Raiders.com"
-  },
-  {
-   "title": "Rich Eisen on Fernando Mendoza, Raiders-Broncos and more",
-   "link": "https://www.raiders.com/audio/rich-eisen-fernando-mendoza-raiders-broncos-nfl-week-15-2026-season",
-   "date": "2026-12-19T17:00:00.000Z",
-   "desc": "Rich Eisen previews Raiders-Broncos, discusses what he's seen from rookie quarterback Fernando Mendoza and more Week 15 storylines.",
-   "src": "Raiders.com"
   }
  ],
  "espn": [
+  {
+   "title": "Will Maxx Crosby suit up in Week 16?",
+   "link": "https://www.espn.com/video/clip/_/id/50881804/will-maxx-crosby-suit-week-16",
+   "date": "2026-12-26T03:26:32Z",
+   "desc": "Ryan McFadden breaks down the Raiders' injury report ahead of their Week 16 matchup with the Titans.",
+   "src": "ESPN"
+  },
   {
    "title": "Aidan O'Connell signs 3-year extension",
    "link": "https://www.espn.com/video/clip/_/id/50871205/aidan-oconnell-signs-3-year-extension",
