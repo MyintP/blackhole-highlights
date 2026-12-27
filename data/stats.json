@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:13:20.165Z",
+ "updated": "2026-12-27T00:32:31.266Z",
  "season": 2026,
  "team": [
   {
@@ -853,6 +853,20 @@
    "link": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn"
   },
   {
+   "id": "4685305",
+   "name": "Brandon Cleveland",
+   "jersey": "90",
+   "pos": "DT",
+   "posName": "Defensive Tackle",
+   "group": "Defense",
+   "age": 22,
+   "ht": "6' 4\"",
+   "wt": "315 lbs",
+   "exp": 0,
+   "college": "NC State",
+   "link": "https://www.espn.com/nfl/player/_/id/4685305/brandon-cleveland"
+  },
+  {
    "id": "3916655",
    "name": "Maxx Crosby",
    "jersey": "98",
@@ -1061,6 +1075,20 @@
    "exp": 0,
    "college": "Tennessee",
    "link": "https://www.espn.com/nfl/player/_/id/5157289/jermod-mccoy"
+  },
+  {
+   "id": "4379409",
+   "name": "Azeez Ojulari",
+   "jersey": null,
+   "pos": "LB",
+   "posName": "Linebacker",
+   "group": "Defense",
+   "age": 26,
+   "ht": "6' 3\"",
+   "wt": "240 lbs",
+   "exp": 6,
+   "college": "Georgia",
+   "link": "https://www.espn.com/nfl/player/_/id/4379409/azeez-ojulari"
   },
   {
    "id": "4260703",
@@ -1329,20 +1357,6 @@
    "link": "https://www.espn.com/nfl/player/_/id/4689988/jason-brownlee"
   },
   {
-   "id": "4685305",
-   "name": "Brandon Cleveland",
-   "jersey": "90",
-   "pos": "DT",
-   "posName": "Defensive Tackle",
-   "group": "Practice squad",
-   "age": 22,
-   "ht": "6' 4\"",
-   "wt": "315 lbs",
-   "exp": 0,
-   "college": "NC State",
-   "link": "https://www.espn.com/nfl/player/_/id/4685305/brandon-cleveland"
-  },
-  {
    "id": "4693208",
    "name": "Patrick Gurd",
    "jersey": "45",
@@ -1425,20 +1439,6 @@
    "exp": 3,
    "college": "Michigan",
    "link": "https://www.espn.com/nfl/player/_/id/4372085/cameron-mcgrone"
-  },
-  {
-   "id": "4379409",
-   "name": "Azeez Ojulari",
-   "jersey": null,
-   "pos": "LB",
-   "posName": "Linebacker",
-   "group": "Practice squad",
-   "age": 26,
-   "ht": "6' 3\"",
-   "wt": "240 lbs",
-   "exp": 6,
-   "college": "Georgia",
-   "link": "https://www.espn.com/nfl/player/_/id/4379409/azeez-ojulari"
   },
   {
    "id": "4426393",
