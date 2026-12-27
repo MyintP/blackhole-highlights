@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:32:31.266Z",
+ "updated": "2026-12-27T06:59:54.973Z",
  "season": 2026,
  "team": [
   {
@@ -14,7 +14,7 @@
    "label": "Total yards per game",
    "value": "339.4",
    "v": 339.357,
-   "rank": "18th"
+   "rank": "19th"
   },
   {
    "key": "passingYardsPerGame",
@@ -28,7 +28,7 @@
    "label": "Rushing yards per game",
    "value": "88.1",
    "v": 88.1,
-   "rank": "30th"
+   "rank": "31st"
   },
   {
    "key": "yardsPerRushAttempt",
@@ -70,7 +70,7 @@
    "label": "Turnover differential",
    "value": "6",
    "v": 6,
-   "rank": "T-5th"
+   "rank": "T-6th"
   },
   {
    "key": "sacks",
@@ -84,7 +84,7 @@
    "label": "Interceptions",
    "value": "11",
    "v": 11,
-   "rank": "T-13th"
+   "rank": "T-14th"
   }
  ],
  "players": [
@@ -1528,7 +1528,7 @@
  "advanced": {
   "throughWeek": 16,
   "teams": 32,
-  "qualifiedQbs": 44,
+  "qualifiedQbs": 45,
   "minDropbacks": 100,
   "metrics": [
    {
@@ -1546,7 +1546,7 @@
     "side": "off",
     "higher": true,
     "v": 0.421,
-    "rank": 25,
+    "rank": 26,
     "nfl": 0.446
    },
    {
@@ -1565,7 +1565,7 @@
     "higher": true,
     "v": -0.132,
     "rank": 30,
-    "nfl": -0.044
+    "nfl": -0.043
    },
    {
     "key": "epa",
@@ -1601,7 +1601,7 @@
     "higher": false,
     "v": -0.018,
     "rank": 26,
-    "nfl": -0.044
+    "nfl": -0.043
    }
   ],
   "passers": [
@@ -1611,13 +1611,13 @@
     "epa": -0.056,
     "epaRank": 33,
     "cpoe": -7.3,
-    "cpoeRank": 43
+    "cpoeRank": 44
    }
   ],
-  "fetched": "2026-12-26T16:13:20.165Z"
+  "fetched": "2026-12-27T06:59:54.973Z"
  },
  "tendencies": {
-  "charted": 0.982,
+  "charted": 0.974,
   "rows": [
    {
     "key": "passRate",
@@ -1625,8 +1625,8 @@
     "side": "off",
     "fmt": "pct",
     "v": 0.631,
-    "rank": 9,
-    "nfl": 0.607
+    "rank": 8,
+    "nfl": 0.606
    },
    {
     "key": "earlyPass",
@@ -1697,8 +1697,8 @@
     "side": "off",
     "fmt": "num",
     "v": 7.805,
-    "rank": 14,
-    "nfl": 7.87
+    "rank": 15,
+    "nfl": 7.865
    },
    {
     "key": "blitz",

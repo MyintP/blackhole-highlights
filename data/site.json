@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T20:45:11.803Z",
- "checked": "2026-12-27T00:32:31.266Z",
+ "updated": "2026-12-27T06:59:54.973Z",
+ "checked": "2026-12-27T06:59:54.973Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -682,12 +682,12 @@
    {
     "id": "4",
     "name": "Cincinnati",
-    "w": 9,
+    "w": 10,
     "l": 5,
     "t": 0,
-    "pct": ".643",
+    "pct": ".667",
     "seed": 4,
-    "diff": "+61",
+    "diff": "+79",
     "us": false
    },
    {
@@ -782,11 +782,11 @@
     "id": "11",
     "name": "Indianapolis",
     "w": 4,
-    "l": 10,
+    "l": 11,
     "t": 0,
-    "pct": ".286",
+    "pct": ".267",
     "seed": 13,
-    "diff": "-69",
+    "diff": "-87",
     "us": false
    },
    {
@@ -844,7 +844,7 @@
     "label": "Total offense",
     "us": {
      "v": 339.357,
-     "rank": "18th"
+     "rank": "19th"
     },
     "them": {
      "v": 322.714,
@@ -860,7 +860,7 @@
     },
     "them": {
      "v": 214.643,
-     "rank": "26th"
+     "rank": "27th"
     },
     "higher": true
    },
@@ -868,7 +868,7 @@
     "label": "Rushing offense",
     "us": {
      "v": 88.1,
-     "rank": "30th"
+     "rank": "31st"
     },
     "them": {
      "v": 108.1,
@@ -950,6 +950,20 @@
     "ret": "2027-01-03"
    },
    {
+    "name": "James Williams Sr.",
+    "pos": "LB",
+    "injury": "Hamstring",
+    "status": "Injured Reserve",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Tommy Townsend",
+    "pos": "P",
+    "injury": "Achilles",
+    "status": "Injured Reserve",
+    "ret": "2027-01-03"
+   },
+   {
     "name": "Jackson Slater",
     "pos": "G",
     "injury": "Foot",
@@ -962,20 +976,6 @@
     "injury": "Ankle",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
-   },
-   {
-    "name": "Tommy Townsend",
-    "pos": "P",
-    "injury": "Achilles",
-    "status": "Injured Reserve",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "James Williams Sr.",
-    "pos": "LB",
-    "injury": "Hamstring",
-    "status": "Injured Reserve",
-    "ret": "2027-01-03"
    }
   ],
   "opp": "Titans"
@@ -1020,69 +1020,105 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T00:32:31.266Z",
+   "at": "2026-12-27T06:59:54.973Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T00:32:31.266Z"
+   "at": "2026-12-27T06:59:54.973Z"
   }
  },
- "nflverseTried": "2026-12-26T16:13:20.165Z"
+ "nflverseTried": "2026-12-27T06:59:54.973Z"
 }
