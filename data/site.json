@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-27T08:00:22.399Z",
- "checked": "2026-12-27T15:09:41.824Z",
+ "checked": "2026-12-27T16:10:18.461Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -1020,68 +1020,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T15:09:41.824Z",
+   "at": "2026-12-27T16:10:18.461Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T15:09:41.824Z"
+   "at": "2026-12-27T16:10:18.461Z"
   }
  },
  "nflverseTried": "2026-12-27T06:59:54.973Z"
