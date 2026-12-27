@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T20:58:24.099Z",
- "checked": "2026-12-27T20:58:24.099Z",
+ "updated": "2026-12-27T21:09:03.028Z",
+ "checked": "2026-12-27T21:09:03.028Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -18,11 +18,14 @@
    "record": "3-11"
   },
   "tv": "Fox",
-  "state": "pre",
+  "state": "in",
   "final": false,
-  "detail": null,
+  "detail": "13:24 - 1st",
   "postponed": false,
-  "score": null,
+  "score": {
+   "us": 0,
+   "them": 0
+  },
   "win": null,
   "tie": false,
   "oppRecord": "3-11",
@@ -205,7 +208,7 @@
      "name": "Patriots",
      "location": "New England",
      "abbr": "NE",
-     "record": "8-6"
+     "record": "8-7"
     },
     "tv": "CBS",
     "state": "post",
@@ -280,7 +283,7 @@
      "name": "Jets",
      "location": "New York",
      "abbr": "NYJ",
-     "record": "5-9"
+     "record": "6-9"
     },
     "tv": "Fox",
     "state": "post",
@@ -458,11 +461,14 @@
      "record": "3-11"
     },
     "tv": "Fox",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": null,
+    "detail": "13:24 - 1st",
     "postponed": false,
-    "score": null,
+    "score": {
+     "us": 0,
+     "them": 0
+    },
     "win": null,
     "tie": false
    },
@@ -539,15 +545,15 @@
    {
     "id": "401873150",
     "date": "2026-12-27T18:00Z",
-    "state": "in",
-    "final": false,
-    "detail": "1:38 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 19,
-     "winner": false
+     "score": 22,
+     "winner": true
     },
     "home": {
      "id": "15",
@@ -555,28 +561,28 @@
      "score": 20,
      "winner": false
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins"
    },
    {
     "id": "401873152",
     "date": "2026-12-27T21:05Z",
-    "state": "pre",
+    "state": "in",
     "final": false,
-    "detail": "12/27 - 4:05 PM EST",
+    "detail": "13:24 - 1st",
     "postponed": false,
     "away": {
      "id": "10",
      "abbr": "TEN",
-     "score": null,
+     "score": 0,
      "winner": false
     },
     "home": {
      "id": "13",
      "abbr": "LV",
-     "score": null,
+     "score": 0,
      "winner": false
     },
-    "link": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders"
+    "link": null
    },
    {
     "id": "401873153",
@@ -713,25 +719,36 @@
     "us": false
    },
    {
-    "id": "17",
-    "name": "New England",
-    "w": 8,
-    "l": 6,
-    "t": 0,
-    "pct": ".571",
-    "seed": 7,
-    "diff": "+8",
-    "us": false
-   },
-   {
     "id": "5",
     "name": "Cleveland",
     "w": 8,
     "l": 6,
     "t": 0,
     "pct": ".571",
-    "seed": 8,
+    "seed": 7,
     "diff": "-12",
+    "us": false
+   },
+   {
+    "id": "17",
+    "name": "New England",
+    "w": 8,
+    "l": 7,
+    "t": 0,
+    "pct": ".533",
+    "seed": 8,
+    "diff": "-26",
+    "us": false
+   },
+   {
+    "id": "20",
+    "name": "NY Jets",
+    "w": 6,
+    "l": 9,
+    "t": 0,
+    "pct": ".400",
+    "seed": 9,
+    "diff": "+7",
     "us": false
    },
    {
@@ -741,7 +758,7 @@
     "l": 9,
     "t": 0,
     "pct": ".400",
-    "seed": 9,
+    "seed": 10,
     "diff": "+32",
     "us": false
    },
@@ -752,20 +769,9 @@
     "l": 9,
     "t": 0,
     "pct": ".357",
-    "seed": 10,
+    "seed": 11,
     "diff": "-73",
     "us": true
-   },
-   {
-    "id": "20",
-    "name": "NY Jets",
-    "w": 5,
-    "l": 9,
-    "t": 0,
-    "pct": ".357",
-    "seed": 11,
-    "diff": "-27",
-    "us": false
    },
    {
     "id": "33",
@@ -875,18 +881,6 @@
      "rank": "20th"
     },
     "higher": true
-   },
-   {
-    "label": "Yards allowed",
-    "us": {
-     "v": 390.9,
-     "rank": null
-    },
-    "them": {
-     "v": 392.6,
-     "rank": null
-    },
-    "higher": false
    },
    {
     "label": "Points allowed",
@@ -1047,104 +1041,91 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "1,067",
+   "value": "21",
    "unit": "YDS",
-   "line": "86/146, 6 TD, 2 INT"
+   "line": "3/3"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "594",
+   "value": "5",
    "unit": "YDS",
-   "line": "179 CAR, 1 TD"
+   "line": "1 CAR"
   },
   {
    "cat": "Receiving Yards",
    "name": "Brock Bowers",
-   "value": "841",
+   "value": "14",
    "unit": "YDS",
-   "line": "62 REC, 6 TD"
-  },
-  {
-   "cat": "Sacks",
-   "name": "Maxx Crosby",
-   "value": "5.5",
-   "unit": "SACKS",
-   "line": "5.5"
-  },
-  {
-   "cat": "Tackles",
-   "name": "Nakobe Dean",
-   "value": "148",
-   "unit": "TOT",
-   "line": "148"
+   "line": "1 REC"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "news: RaidersBeat": {
-   "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "ok": false,
+   "at": "2026-12-27T21:09:03.028Z",
+   "error": "520 https://raidersbeat.com/feed/"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T20:58:24.099Z",
+   "at": "2026-12-27T21:09:03.028Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T20:58:24.099Z"
+   "at": "2026-12-27T21:09:03.028Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
