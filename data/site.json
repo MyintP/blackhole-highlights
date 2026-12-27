@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T22:28:59.034Z",
- "checked": "2026-12-27T22:28:59.034Z",
+ "updated": "2026-12-27T22:39:25.516Z",
+ "checked": "2026-12-27T22:39:25.516Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -20,7 +20,7 @@
   "tv": "Fox",
   "state": "in",
   "final": false,
-  "detail": "Halftime",
+  "detail": "13:31 - 3rd",
   "postponed": false,
   "score": {
    "us": 13,
@@ -463,7 +463,7 @@
     "tv": "Fox",
     "state": "in",
     "final": false,
-    "detail": "Halftime",
+    "detail": "13:31 - 3rd",
     "postponed": false,
     "score": {
      "us": 13,
@@ -568,7 +568,7 @@
     "date": "2026-12-27T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "Halftime",
+    "detail": "13:31 - 3rd",
     "postponed": false,
     "away": {
      "id": "10",
@@ -589,7 +589,7 @@
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "2:13 - 2nd",
+    "detail": "Halftime",
     "postponed": false,
     "away": {
      "id": "25",
@@ -1039,7 +1039,7 @@
     "pos": "CB",
     "injury": "Concussion",
     "status": "Questionable",
-    "ret": "2026-12-27"
+    "ret": "2027-01-03"
    },
    {
     "name": "Alontae Taylor",
@@ -1083,76 +1083,76 @@
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "5",
+   "value": "6",
    "unit": "TOT",
-   "line": "4 SOLO"
+   "line": "5 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T22:28:59.034Z",
+   "at": "2026-12-27T22:39:25.516Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T22:28:59.034Z"
+   "at": "2026-12-27T22:39:25.516Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
