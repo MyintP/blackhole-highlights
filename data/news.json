@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-27T20:37:34.071Z",
+ "updated": "2026-12-27T20:48:00.137Z",
  "items": [
+  {
+   "id": "ye0dqb",
+   "title": "Live Game Updates: Raiders vs. Titans | Week 16",
+   "link": "https://www.raiders.com/news/nfl-raiders-vs-titans-live-game-updates-week-16-2026-season",
+   "src": "Raiders.com",
+   "date": "2026-12-27T20:45:06.000Z",
+   "kind": "Official",
+   "cat": "Games",
+   "desc": "Follow along for live updates during the game.",
+   "author": null,
+   "also": [
+    {
+     "id": "rzr804",
+     "title": "LIVE UPDATES: Raiders host Titans in final home game of the season",
+     "link": "https://www.reviewjournal.com/sports/raiders/live-updates-raiders-host-titans-in-final-home-game-of-the-season-3931787/",
+     "src": "Las Vegas Review-Journal",
+     "date": "2026-12-27T17:00:20.000Z",
+     "kind": "Reporting"
+    }
+   ]
+  },
   {
    "id": "ao9p5a",
    "title": "Las Vegas Raiders discussion: Week 16 live chat during Titans game",
@@ -77,17 +98,6 @@
    "cat": "Games",
    "desc": "The Raiders (5-9) are looking to snap a two-game losing streak after falling 31-30 to the Denver Broncos last week. Las Vegas has lost nine of its past 11 games following a 3-0 start to the season.",
    "author": "Las Vegas Review-Journal"
-  },
-  {
-   "id": "rzr804",
-   "title": "LIVE UPDATES: Raiders host Titans in final home game of the season",
-   "link": "https://www.reviewjournal.com/sports/raiders/live-updates-raiders-host-titans-in-final-home-game-of-the-season-3931787/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-12-27T17:00:20.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "The Las Vegas Raiders look to snap a six-game home losing streak when they host the Tennessee Titans on Sunday at Allegiant Stadium. Check back for updates.",
-   "author": "David Schoen"
   },
   {
    "id": "1ydovnc",
