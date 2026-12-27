@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T23:10:50.490Z",
+ "updated": "2026-12-27T23:52:44.317Z",
  "items": [
+  {
+   "id": "1fnn1fp",
+   "title": "Raiders lose O-line anchor, 3 others to injury against Titans",
+   "link": "https://www.reviewjournal.com/sports/raiders/raiders-lose-o-line-anchor-3-others-to-injury-against-titans-3931856/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-27T23:32:15.000Z",
+   "kind": "Reporting",
+   "cat": "Injuries",
+   "desc": "The Las Vegas Raiders have already lost four players to injury on Sunday in a game they are leading the Tennessee Titans in the third quarter at Allegiant Stadium.",
+   "author": "Adam Hill"
+  },
   {
    "id": "1su20sd",
    "title": "Injuries piling up for Raiders against Titans",
@@ -6735,17 +6746,6 @@
    "cat": "Games",
    "desc": "The Raiders will try to snap a recent skid while Denver looks to strengthen its position near the top of the division standings.",
    "author": "Las Vegas Review-Journal"
-  },
-  {
-   "id": "s535nm",
-   "title": "LIVE UPDATES: Raiders face Broncos on road, look to snap 2-game losing streak",
-   "link": "https://www.reviewjournal.com/sports/raiders/live-updates-raiders-face-broncos-on-road-look-to-snap-2-game-losing-streak-3917994/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-22T17:00:23.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "Fernando Mendoza’s first road start comes Sunday when the Las Vegas Raiders meet the Denver Broncos. Check back for updates.",
-   "author": "David Schoen"
   }
  ]
 }

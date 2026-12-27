@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T23:42:15.113Z",
- "checked": "2026-12-27T23:42:15.113Z",
+ "updated": "2026-12-27T23:52:44.317Z",
+ "checked": "2026-12-27T23:52:44.317Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -20,11 +20,11 @@
   "tv": "Fox",
   "state": "in",
   "final": false,
-  "detail": "6:49 - 4th",
+  "detail": "2:51 - 4th",
   "postponed": false,
   "score": {
    "us": 16,
-   "them": 3
+   "them": 10
   },
   "win": null,
   "tie": false,
@@ -463,11 +463,11 @@
     "tv": "Fox",
     "state": "in",
     "final": false,
-    "detail": "6:49 - 4th",
+    "detail": "2:51 - 4th",
     "postponed": false,
     "score": {
      "us": 16,
-     "them": 3
+     "them": 10
     },
     "win": null,
     "tie": false
@@ -568,12 +568,12 @@
     "date": "2026-12-27T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "6:49 - 4th",
+    "detail": "2:51 - 4th",
     "postponed": false,
     "away": {
      "id": "10",
      "abbr": "TEN",
-     "score": 3,
+     "score": 10,
      "winner": false
     },
     "home": {
@@ -589,7 +589,7 @@
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "10:36 - 4th",
+    "detail": "4:07 - 4th",
     "postponed": false,
     "away": {
      "id": "25",
@@ -600,7 +600,7 @@
     "home": {
      "id": "12",
      "abbr": "KC",
-     "score": 13,
+     "score": 20,
      "winner": false
     },
     "link": null
@@ -963,13 +963,6 @@
     "ret": "2027-01-03"
    },
    {
-    "name": "Kwity Paye",
-    "pos": "DE",
-    "injury": "Oblique",
-    "status": "Questionable",
-    "ret": "2026-12-27"
-   },
-   {
     "name": "Tyler Linderbaum",
     "pos": "C",
     "injury": "Elbow",
@@ -1090,9 +1083,9 @@
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "83",
+   "value": "101",
    "unit": "YDS",
-   "line": "16 CAR, 1 TD"
+   "line": "19 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
@@ -1111,77 +1104,76 @@
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "11",
+   "value": "13",
    "unit": "TOT",
-   "line": "7 SOLO"
+   "line": "9 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "news: RaidersBeat": {
-   "ok": false,
-   "at": "2026-12-27T23:42:15.113Z",
-   "error": "520 https://raidersbeat.com/feed/"
+   "ok": true,
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T23:42:15.113Z",
+   "at": "2026-12-27T23:52:44.317Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T23:42:15.113Z"
+   "at": "2026-12-27T23:52:44.317Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
