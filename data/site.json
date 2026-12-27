@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T23:10:50.490Z",
- "checked": "2026-12-27T23:10:50.490Z",
+ "updated": "2026-12-27T23:21:15.541Z",
+ "checked": "2026-12-27T23:21:15.541Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -20,11 +20,11 @@
   "tv": "Fox",
   "state": "in",
   "final": false,
-  "detail": "2:17 - 3rd",
+  "detail": "15:00 - 4th",
   "postponed": false,
   "score": {
    "us": 16,
-   "them": 0
+   "them": 3
   },
   "win": null,
   "tie": false,
@@ -463,11 +463,11 @@
     "tv": "Fox",
     "state": "in",
     "final": false,
-    "detail": "2:17 - 3rd",
+    "detail": "15:00 - 4th",
     "postponed": false,
     "score": {
      "us": 16,
-     "them": 0
+     "them": 3
     },
     "win": null,
     "tie": false
@@ -568,12 +568,12 @@
     "date": "2026-12-27T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "2:17 - 3rd",
+    "detail": "15:00 - 4th",
     "postponed": false,
     "away": {
      "id": "10",
      "abbr": "TEN",
-     "score": 0,
+     "score": 3,
      "winner": false
     },
     "home": {
@@ -589,7 +589,7 @@
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "5:12 - 3rd",
+    "detail": "2:08 - 3rd",
     "postponed": false,
     "away": {
      "id": "25",
@@ -956,18 +956,18 @@
     "ret": "2027-01-03"
    },
    {
-    "name": "Ian Thomas",
-    "pos": "TE",
-    "injury": "Head",
-    "status": "Questionable",
-    "ret": "2026-12-27"
-   },
-   {
     "name": "Tyler Linderbaum",
     "pos": "C",
     "injury": "Elbow",
     "status": "Questionable",
-    "ret": "2026-12-27"
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Ian Thomas",
+    "pos": "TE",
+    "injury": "Head",
+    "status": "Questionable",
+    "ret": "2027-01-03"
    },
    {
     "name": "Taron Johnson",
@@ -1078,7 +1078,7 @@
    "name": "Fernando Mendoza",
    "value": "186",
    "unit": "YDS",
-   "line": "25/27"
+   "line": "25/30"
   },
   {
    "cat": "Rushing Yards",
@@ -1106,74 +1106,74 @@
    "name": "Nakobe Dean",
    "value": "10",
    "unit": "TOT",
-   "line": "6 SOLO"
+   "line": "7 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T23:10:50.490Z",
+   "at": "2026-12-27T23:21:15.541Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T23:10:50.490Z"
+   "at": "2026-12-27T23:21:15.541Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
