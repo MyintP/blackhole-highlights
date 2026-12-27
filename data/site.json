@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T21:36:48.769Z",
- "checked": "2026-12-27T21:36:48.769Z",
+ "updated": "2026-12-27T21:47:14.143Z",
+ "checked": "2026-12-27T21:47:14.143Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -20,7 +20,7 @@
   "tv": "Fox",
   "state": "in",
   "final": false,
-  "detail": "1:18 - 1st",
+  "detail": "13:13 - 2nd",
   "postponed": false,
   "score": {
    "us": 3,
@@ -463,7 +463,7 @@
     "tv": "Fox",
     "state": "in",
     "final": false,
-    "detail": "1:18 - 1st",
+    "detail": "13:13 - 2nd",
     "postponed": false,
     "score": {
      "us": 3,
@@ -568,7 +568,7 @@
     "date": "2026-12-27T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "1:18 - 1st",
+    "detail": "13:13 - 2nd",
     "postponed": false,
     "away": {
      "id": "10",
@@ -589,7 +589,7 @@
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "8:13 - 1st",
+    "detail": "4:50 - 1st",
     "postponed": false,
     "away": {
      "id": "25",
@@ -1041,23 +1041,23 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "71",
+   "value": "100",
    "unit": "YDS",
-   "line": "10/11"
+   "line": "13/14"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "22",
+   "value": "47",
    "unit": "YDS",
-   "line": "5 CAR"
+   "line": "7 CAR"
   },
   {
    "cat": "Receiving Yards",
    "name": "Ian Thomas",
-   "value": "40",
+   "value": "49",
    "unit": "YDS",
-   "line": "4 REC"
+   "line": "5 REC"
   },
   {
    "cat": "Tackles",
@@ -1070,68 +1070,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T21:36:48.769Z",
+   "at": "2026-12-27T21:47:14.143Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T21:36:48.769Z"
+   "at": "2026-12-27T21:47:14.143Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
