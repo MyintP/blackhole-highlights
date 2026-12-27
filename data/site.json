@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T19:04:09.876Z",
- "checked": "2026-12-27T19:04:09.876Z",
+ "updated": "2026-12-27T19:14:39.200Z",
+ "checked": "2026-12-27T19:14:39.200Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -541,12 +541,12 @@
     "date": "2026-12-27T18:00Z",
     "state": "in",
     "final": false,
-    "detail": "5:57 - 2nd",
+    "detail": "2:49 - 2nd",
     "postponed": false,
     "away": {
      "id": "24",
      "abbr": "LAC",
-     "score": 6,
+     "score": 12,
      "winner": false
     },
     "home": {
@@ -1020,104 +1020,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T19:04:09.876Z",
+   "at": "2026-12-27T19:14:39.200Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T19:04:09.876Z"
+   "at": "2026-12-27T19:14:39.200Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
