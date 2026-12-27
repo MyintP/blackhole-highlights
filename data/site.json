@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T21:57:40.774Z",
- "checked": "2026-12-27T21:57:40.774Z",
+ "updated": "2026-12-27T22:08:06.012Z",
+ "checked": "2026-12-27T22:08:06.012Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -20,7 +20,7 @@
   "tv": "Fox",
   "state": "in",
   "final": false,
-  "detail": "8:07 - 2nd",
+  "detail": "3:18 - 2nd",
   "postponed": false,
   "score": {
    "us": 10,
@@ -463,7 +463,7 @@
     "tv": "Fox",
     "state": "in",
     "final": false,
-    "detail": "8:07 - 2nd",
+    "detail": "3:18 - 2nd",
     "postponed": false,
     "score": {
      "us": 10,
@@ -568,7 +568,7 @@
     "date": "2026-12-27T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "8:07 - 2nd",
+    "detail": "3:18 - 2nd",
     "postponed": false,
     "away": {
      "id": "10",
@@ -589,7 +589,7 @@
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "1:10 - 1st",
+    "detail": "11:13 - 2nd",
     "postponed": false,
     "away": {
      "id": "25",
@@ -600,7 +600,7 @@
     "home": {
      "id": "12",
      "abbr": "KC",
-     "score": 0,
+     "score": 3,
      "winner": false
     },
     "link": null
@@ -1037,7 +1037,7 @@
    {
     "name": "Cor'Dale Flott",
     "pos": "CB",
-    "injury": "Head",
+    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2026-12-27"
    },
@@ -1062,9 +1062,9 @@
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "54",
+   "value": "59",
    "unit": "YDS",
-   "line": "8 CAR, 1 TD"
+   "line": "9 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
@@ -1083,76 +1083,76 @@
   {
    "cat": "Tackles",
    "name": "Adam Butler",
-   "value": "2",
+   "value": "4",
    "unit": "TOT",
-   "line": "2 SOLO"
+   "line": "3 SOLO"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T21:57:40.774Z",
+   "at": "2026-12-27T22:08:06.012Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T21:57:40.774Z"
+   "at": "2026-12-27T22:08:06.012Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
