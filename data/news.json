@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:48:00.137Z",
+ "updated": "2026-12-27T21:36:48.769Z",
  "items": [
   {
    "id": "ye0dqb",
@@ -19,6 +19,14 @@
      "src": "Las Vegas Review-Journal",
      "date": "2026-12-27T17:00:20.000Z",
      "kind": "Reporting"
+    },
+    {
+     "id": "1lut6hp",
+     "title": "Las Vegas Raiders-Tennessee Titans live updates",
+     "link": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/148412/las-vegas-raiders-tennessee-titans-live-updates-week-16",
+     "src": "Silver & Black Pride",
+     "date": "2026-12-27T21:18:34.000Z",
+     "kind": "Opinion"
     }
    ]
   },
