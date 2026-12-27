@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T23:21:15.541Z",
- "checked": "2026-12-27T23:21:15.541Z",
+ "updated": "2026-12-27T23:31:37.184Z",
+ "checked": "2026-12-27T23:31:37.184Z",
  "season": 2026,
  "record": "5-9",
  "divisionPlace": "3rd in AFC West",
@@ -20,7 +20,7 @@
   "tv": "Fox",
   "state": "in",
   "final": false,
-  "detail": "15:00 - 4th",
+  "detail": "11:19 - 4th",
   "postponed": false,
   "score": {
    "us": 16,
@@ -463,7 +463,7 @@
     "tv": "Fox",
     "state": "in",
     "final": false,
-    "detail": "15:00 - 4th",
+    "detail": "11:19 - 4th",
     "postponed": false,
     "score": {
      "us": 16,
@@ -568,7 +568,7 @@
     "date": "2026-12-27T21:05Z",
     "state": "in",
     "final": false,
-    "detail": "15:00 - 4th",
+    "detail": "11:19 - 4th",
     "postponed": false,
     "away": {
      "id": "10",
@@ -589,7 +589,7 @@
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "2:08 - 3rd",
+    "detail": "15:00 - 4th",
     "postponed": false,
     "away": {
      "id": "25",
@@ -900,6 +900,13 @@
   "gameId": "401873152",
   "us": [
    {
+    "name": "Ian Thomas",
+    "pos": "TE",
+    "injury": "Head",
+    "status": "Out",
+    "ret": "2027-01-03"
+   },
+   {
     "name": "Mike Washington Jr.",
     "pos": "RB",
     "injury": "Concussion",
@@ -956,16 +963,16 @@
     "ret": "2027-01-03"
    },
    {
+    "name": "Kwity Paye",
+    "pos": "DE",
+    "injury": "Oblique",
+    "status": "Questionable",
+    "ret": "2026-12-27"
+   },
+   {
     "name": "Tyler Linderbaum",
     "pos": "C",
     "injury": "Elbow",
-    "status": "Questionable",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Ian Thomas",
-    "pos": "TE",
-    "injury": "Head",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
@@ -1083,9 +1090,9 @@
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "82",
+   "value": "83",
    "unit": "YDS",
-   "line": "14 CAR, 1 TD"
+   "line": "15 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
@@ -1097,14 +1104,14 @@
   {
    "cat": "Sacks",
    "name": "Adam Butler",
-   "value": "1",
+   "value": "2",
    "unit": "SACKS",
-   "line": "1"
+   "line": "2"
   },
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "10",
+   "value": "11",
    "unit": "TOT",
    "line": "7 SOLO"
   }
@@ -1112,68 +1119,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T23:21:15.541Z",
+   "at": "2026-12-27T23:31:37.184Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T23:21:15.541Z"
+   "at": "2026-12-27T23:31:37.184Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
