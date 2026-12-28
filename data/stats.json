@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:13:28.457Z",
+ "updated": "2026-12-28T00:23:52.112Z",
  "season": 2026,
  "team": [
   {
@@ -97,8 +97,8 @@
      "name": "Fernando Mendoza",
      "pos": "QB",
      "link": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza",
-     "value": 1067,
-     "line": "1,067"
+     "value": 1308,
+     "line": "1,308"
     },
     {
      "id": "4260394",
@@ -135,24 +135,24 @@
      "name": "Ashton Jeanty",
      "pos": "RB",
      "link": "https://www.espn.com/nfl/player/_/id/4890973/ashton-jeanty",
-     "value": 594,
-     "line": "594"
+     "value": 695,
+     "line": "695"
     },
     {
      "id": "4686658",
      "name": "Mike Washington Jr.",
      "pos": "RB",
      "link": "https://www.espn.com/nfl/player/_/id/4686658/mike-washington-jr",
-     "value": 481,
-     "line": "481"
+     "value": 509,
+     "line": "509"
     },
     {
      "id": "4837248",
      "name": "Fernando Mendoza",
      "pos": "QB",
      "link": "https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza",
-     "value": 146,
-     "line": "146"
+     "value": 162,
+     "line": "162"
     },
     {
      "id": "4366963",
@@ -163,18 +163,18 @@
      "line": "11"
     },
     {
-     "id": "4429086",
-     "name": "Michael Mayer",
-     "pos": "TE",
-     "link": "https://www.espn.com/nfl/player/_/id/4429086/michael-mayer",
-     "value": 2,
-     "line": "2"
-    },
-    {
      "id": "4432665",
      "name": "Brock Bowers",
      "pos": "TE",
      "link": "https://www.espn.com/nfl/player/_/id/4432665/brock-bowers",
+     "value": 3,
+     "line": "3"
+    },
+    {
+     "id": "4429086",
+     "name": "Michael Mayer",
+     "pos": "TE",
+     "link": "https://www.espn.com/nfl/player/_/id/4429086/michael-mayer",
      "value": 2,
      "line": "2"
     },
@@ -197,24 +197,24 @@
      "name": "Brock Bowers",
      "pos": "TE",
      "link": "https://www.espn.com/nfl/player/_/id/4432665/brock-bowers",
-     "value": 841,
-     "line": "841"
-    },
-    {
-     "id": "4428718",
-     "name": "Tre Tucker",
-     "pos": "WR",
-     "link": "https://www.espn.com/nfl/player/_/id/4428718/tre-tucker",
-     "value": 709,
-     "line": "709"
+     "value": 940,
+     "line": "940"
     },
     {
      "id": "4890973",
      "name": "Ashton Jeanty",
      "pos": "RB",
      "link": "https://www.espn.com/nfl/player/_/id/4890973/ashton-jeanty",
-     "value": 688,
-     "line": "688"
+     "value": 744,
+     "line": "744"
+    },
+    {
+     "id": "4428718",
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "link": "https://www.espn.com/nfl/player/_/id/4428718/tre-tucker",
+     "value": 717,
+     "line": "717"
     },
     {
      "id": "4429086",
@@ -233,20 +233,20 @@
      "line": "212"
     },
     {
-     "id": "4382466",
-     "name": "Jalen Nailor",
-     "pos": "WR",
-     "link": "https://www.espn.com/nfl/player/_/id/4382466/jalen-nailor",
-     "value": 144,
-     "line": "144"
-    },
-    {
      "id": "4045305",
      "name": "Ian Thomas",
      "pos": "TE",
      "link": "https://www.espn.com/nfl/player/_/id/4045305/ian-thomas",
-     "value": 105,
-     "line": "105"
+     "value": 170,
+     "line": "170"
+    },
+    {
+     "id": "4382466",
+     "name": "Jalen Nailor",
+     "pos": "WR",
+     "link": "https://www.espn.com/nfl/player/_/id/4382466/jalen-nailor",
+     "value": 149,
+     "line": "149"
     }
    ]
   },
@@ -259,16 +259,16 @@
      "name": "Nakobe Dean",
      "pos": "LB",
      "link": "https://www.espn.com/nfl/player/_/id/4426340/nakobe-dean",
-     "value": 148,
-     "line": "148"
+     "value": 161,
+     "line": "161"
     },
     {
      "id": "4379416",
      "name": "Quay Walker",
      "pos": "LB",
      "link": "https://www.espn.com/nfl/player/_/id/4379416/quay-walker",
-     "value": 109,
-     "line": "109"
+     "value": 115,
+     "line": "115"
     },
     {
      "id": "4043169",
@@ -283,24 +283,24 @@
      "name": "Treydan Stukes",
      "pos": "S",
      "link": "https://www.espn.com/nfl/player/_/id/4697757/treydan-stukes",
-     "value": 61,
-     "line": "61"
+     "value": 67,
+     "line": "67"
     },
     {
      "id": "3121003",
      "name": "Taron Johnson",
      "pos": "CB",
      "link": "https://www.espn.com/nfl/player/_/id/3121003/taron-johnson",
-     "value": 58,
-     "line": "58"
+     "value": 59,
+     "line": "59"
     },
     {
      "id": "4259561",
      "name": "Eric Stokes",
      "pos": "CB",
      "link": "https://www.espn.com/nfl/player/_/id/4259561/eric-stokes",
-     "value": 54,
-     "line": "54"
+     "value": 56,
+     "line": "56"
     },
     {
      "id": "3916655",
@@ -315,8 +315,8 @@
      "name": "Kwity Paye",
      "pos": "DE",
      "link": "https://www.espn.com/nfl/player/_/id/4258194/kwity-paye",
-     "value": 38,
-     "line": "38"
+     "value": 39,
+     "line": "39"
     }
    ]
   },
@@ -325,20 +325,20 @@
    "label": "Sacks",
    "rows": [
     {
+     "id": "4258194",
+     "name": "Kwity Paye",
+     "pos": "DE",
+     "link": "https://www.espn.com/nfl/player/_/id/4258194/kwity-paye",
+     "value": 6,
+     "line": "6"
+    },
+    {
      "id": "3916655",
      "name": "Maxx Crosby",
      "pos": "DE",
      "link": "https://www.espn.com/nfl/player/_/id/3916655/maxx-crosby",
      "value": 5.5,
      "line": "5.5"
-    },
-    {
-     "id": "4258194",
-     "name": "Kwity Paye",
-     "pos": "DE",
-     "link": "https://www.espn.com/nfl/player/_/id/4258194/kwity-paye",
-     "value": 5,
-     "line": "5"
     },
     {
      "id": "4239719",
@@ -349,18 +349,26 @@
      "line": "3.5"
     },
     {
-     "id": "4379416",
-     "name": "Quay Walker",
-     "pos": "LB",
-     "link": "https://www.espn.com/nfl/player/_/id/4379416/quay-walker",
-     "value": 2.5,
-     "line": "2.5"
-    },
-    {
      "id": "4426340",
      "name": "Nakobe Dean",
      "pos": "LB",
      "link": "https://www.espn.com/nfl/player/_/id/4426340/nakobe-dean",
+     "value": 3.5,
+     "line": "3.5"
+    },
+    {
+     "id": "2972342",
+     "name": "Adam Butler",
+     "pos": "DT",
+     "link": "https://www.espn.com/nfl/player/_/id/2972342/adam-butler",
+     "value": 2.5,
+     "line": "2.5"
+    },
+    {
+     "id": "4379416",
+     "name": "Quay Walker",
+     "pos": "LB",
+     "link": "https://www.espn.com/nfl/player/_/id/4379416/quay-walker",
      "value": 2.5,
      "line": "2.5"
     },
@@ -379,14 +387,6 @@
      "link": "https://www.espn.com/nfl/player/_/id/4429109/tonka-hemingway",
      "value": 1.5,
      "line": "1.5"
-    },
-    {
-     "id": "3045172",
-     "name": "Folorunso Fatukasi",
-     "pos": "DT",
-     "link": "https://www.espn.com/nfl/player/_/id/3045172/folorunso-fatukasi",
-     "value": 1,
-     "line": "1"
     }
    ]
   },
@@ -439,6 +439,14 @@
      "name": "Nakobe Dean",
      "pos": "LB",
      "link": "https://www.espn.com/nfl/player/_/id/4426340/nakobe-dean",
+     "value": 1,
+     "line": "1"
+    },
+    {
+     "id": "4682488",
+     "name": "Dalton Johnson",
+     "pos": "S",
+     "link": "https://www.espn.com/nfl/player/_/id/4682488/dalton-johnson",
      "value": 1,
      "line": "1"
     }
