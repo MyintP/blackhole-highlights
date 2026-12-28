@@ -1,89 +1,89 @@
 {
- "updated": "2026-12-27T21:26:25.507Z",
+ "updated": "2026-12-28T00:13:28.457Z",
  "season": 2026,
  "team": [
   {
    "key": "totalPointsPerGame",
    "label": "Points per game",
-   "value": "24.2",
-   "v": 24.21,
+   "value": "23.7",
+   "v": 23.67,
    "rank": "9th"
   },
   {
    "key": "yardsPerGame",
    "label": "Total yards per game",
-   "value": "339.4",
-   "v": 339.357,
+   "value": "342.5",
+   "v": 342.533,
    "rank": "19th"
   },
   {
    "key": "passingYardsPerGame",
    "label": "Passing yards per game",
-   "value": "251.2",
-   "v": 251.214,
+   "value": "250.5",
+   "v": 250.533,
    "rank": "10th"
   },
   {
    "key": "rushingYardsPerGame",
    "label": "Rushing yards per game",
-   "value": "88.1",
-   "v": 88.1,
+   "value": "92.0",
+   "v": 92,
    "rank": "31st"
   },
   {
    "key": "yardsPerRushAttempt",
    "label": "Yards per rush",
-   "value": "3.4",
-   "v": 3.4,
+   "value": "3.5",
+   "v": 3.5,
    "rank": "T-31st"
   },
   {
    "key": "completionPct",
    "label": "Completion %",
-   "value": "62.3",
-   "v": 62.3,
+   "value": "63.7",
+   "v": 63.7,
    "rank": "24th"
   },
   {
    "key": "QBRating",
    "label": "Passer rating",
-   "value": "95.0",
-   "v": 95,
+   "value": "95.4",
+   "v": 95.4,
    "rank": "T-11th"
   },
   {
    "key": "thirdDownConvPct",
    "label": "3rd-down conversion %",
-   "value": "42.05",
-   "v": 42.051,
+   "value": "41.15",
+   "v": 41.148,
    "rank": "10th"
   },
   {
    "key": "redzoneScoringPct",
    "label": "Red-zone scoring %",
-   "value": "87.23",
-   "v": 87.23,
+   "value": "88.00",
+   "v": 88,
    "rank": "16th"
   },
   {
    "key": "turnOverDifferential",
    "label": "Turnover differential",
-   "value": "6",
-   "v": 6,
-   "rank": "T-5th"
+   "value": "7",
+   "v": 7,
+   "rank": "5th"
   },
   {
    "key": "sacks",
    "label": "Defensive sacks",
-   "value": "29",
-   "v": 29,
+   "value": "33",
+   "v": 33,
    "rank": "T-21st"
   },
   {
    "key": "interceptions",
    "label": "Interceptions",
-   "value": "11",
-   "v": 11,
+   "value": "12",
+   "v": 12,
    "rank": "T-14th"
   }
  ],

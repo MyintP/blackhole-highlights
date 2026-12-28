@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T00:03:05.788Z",
- "checked": "2026-12-28T00:03:05.788Z",
+ "updated": "2026-12-28T00:13:28.457Z",
+ "checked": "2026-12-28T00:13:28.457Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -589,7 +589,7 @@
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "3:32 - 4th",
+    "detail": "1:56 - 4th",
     "postponed": false,
     "away": {
      "id": "25",
@@ -837,7 +837,7 @@
    {
     "label": "Points / game",
     "us": {
-     "v": 24.21,
+     "v": 23.67,
      "rank": "9th"
     },
     "them": {
@@ -849,7 +849,7 @@
    {
     "label": "Total offense",
     "us": {
-     "v": 339.357,
+     "v": 342.533,
      "rank": "19th"
     },
     "them": {
@@ -861,7 +861,7 @@
    {
     "label": "Passing offense",
     "us": {
-     "v": 251.214,
+     "v": 250.533,
      "rank": "10th"
     },
     "them": {
@@ -873,7 +873,7 @@
    {
     "label": "Rushing offense",
     "us": {
-     "v": 88.1,
+     "v": 92,
      "rank": "31st"
     },
     "them": {
@@ -911,20 +911,6 @@
  "injuries": {
   "gameId": "401873168",
   "us": [
-   {
-    "name": "Ian Thomas",
-    "pos": "TE",
-    "injury": "Head",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Mike Washington Jr.",
-    "pos": "RB",
-    "injury": "Concussion",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
    {
     "name": "Maxx Crosby",
     "pos": "DE",
@@ -972,6 +958,20 @@
     "pos": "S",
     "injury": "Back",
     "status": "Out",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Ian Thomas",
+    "pos": "TE",
+    "injury": "Head",
+    "status": "Questionable",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Mike Washington Jr.",
+    "pos": "RB",
+    "injury": "Concussion",
+    "status": "Questionable",
     "ret": "2027-01-03"
    },
    {
@@ -1124,72 +1124,72 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "game 16": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-28T00:03:05.788Z",
+   "at": "2026-12-28T00:13:28.457Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-28T00:03:05.788Z"
+   "at": "2026-12-28T00:13:28.457Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
