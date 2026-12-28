@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-28T05:57:23.471Z",
+ "updated": "2026-12-28T16:15:46.873Z",
  "items": [
+  {
+   "id": "tdww05",
+   "title": "Raiders Draft Position Holds after Titans Win",
+   "link": "https://www.raidersbeat.com/raiders-draft-order/",
+   "src": "RaidersBeat",
+   "date": "2026-12-28T15:01:59.000Z",
+   "kind": "Opinion",
+   "cat": "Draft",
+   "desc": "The Raiders draft order held at No. 13 after the win over Tennessee. Here's who surrounds Las Vegas, how the tiebreaker works and the range left. The post Raiders Draft Position Holds after Titans Win appeared first on Raiders Beat .",
+   "author": "Warren Mitchell"
+  },
+  {
+   "id": "vd9fy",
+   "title": "Ashton Jeanty sparks Raiders vs. Titans with another 100-yard rushing game",
+   "link": "https://www.reviewjournal.com/sports/raiders/ashton-jeanty-sparks-raiders-vs-titans-with-another-100-yard-rushing-game-3932081/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-28T14:01:49.000Z",
+   "kind": "Reporting",
+   "cat": "Games",
+   "desc": "Raiders running back Ashton Jeanty eclipsed 100 rushing yards for the second time in his sophomore season and also put his name in some good company.",
+   "author": "Sam Gordon"
+  },
+  {
+   "id": "hkp15u",
+   "title": "Graney: The Raiders — and Rob Leonard — need more of this defense",
+   "link": "https://www.reviewjournal.com/sports/sports-columns/ed-graney/graney-the-raiders-and-rob-leonard-need-more-of-this-defense-3932071/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-28T14:01:26.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "The Raiders came to play on defense Sunday in a victory against Tennessee, perhaps making Rob Leonard’s seat as coordinator a little less warm.",
+   "author": "Ed Graney"
+  },
+  {
+   "id": "dgn82y",
+   "title": "He couldn’t fly due to a disability. His wife drove them 1,200 miles to see the Raiders",
+   "link": "https://www.reviewjournal.com/local/local-las-vegas/he-couldnt-fly-due-to-a-disability-his-wife-drove-them-1200-miles-to-see-the-raiders-3932052/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2026-12-28T14:00:22.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "Brandie and Julio Cristales made the 22-hour trek from Vancouver, British Columbia, to Las Vegas to make good on a trip to see the Raiders that was never promised.",
+   "author": "Trevor Squire"
+  },
   {
    "id": "la3doo",
    "title": "Raiders Rookie Interceptions Lead the NFL",
@@ -6682,60 +6726,6 @@
    "cat": "Games",
    "desc": "While we already know that the Denver Broncos managed to get a win in Week 11, taking down the Las Vegas Raiders 38-24 on Sunday, the Broncos are still in a tight battle for first place in the AFC West with the Kansas City Chiefs. Also, we have to take a peek ",
    "author": "Matt Holder"
-  },
-  {
-   "id": "3tm7qf",
-   "title": "Graney: Second version of Fernando Mendoza better than the first",
-   "link": "https://www.reviewjournal.com/sports/sports-columns/ed-graney/graney-second-version-of-fernando-mendoza-better-than-the-first-3918312/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-23T14:01:17.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "Rookie quarterback Fernando Mendoza took a step forward in his second NFL start for the Las Vegas Raiders, despite a costly interception that sealed a loss to Denver.",
-   "author": "Ed Graney"
-  },
-  {
-   "id": "bcbu4c",
-   "title": "Fernando Mendoza feeling ‘more comfortable’ in 2nd Raiders start",
-   "link": "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-feeling-more-comfortable-in-2nd-raiders-start-3918308/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-23T14:01:03.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "In completing 18 of 37 passes for 267 yards, Fernando Mendoza helped the Raiders rally from a 17-point deficit and gave them the chance for a late-game tie.",
-   "author": "Sam Gordon"
-  },
-  {
-   "id": "jlha9a",
-   "title": "Despite loss to Broncos, Fernando Mendoza settling in as Raiders' starting QB",
-   "link": "https://www.espn.com/nfl/story/_/id/50569797/fernando-mendoza-settling-raiders-starting-quarterback",
-   "src": "ESPN",
-   "date": "2026-11-23T05:08:33.000Z",
-   "kind": "Reporting",
-   "cat": "Games",
-   "desc": "Fernando Mendoza, making his second start for the Raiders, had good and bad moments Sunday at Denver. He completed 18 of 37 passes for 267 yards and three touchdowns but was sacked five times and pressured 16 times, and threw a game-sealing pick-six.",
-   "author": null,
-   "also": [
-    {
-     "id": "w0oqzi",
-     "title": "Fernando Mendoza shows growth despite Las Vegas Raiders’ Week 11 loss to Denver Broncos",
-     "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147168/raiders-broncos-winners-losers-week-11-fernando-mendoza",
-     "src": "Silver & Black Pride",
-     "date": "2026-11-23T20:05:00.000Z",
-     "kind": "Opinion"
-    }
-   ]
-  },
-  {
-   "id": "gvttua",
-   "title": "Vegas Sports Sunday: Broncos outlast Raiders, Mendoza throws 3 TDs",
-   "link": "https://www.reviewjournal.com/sports/raiders/vegas-sports-sunday-broncos-outlast-raiders-mendoza-throws-3-tds-3918234/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-23T04:10:55.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "In this episode of Vegas Sports Sunday, the Review-Journal’s Dominic Lavoie and Heidi Fang recap the Raiders’ 38-24 loss to the Denver Broncos and break down Fernando Mendoza’s second NFL start.",
-   "author": "Las Vegas Review-Journal"
   }
  ]
 }
