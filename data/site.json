@@ -1,10 +1,37 @@
 {
- "updated": "2026-12-27T23:52:44.317Z",
- "checked": "2026-12-27T23:52:44.317Z",
+ "updated": "2026-12-28T00:03:05.788Z",
+ "checked": "2026-12-28T00:03:05.788Z",
  "season": 2026,
- "record": "5-9",
+ "record": "6-9",
  "divisionPlace": "3rd in AFC West",
  "next": {
+  "id": "401873168",
+  "week": 17,
+  "date": "2027-01-03T21:05Z",
+  "timeTBD": false,
+  "home": false,
+  "opp": {
+   "id": "22",
+   "name": "Cardinals",
+   "location": "Arizona",
+   "abbr": "ARI",
+   "record": "4-11"
+  },
+  "tv": "CBS",
+  "state": "pre",
+  "final": false,
+  "detail": null,
+  "postponed": false,
+  "score": null,
+  "win": null,
+  "tie": false,
+  "oppRecord": "4-11",
+  "venue": {
+   "name": "State Farm Stadium",
+   "city": "Glendale"
+  }
+ },
+ "last": {
   "id": "401873152",
   "week": 16,
   "date": "2026-12-27T21:05Z",
@@ -15,84 +42,57 @@
    "name": "Titans",
    "location": "Tennessee",
    "abbr": "TEN",
-   "record": "3-11"
+   "record": "3-12"
   },
   "tv": "Fox",
-  "state": "in",
-  "final": false,
-  "detail": "2:51 - 4th",
-  "postponed": false,
-  "score": {
-   "us": 16,
-   "them": 10
-  },
-  "win": null,
-  "tie": false,
-  "oppRecord": "3-11",
-  "venue": {
-   "name": "Allegiant Stadium",
-   "city": "Las Vegas"
-  }
- },
- "last": {
-  "id": "401873137",
-  "week": 15,
-  "date": "2026-12-20T21:25Z",
-  "timeTBD": false,
-  "home": true,
-  "opp": {
-   "id": "7",
-   "name": "Broncos",
-   "location": "Denver",
-   "abbr": "DEN",
-   "record": "11-4"
-  },
-  "tv": "CBS",
   "state": "post",
   "final": true,
   "detail": null,
   "postponed": false,
   "score": {
-   "us": 30,
-   "them": 31
+   "us": 16,
+   "them": 10
   },
-  "win": false,
+  "win": true,
   "tie": false,
   "leaders": [
    {
     "cat": "Passing Yards",
     "name": "Fernando Mendoza",
-    "value": "224",
+    "value": "241",
     "unit": "YDS",
-    "line": "17/24, 2 TD, 1 INT"
+    "line": "29/35"
    },
    {
     "cat": "Rushing Yards",
-    "name": "Fernando Mendoza",
-    "value": "70",
+    "name": "Ashton Jeanty",
+    "value": "101",
     "unit": "YDS",
-    "line": "4 CAR, 1 TD"
+    "line": "19 CAR, 1 TD"
    },
    {
     "cat": "Receiving Yards",
     "name": "Brock Bowers",
-    "value": "110",
+    "value": "99",
     "unit": "YDS",
     "line": "9 REC"
    },
    {
+    "cat": "Sacks",
+    "name": "Adam Butler",
+    "value": "2",
+    "unit": "SACKS",
+    "line": "2"
+   },
+   {
     "cat": "Tackles",
     "name": "Nakobe Dean",
-    "value": "9",
+    "value": "13",
     "unit": "TOT",
-    "line": "5 SOLO"
+    "line": "9 SOLO"
    }
   ],
-  "recap": {
-   "title": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30",
-   "link": "https://www.espn.com/nfl/recap?gameId=401873137",
-   "desc": "— Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession."
-  }
+  "recap": null
  },
  "schedule": {
   "bye": 13,
@@ -458,18 +458,18 @@
      "name": "Titans",
      "location": "Tennessee",
      "abbr": "TEN",
-     "record": "3-11"
+     "record": "3-12"
     },
     "tv": "Fox",
-    "state": "in",
-    "final": false,
-    "detail": "2:51 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": null,
     "postponed": false,
     "score": {
      "us": 16,
      "them": 10
     },
-    "win": null,
+    "win": true,
     "tie": false
    },
    {
@@ -566,9 +566,9 @@
    {
     "id": "401873152",
     "date": "2026-12-27T21:05Z",
-    "state": "in",
-    "final": false,
-    "detail": "2:51 - 4th",
+    "state": "post",
+    "final": true,
+    "detail": "Final",
     "postponed": false,
     "away": {
      "id": "10",
@@ -580,16 +580,16 @@
      "id": "13",
      "abbr": "LV",
      "score": 16,
-     "winner": false
+     "winner": true
     },
-    "link": null
+    "link": "https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders"
    },
    {
     "id": "401873153",
     "date": "2026-12-27T21:25Z",
     "state": "in",
     "final": false,
-    "detail": "4:07 - 4th",
+    "detail": "3:32 - 4th",
     "postponed": false,
     "away": {
      "id": "25",
@@ -633,11 +633,11 @@
    {
     "id": "13",
     "name": "Las Vegas",
-    "w": 5,
+    "w": 6,
     "l": 9,
     "t": 0,
-    "pct": ".357",
-    "diff": "-73",
+    "pct": ".400",
+    "diff": "-67",
     "us": true
    },
    {
@@ -752,13 +752,24 @@
     "us": false
    },
    {
+    "id": "13",
+    "name": "Las Vegas",
+    "w": 6,
+    "l": 9,
+    "t": 0,
+    "pct": ".400",
+    "seed": 10,
+    "diff": "-67",
+    "us": true
+   },
+   {
     "id": "34",
     "name": "Houston",
     "w": 6,
     "l": 9,
     "t": 0,
     "pct": ".400",
-    "seed": 10,
+    "seed": 11,
     "diff": "+32",
     "us": false
    },
@@ -769,20 +780,9 @@
     "l": 9,
     "t": 1,
     "pct": ".367",
-    "seed": 11,
+    "seed": 12,
     "diff": "-53",
     "us": false
-   },
-   {
-    "id": "13",
-    "name": "Las Vegas",
-    "w": 5,
-    "l": 9,
-    "t": 0,
-    "pct": ".357",
-    "seed": 12,
-    "diff": "-73",
-    "us": true
    },
    {
     "id": "11",
@@ -796,25 +796,25 @@
     "us": false
    },
    {
-    "id": "10",
-    "name": "Tennessee",
-    "w": 3,
-    "l": 11,
-    "t": 0,
-    "pct": ".214",
-    "seed": 14,
-    "diff": "-104",
-    "us": false
-   },
-   {
     "id": "24",
     "name": "LA Chargers",
     "w": 3,
     "l": 12,
     "t": 0,
     "pct": ".200",
-    "seed": 15,
+    "seed": 14,
     "diff": "-116",
+    "us": false
+   },
+   {
+    "id": "10",
+    "name": "Tennessee",
+    "w": 3,
+    "l": 12,
+    "t": 0,
+    "pct": ".200",
+    "seed": 15,
+    "diff": "-110",
     "us": false
    },
    {
@@ -831,8 +831,8 @@
   ]
  },
  "matchup": {
-  "gameId": "401873152",
-  "opp": "Titans",
+  "gameId": "401873168",
+  "opp": "Cardinals",
   "rows": [
    {
     "label": "Points / game",
@@ -841,8 +841,8 @@
      "rank": "9th"
     },
     "them": {
-     "v": 20.57,
-     "rank": "23rd"
+     "v": 18.47,
+     "rank": "29th"
     },
     "higher": true
    },
@@ -853,8 +853,8 @@
      "rank": "19th"
     },
     "them": {
-     "v": 322.714,
-     "rank": "26th"
+     "v": 323.933,
+     "rank": "24th"
     },
     "higher": true
    },
@@ -865,8 +865,8 @@
      "rank": "10th"
     },
     "them": {
-     "v": 214.643,
-     "rank": "27th"
+     "v": 217.267,
+     "rank": "21st"
     },
     "higher": true
    },
@@ -877,27 +877,39 @@
      "rank": "31st"
     },
     "them": {
-     "v": 108.1,
-     "rank": "20th"
+     "v": 106.7,
+     "rank": "T-24th"
     },
     "higher": true
    },
    {
+    "label": "Yards allowed",
+    "us": {
+     "v": 390.9,
+     "rank": null
+    },
+    "them": {
+     "v": 364.1,
+     "rank": null
+    },
+    "higher": false
+   },
+   {
     "label": "Points allowed",
     "us": {
-     "v": 29.428571428571427,
+     "v": 28.133333333333333,
      "rank": "30th"
     },
     "them": {
-     "v": 28,
-     "rank": "29th"
+     "v": 30.933333333333334,
+     "rank": "32nd"
     },
     "higher": false
    }
   ]
  },
  "injuries": {
-  "gameId": "401873152",
+  "gameId": "401873168",
   "us": [
    {
     "name": "Ian Thomas",
@@ -979,201 +991,205 @@
   ],
   "them": [
    {
-    "name": "Chandler Zavala",
-    "pos": "G",
+    "name": "Wydett Williams Jr.",
+    "pos": "S",
+    "injury": "Knee",
+    "status": "Out",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Lake McRee",
+    "pos": "TE",
     "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2027-01-03"
    },
    {
-    "name": "Carnell Tate",
-    "pos": "WR",
-    "injury": "Ankle",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Corey Thornton",
-    "pos": "CB",
+    "name": "Evan Hull",
+    "pos": "RB",
     "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2027-01-03"
    },
    {
-    "name": "Truman Jones",
-    "pos": "DE",
-    "injury": "Hamstring",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "John Franklin-Myers",
-    "pos": "DE",
-    "injury": "Concussion",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "DeMonte Capehart",
-    "pos": "DT",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Brandon Crenshaw-Dickson",
-    "pos": "OT",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "James Williams Sr.",
+    "name": "Karson Sharar",
     "pos": "LB",
+    "injury": "Concussion",
+    "status": "Out",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Kedon Slovis",
+    "pos": "QB",
+    "injury": "Abdomen",
+    "status": "Out",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Joey Aguilar",
+    "pos": "QB",
+    "injury": "Coach's Decision",
+    "status": "Out",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Jayden Williams",
+    "pos": "OT",
+    "injury": "Knee",
+    "status": "Injured Reserve",
+    "ret": "2027-02-15"
+   },
+   {
+    "name": "L.J. Collier",
+    "pos": "DE",
+    "injury": "Knee",
+    "status": "Injured Reserve",
+    "ret": "2027-02-15"
+   },
+   {
+    "name": "Hjalte Froholdt",
+    "pos": "C",
+    "injury": "Knee",
+    "status": "Injured Reserve",
+    "ret": "2027-02-15"
+   },
+   {
+    "name": "Teagan Quitoriano",
+    "pos": "TE",
     "injury": "Hamstring",
     "status": "Injured Reserve",
-    "ret": "2027-01-03"
+    "ret": "2027-02-15"
    },
    {
-    "name": "Tommy Townsend",
-    "pos": "P",
-    "injury": "Achilles",
-    "status": "Injured Reserve",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Jackson Slater",
-    "pos": "G",
+    "name": "Josh Sweat",
+    "pos": "LB",
     "injury": "Foot",
-    "status": "Injured Reserve",
-    "ret": "2027-02-15"
-   },
-   {
-    "name": "Wan'Dale Robinson",
-    "pos": "WR",
-    "injury": "Ankle",
-    "status": "Injured Reserve",
-    "ret": "2027-02-15"
-   },
-   {
-    "name": "Cor'Dale Flott",
-    "pos": "CB",
-    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
    {
-    "name": "Alontae Taylor",
-    "pos": "CB",
-    "injury": "Concussion",
+    "name": "Jared Harrison-Hunte",
+    "pos": "DE",
+    "injury": "Hamstring",
+    "status": "Questionable",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Jon Gaines II",
+    "pos": "G",
+    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2027-01-03"
    }
   ],
-  "opp": "Titans"
+  "opp": "Cardinals"
  },
  "leaders": [
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "227",
+   "value": "1,067",
    "unit": "YDS",
-   "line": "27/33"
+   "line": "86/146, 6 TD, 2 INT"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "101",
+   "value": "594",
    "unit": "YDS",
-   "line": "19 CAR, 1 TD"
+   "line": "179 CAR, 1 TD"
   },
   {
    "cat": "Receiving Yards",
    "name": "Brock Bowers",
-   "value": "85",
+   "value": "841",
    "unit": "YDS",
-   "line": "7 REC"
+   "line": "62 REC, 6 TD"
   },
   {
    "cat": "Sacks",
-   "name": "Adam Butler",
-   "value": "2",
+   "name": "Maxx Crosby",
+   "value": "5.5",
    "unit": "SACKS",
-   "line": "2"
+   "line": "5.5"
   },
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "13",
+   "value": "148",
    "unit": "TOT",
-   "line": "9 SOLO"
+   "line": "148"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
+  },
+  "game 16": {
+   "ok": true,
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-27T23:52:44.317Z",
+   "at": "2026-12-28T00:03:05.788Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-27T23:52:44.317Z"
+   "at": "2026-12-28T00:03:05.788Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"

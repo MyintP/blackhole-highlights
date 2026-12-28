@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:14:40.093Z",
+ "updated": "2026-12-28T00:03:05.788Z",
  "games": {
   "401872928": {
    "id": "401872928",
@@ -2163,6 +2163,159 @@
     "desc": "— Even Bo Nix is amazed he and his Denver Broncos teammates keep pulling off these comeback victories, but there seems to be almost an inevitably when they get the ball late and down a possession."
    },
    "attendance": 62553
+  },
+  "401873152": {
+   "id": "401873152",
+   "week": 16,
+   "date": "2026-12-27T21:05Z",
+   "home": true,
+   "opp": {
+    "id": "10",
+    "name": "Titans",
+    "location": "Tennessee",
+    "abbr": "TEN",
+    "record": "3-12"
+   },
+   "score": {
+    "us": 16,
+    "them": 10
+   },
+   "win": true,
+   "tie": false,
+   "lines": {
+    "us": [
+     3,
+     10,
+     3,
+     0
+    ],
+    "them": [
+     0,
+     0,
+     3,
+     7
+    ]
+   },
+   "box": [
+    {
+     "key": "totalYards",
+     "us": "376",
+     "them": "269"
+    },
+    {
+     "key": "netPassingYards",
+     "us": "230",
+     "them": "203"
+    },
+    {
+     "key": "rushingYards",
+     "us": "146",
+     "them": "66"
+    },
+    {
+     "key": "firstDowns",
+     "us": "21",
+     "them": "16"
+    },
+    {
+     "key": "thirdDownEff",
+     "us": "4-14",
+     "them": "6-14"
+    },
+    {
+     "key": "turnovers",
+     "us": "1",
+     "them": "2"
+    },
+    {
+     "key": "totalPenaltiesYards",
+     "us": "4-35",
+     "them": "1-5"
+    },
+    {
+     "key": "possessionTime",
+     "us": "35:40",
+     "them": "24:20"
+    }
+   ],
+   "leaders": {
+    "us": [
+     {
+      "cat": "Passing Yards",
+      "name": "Fernando Mendoza",
+      "value": "241",
+      "unit": "YDS",
+      "line": "29/35"
+     },
+     {
+      "cat": "Rushing Yards",
+      "name": "Ashton Jeanty",
+      "value": "101",
+      "unit": "YDS",
+      "line": "19 CAR, 1 TD"
+     },
+     {
+      "cat": "Receiving Yards",
+      "name": "Brock Bowers",
+      "value": "99",
+      "unit": "YDS",
+      "line": "9 REC"
+     },
+     {
+      "cat": "Sacks",
+      "name": "Adam Butler",
+      "value": "2",
+      "unit": "SACKS",
+      "line": "2"
+     },
+     {
+      "cat": "Tackles",
+      "name": "Nakobe Dean",
+      "value": "13",
+      "unit": "TOT",
+      "line": "9 SOLO"
+     }
+    ],
+    "them": [
+     {
+      "cat": "Passing Yards",
+      "name": "Cam Ward",
+      "value": "225",
+      "unit": "YDS",
+      "line": "20/35, 1 INT"
+     },
+     {
+      "cat": "Rushing Yards",
+      "name": "Tony Pollard",
+      "value": "51",
+      "unit": "YDS",
+      "line": "19 CAR, 1 TD"
+     },
+     {
+      "cat": "Receiving Yards",
+      "name": "Calvin Ridley",
+      "value": "101",
+      "unit": "YDS",
+      "line": "6 REC"
+     },
+     {
+      "cat": "Sacks",
+      "name": "Jermaine Johnson II",
+      "value": "2",
+      "unit": "SACKS",
+      "line": "2"
+     },
+     {
+      "cat": "Tackles",
+      "name": "Anthony Hill Jr.",
+      "value": "14",
+      "unit": "TOT",
+      "line": "7 SOLO"
+     }
+    ]
+   },
+   "recap": null,
+   "attendance": 62235
   }
  }
 }
