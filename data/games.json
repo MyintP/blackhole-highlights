@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:03:05.788Z",
+ "updated": "2026-12-28T05:57:23.471Z",
  "games": {
   "401872928": {
    "id": "401872928",
@@ -2314,7 +2314,11 @@
      }
     ]
    },
-   "recap": null,
+   "recap": {
+    "title": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10",
+    "link": "https://www.espn.com/nfl/recap?gameId=401873152",
+    "desc": "— Facing fourth-and-2 at the Titans 40-yard line late in the fourth quarter, Las Vegas Raiders coach Klint Kubiak put the game in the hands of rookie quarterback Fernando Mendoza."
+   },
    "attendance": 62235
   }
  }

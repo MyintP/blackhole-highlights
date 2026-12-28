@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:23:52.112Z",
+ "updated": "2026-12-28T05:57:23.471Z",
  "season": 2026,
  "team": [
   {
@@ -7,56 +7,56 @@
    "label": "Points per game",
    "value": "23.7",
    "v": 23.67,
-   "rank": "9th"
+   "rank": "13th"
   },
   {
    "key": "yardsPerGame",
    "label": "Total yards per game",
    "value": "342.5",
    "v": 342.533,
-   "rank": "19th"
+   "rank": "18th"
   },
   {
    "key": "passingYardsPerGame",
    "label": "Passing yards per game",
    "value": "250.5",
    "v": 250.533,
-   "rank": "10th"
+   "rank": "9th"
   },
   {
    "key": "rushingYardsPerGame",
    "label": "Rushing yards per game",
    "value": "92.0",
    "v": 92,
-   "rank": "31st"
+   "rank": "29th"
   },
   {
    "key": "yardsPerRushAttempt",
    "label": "Yards per rush",
    "value": "3.5",
    "v": 3.5,
-   "rank": "T-31st"
+   "rank": "T-29th"
   },
   {
    "key": "completionPct",
    "label": "Completion %",
    "value": "63.7",
    "v": 63.7,
-   "rank": "24th"
+   "rank": "17th"
   },
   {
    "key": "QBRating",
    "label": "Passer rating",
    "value": "95.4",
    "v": 95.4,
-   "rank": "T-11th"
+   "rank": "11th"
   },
   {
    "key": "thirdDownConvPct",
    "label": "3rd-down conversion %",
    "value": "41.15",
    "v": 41.148,
-   "rank": "10th"
+   "rank": "12th"
   },
   {
    "key": "redzoneScoringPct",
@@ -70,21 +70,21 @@
    "label": "Turnover differential",
    "value": "7",
    "v": 7,
-   "rank": "5th"
+   "rank": "T-4th"
   },
   {
    "key": "sacks",
    "label": "Defensive sacks",
    "value": "33",
    "v": 33,
-   "rank": "T-21st"
+   "rank": "20th"
   },
   {
    "key": "interceptions",
    "label": "Interceptions",
    "value": "12",
    "v": 12,
-   "rank": "T-14th"
+   "rank": "T-13th"
   }
  ],
  "players": [

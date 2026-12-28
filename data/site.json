@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T00:23:52.112Z",
- "checked": "2026-12-28T00:23:52.112Z",
+ "updated": "2026-12-28T05:57:23.471Z",
+ "checked": "2026-12-28T05:57:23.471Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -92,7 +92,11 @@
     "line": "9 SOLO"
    }
   ],
-  "recap": null
+  "recap": {
+   "title": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10",
+   "link": "https://www.espn.com/nfl/recap?gameId=401873152",
+   "desc": "— Facing fourth-and-2 at the Titans 40-yard line late in the fourth quarter, Las Vegas Raiders coach Klint Kubiak put the game in the hands of rookie quarterback Fernando Mendoza."
+  }
  },
  "schedule": {
   "bye": 13,
@@ -677,12 +681,12 @@
    {
     "id": "30",
     "name": "Jacksonville",
-    "w": 10,
+    "w": 11,
     "l": 4,
     "t": 0,
-    "pct": ".714",
+    "pct": ".733",
     "seed": 3,
-    "diff": "+143",
+    "diff": "+149",
     "us": false
    },
    {
@@ -838,11 +842,11 @@
     "label": "Points / game",
     "us": {
      "v": 23.67,
-     "rank": "9th"
+     "rank": "13th"
     },
     "them": {
      "v": 18.47,
-     "rank": "29th"
+     "rank": "28th"
     },
     "higher": true
    },
@@ -850,7 +854,7 @@
     "label": "Total offense",
     "us": {
      "v": 342.533,
-     "rank": "19th"
+     "rank": "18th"
     },
     "them": {
      "v": 323.933,
@@ -862,11 +866,11 @@
     "label": "Passing offense",
     "us": {
      "v": 250.533,
-     "rank": "10th"
+     "rank": "9th"
     },
     "them": {
      "v": 217.267,
-     "rank": "21st"
+     "rank": "23rd"
     },
     "higher": true
    },
@@ -874,11 +878,11 @@
     "label": "Rushing offense",
     "us": {
      "v": 92,
-     "rank": "31st"
+     "rank": "29th"
     },
     "them": {
      "v": 106.7,
-     "rank": "T-24th"
+     "rank": "20th"
     },
     "higher": true
    },
@@ -968,16 +972,16 @@
     "ret": "2027-01-03"
    },
    {
-    "name": "Mike Washington Jr.",
-    "pos": "RB",
-    "injury": "Concussion",
+    "name": "Tyler Linderbaum",
+    "pos": "C",
+    "injury": "Elbow",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
    {
-    "name": "Tyler Linderbaum",
-    "pos": "C",
-    "injury": "Elbow",
+    "name": "Mike Washington Jr.",
+    "pos": "RB",
+    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
@@ -1088,108 +1092,108 @@
   {
    "cat": "Passing Yards",
    "name": "Fernando Mendoza",
-   "value": "1,067",
+   "value": "1,308",
    "unit": "YDS",
-   "line": "86/146, 6 TD, 2 INT"
+   "line": "115/181, 6 TD, 2 INT"
   },
   {
    "cat": "Rushing Yards",
    "name": "Ashton Jeanty",
-   "value": "594",
+   "value": "695",
    "unit": "YDS",
-   "line": "179 CAR, 1 TD"
+   "line": "198 CAR, 2 TD"
   },
   {
    "cat": "Receiving Yards",
    "name": "Brock Bowers",
-   "value": "841",
+   "value": "940",
    "unit": "YDS",
-   "line": "62 REC, 6 TD"
+   "line": "71 REC, 6 TD"
   },
   {
    "cat": "Sacks",
-   "name": "Maxx Crosby",
-   "value": "5.5",
+   "name": "Kwity Paye",
+   "value": "6",
    "unit": "SACKS",
-   "line": "5.5"
+   "line": "6"
   },
   {
    "cat": "Tackles",
    "name": "Nakobe Dean",
-   "value": "148",
+   "value": "161",
    "unit": "TOT",
-   "line": "148"
+   "line": "161"
   }
  ],
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "game 16": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-28T00:23:52.112Z",
-   "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
+   "at": "2026-12-28T05:57:23.471Z",
+   "error": "503 https://www.youtube.com/feeds/videos.xml?…"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-28T00:23:52.112Z"
+   "at": "2026-12-28T05:57:23.471Z"
   }
  },
  "nflverseTried": "2026-12-27T19:04:09.876Z"
