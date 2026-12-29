@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:15:46.873Z",
+ "updated": "2026-12-29T00:56:47.028Z",
  "season": 2026,
  "team": [
   {
@@ -609,20 +609,6 @@
    "link": "https://www.espn.com/nfl/player/_/id/4366963/dylan-laube"
   },
   {
-   "id": "4360499",
-   "name": "Tyler Linderbaum",
-   "jersey": "65",
-   "pos": "C",
-   "posName": "Center",
-   "group": "Offense",
-   "age": 26,
-   "ht": "6' 2\"",
-   "wt": "305 lbs",
-   "exp": 5,
-   "college": "Iowa",
-   "link": "https://www.espn.com/nfl/player/_/id/4360499/tyler-linderbaum"
-  },
-  {
    "id": "4429086",
    "name": "Michael Mayer",
    "jersey": "87",
@@ -861,20 +847,6 @@
    "link": "https://www.espn.com/nfl/player/_/id/4043169/jeremy-chinn"
   },
   {
-   "id": "4685305",
-   "name": "Brandon Cleveland",
-   "jersey": "90",
-   "pos": "DT",
-   "posName": "Defensive Tackle",
-   "group": "Defense",
-   "age": 22,
-   "ht": "6' 4\"",
-   "wt": "315 lbs",
-   "exp": 0,
-   "college": "NC State",
-   "link": "https://www.espn.com/nfl/player/_/id/4685305/brandon-cleveland"
-  },
-  {
    "id": "3916655",
    "name": "Maxx Crosby",
    "jersey": "98",
@@ -1083,20 +1055,6 @@
    "exp": 0,
    "college": "Tennessee",
    "link": "https://www.espn.com/nfl/player/_/id/5157289/jermod-mccoy"
-  },
-  {
-   "id": "4379409",
-   "name": "Azeez Ojulari",
-   "jersey": null,
-   "pos": "LB",
-   "posName": "Linebacker",
-   "group": "Defense",
-   "age": 26,
-   "ht": "6' 3\"",
-   "wt": "240 lbs",
-   "exp": 6,
-   "college": "Georgia",
-   "link": "https://www.espn.com/nfl/player/_/id/4379409/azeez-ojulari"
   },
   {
    "id": "4260703",
@@ -1323,6 +1281,20 @@
    "link": "https://www.espn.com/nfl/player/_/id/4431414/tim-keenan-iii"
   },
   {
+   "id": "4360499",
+   "name": "Tyler Linderbaum",
+   "jersey": "65",
+   "pos": "C",
+   "posName": "Center",
+   "group": "Injured reserve / out",
+   "age": 26,
+   "ht": "6' 2\"",
+   "wt": "305 lbs",
+   "exp": 5,
+   "college": "Iowa",
+   "link": "https://www.espn.com/nfl/player/_/id/4360499/tyler-linderbaum"
+  },
+  {
    "id": "4688538",
    "name": "Justin Pickett",
    "jersey": "77",
@@ -1363,6 +1335,20 @@
    "exp": 3,
    "college": "Southern Miss",
    "link": "https://www.espn.com/nfl/player/_/id/4689988/jason-brownlee"
+  },
+  {
+   "id": "4685305",
+   "name": "Brandon Cleveland",
+   "jersey": "90",
+   "pos": "DT",
+   "posName": "Defensive Tackle",
+   "group": "Practice squad",
+   "age": 22,
+   "ht": "6' 4\"",
+   "wt": "315 lbs",
+   "exp": 0,
+   "college": "NC State",
+   "link": "https://www.espn.com/nfl/player/_/id/4685305/brandon-cleveland"
   },
   {
    "id": "4693208",
@@ -1447,6 +1433,20 @@
    "exp": 3,
    "college": "Michigan",
    "link": "https://www.espn.com/nfl/player/_/id/4372085/cameron-mcgrone"
+  },
+  {
+   "id": "4379409",
+   "name": "Azeez Ojulari",
+   "jersey": null,
+   "pos": "LB",
+   "posName": "Linebacker",
+   "group": "Practice squad",
+   "age": 26,
+   "ht": "6' 3\"",
+   "wt": "240 lbs",
+   "exp": 6,
+   "college": "Georgia",
+   "link": "https://www.espn.com/nfl/player/_/id/4379409/azeez-ojulari"
   },
   {
    "id": "4426393",

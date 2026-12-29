@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T16:15:46.873Z",
- "checked": "2026-12-28T16:15:46.873Z",
+ "updated": "2026-12-29T00:56:47.028Z",
+ "checked": "2026-12-29T00:56:47.028Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -916,44 +916,16 @@
   "gameId": "401873168",
   "us": [
    {
-    "name": "Maxx Crosby",
-    "pos": "DE",
-    "injury": "Shoulder",
+    "name": "Tyler Linderbaum",
+    "pos": "C",
+    "injury": "Biceps",
     "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Dont'e Thornton Jr.",
-    "pos": "WR",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "JJ Pegues",
-    "pos": "DT",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Darrell Luter Jr.",
-    "pos": "CB",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2027-01-03"
+    "ret": "2027-02-15"
    },
    {
     "name": "Michael Mayer",
     "pos": "TE",
     "injury": "Knee",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Thomas Booker IV",
-    "pos": "DT",
-    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2027-01-03"
    },
@@ -965,16 +937,16 @@
     "ret": "2027-01-03"
    },
    {
-    "name": "Ian Thomas",
-    "pos": "TE",
-    "injury": "Concussion",
-    "status": "Questionable",
+    "name": "Maxx Crosby",
+    "pos": "DE",
+    "injury": "Shoulder",
+    "status": "Out",
     "ret": "2027-01-03"
    },
    {
-    "name": "Tyler Linderbaum",
-    "pos": "C",
-    "injury": "Elbow",
+    "name": "Ian Thomas",
+    "pos": "TE",
+    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
@@ -995,23 +967,16 @@
   ],
   "them": [
    {
+    "name": "Jon Gaines II",
+    "pos": "G",
+    "injury": "Ankle",
+    "status": "Out",
+    "ret": "2027-02-15"
+   },
+   {
     "name": "Wydett Williams Jr.",
     "pos": "S",
     "injury": "Knee",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Lake McRee",
-    "pos": "TE",
-    "injury": "Coach's Decision",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Evan Hull",
-    "pos": "RB",
-    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2027-01-03"
    },
@@ -1026,13 +991,6 @@
     "name": "Kedon Slovis",
     "pos": "QB",
     "injury": "Abdomen",
-    "status": "Out",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Joey Aguilar",
-    "pos": "QB",
-    "injury": "Coach's Decision",
     "status": "Out",
     "ret": "2027-01-03"
    },
@@ -1075,13 +1033,6 @@
     "name": "Jared Harrison-Hunte",
     "pos": "DE",
     "injury": "Hamstring",
-    "status": "Questionable",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Jon Gaines II",
-    "pos": "G",
-    "injury": "Ankle",
     "status": "Questionable",
     "ret": "2027-01-03"
    }
@@ -1128,104 +1079,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-28T16:15:46.873Z",
+   "at": "2026-12-29T00:56:47.028Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-28T16:15:46.873Z"
+   "at": "2026-12-29T00:56:47.028Z"
   }
  },
  "nflverseTried": "2026-12-28T16:15:46.873Z"
