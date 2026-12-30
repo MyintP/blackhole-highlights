@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29T22:39:38.635Z",
+ "fetched": "2026-12-30T11:44:27.145Z",
  "throughWeek": 16,
  "players": [
   {
@@ -4059,7 +4059,7 @@
       "label": "Solo tkl",
       "v": 9,
       "rank": 574,
-      "tied": 28
+      "tied": 29
      },
      {
       "k": "def_tackle_assists",
@@ -4203,8 +4203,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 8,
-      "rank": 602,
-      "tied": 41
+      "rank": 603,
+      "tied": 40
      },
      {
       "k": "def_tackle_assists",
@@ -5605,8 +5605,8 @@
       "k": "def_tackles_solo",
       "label": "Solo tkl",
       "v": 8,
-      "rank": 602,
-      "tied": 41
+      "rank": 603,
+      "tied": 40
      },
      {
       "k": "def_tackle_assists",
