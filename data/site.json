@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T22:39:38.635Z",
- "checked": "2026-12-29T22:39:38.635Z",
+ "updated": "2026-12-30T03:25:48.071Z",
+ "checked": "2026-12-30T03:25:48.071Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -919,15 +919,22 @@
     "name": "Tyler Linderbaum",
     "pos": "C",
     "injury": "Biceps",
-    "status": "Out",
+    "status": "Injured Reserve",
     "ret": "2027-02-15"
+   },
+   {
+    "name": "Tim Keenan III",
+    "pos": "DT",
+    "injury": "Knee",
+    "status": "Injured Reserve",
+    "ret": "2027-01-03"
    },
    {
     "name": "Michael Mayer",
     "pos": "TE",
     "injury": "Knee",
-    "status": "Questionable",
-    "ret": "2027-01-03"
+    "status": "Injured Reserve",
+    "ret": "2027-02-15"
    },
    {
     "name": "Jeremy Chinn",
@@ -983,20 +990,6 @@
    {
     "name": "Jayden Williams",
     "pos": "OT",
-    "injury": "Knee",
-    "status": "Injured Reserve",
-    "ret": "2027-02-15"
-   },
-   {
-    "name": "L.J. Collier",
-    "pos": "DE",
-    "injury": "Knee",
-    "status": "Injured Reserve",
-    "ret": "2027-02-15"
-   },
-   {
-    "name": "Hjalte Froholdt",
-    "pos": "C",
     "injury": "Knee",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
@@ -1072,104 +1065,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-29T22:39:38.635Z",
-   "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
+   "at": "2026-12-30T03:25:48.071Z",
+   "error": "503 https://www.youtube.com/feeds/videos.xml?…"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-29T22:39:38.635Z"
+   "at": "2026-12-30T03:25:48.071Z"
   }
  },
  "nflverseTried": "2026-12-29T22:39:38.635Z"
