@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-31T16:15:44.226Z",
+ "updated": "2026-12-31T22:36:03.564Z",
  "items": [
+  {
+   "id": "18ilcac",
+   "title": "Nakobe has long been the Dean of the Raiders defense at middle linebacker",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-roster/150429/raiders-2026-nakobe-dean-defensive-leader",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-31T22:34:00.000Z",
+   "kind": "Opinion",
+   "cat": "Team",
+   "desc": "Dean of Defense isn’t just some creative headline for the purposes of this piece. It’s Las Vegas Raiders middle linebacker Nakobe Dean’s trademark and official brand for his Dean of Defense apparel line emphasizing prepared leadership, mental edge, and defensi",
+   "author": "Ray Aspuria"
+  },
+  {
+   "id": "1vliarj",
+   "title": "Fernando Mendoza vs. Carson Beck reaches the NFL stage when the Raiders face the Cardinals",
+   "link": "https://www.espn.com/nfl/preview?gameId=401873168",
+   "src": "ESPN",
+   "date": "2026-12-31T21:43:34.000Z",
+   "kind": "Reporting",
+   "cat": "Games",
+   "desc": "— Thanks to his performance over the past few months, Fernando Mendoza certainly looks like he'll be the quarterback for the Las Vegas Raiders for a long time.",
+   "author": null
+  },
+  {
+   "id": "1b5963r",
+   "title": "Rob Leonard needs another strong showing vs. Arizona Cardinals in Las Vegas Raiders’ Week 17 key matchups",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/150542/raiders-cardinals-week-17-key-matchups-rob-leonard-carson-beck",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-31T20:09:00.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "With nothing but pride and the 2027 NFL Draft order on the line for the Las Vegas Raiders and Arizona Cardinals in Week 17, the game is primarily about individuals proving themselves for next season and beyond. So the focus for this week’s key matchups is on a",
+   "author": "Matt Holder"
+  },
+  {
+   "id": "sjktyp",
+   "title": "Maxx Crosby returns to practice ahead of Las Vegas Raiders Week 17 matchup vs. Arizona Cardinals",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-injuries/150671/raiders-cardinals-week-17-injury-report-maxx-crosby",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-31T19:54:42.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "Maxx Crosby — who was named to his sixth consecutive Pro Bowl earlier in the week — returned to practice on Thursday ahead of the Las Vegas Raiders’ Week 17 matchup against the Arizona Cardinals, according to ESPN’s Ryan McFadden, and The Athletic’s Sam Warren",
+   "author": "Matt Holder"
+  },
+  {
+   "id": "idejro",
+   "title": "Gutierrez: Dalton Johnson joins Raiders ballhawking rookie secondary",
+   "link": "https://www.raiders.com/news/gutierrez-dalton-johnson-joins-raiders-ballhawking-rookie-secondary",
+   "src": "Raiders.com",
+   "date": "2026-12-31T18:30:11.000Z",
+   "kind": "Official",
+   "cat": "Team",
+   "desc": "Johnson's interception against the Titans was the ninth among the Raiders' rookie class.",
+   "author": null
+  },
+  {
+   "id": "1dn0y9c",
+   "title": "Raiders roster 2026: Get to know Will Putnam",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-roster/150519/raiders-roster-wil-putnam-center",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-31T18:09:00.000Z",
+   "kind": "Opinion",
+   "cat": "Roster",
+   "desc": "The Las Vegas Raiders promoted center Will Putnam from the practice squad this week: Let’s take a closer look at Putnam: Size: 6-4, 301 pounds. NFL experience: The Raiders started Putnam in two games in 2025 and he was on the roster for 15 games that season. H",
+   "author": "Bill Williamson",
+   "also": [
+    {
+     "id": "72dvlb",
+     "title": "Raiders roster 2026: Get to know Brandon Cleveland",
+     "link": "https://www.silverandblackpride.com/las-vegas-raiders-roster/150517/raiders-roster-2026-brandon-cleveland-defensive-tackle",
+     "src": "Silver & Black Pride",
+     "date": "2026-12-30T18:08:00.000Z",
+     "kind": "Opinion"
+    }
+   ]
+  },
+  {
+   "id": "wbl8a5",
+   "title": "Game Preview: Raiders seek continued growth against struggling Cardinals",
+   "link": "https://www.raiders.com/news/game-preview-raiders-seek-continued-growth-against-struggling-cardinals",
+   "src": "Raiders.com",
+   "date": "2026-12-31T17:30:10.000Z",
+   "kind": "Official",
+   "cat": "Games",
+   "desc": "A tale of the tape between the Raiders and the Cardinals in Week 17.",
+   "author": null
+  },
+  {
+   "id": "7q3m7i",
+   "title": "Submit your Week 17 Las Vegas Raiders mailbag questions!",
+   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/150600/las-vegas-raiders-arizona-cardinals-week-17-mailbag",
+   "src": "Silver & Black Pride",
+   "date": "2026-12-31T17:03:00.000Z",
+   "kind": "Opinion",
+   "cat": "Games",
+   "desc": "It’s hard to believe that we only have two Las Vegas Raiders games left, including this Sunday’s Week 17 matchup against the Arizona Cardinals. This season has flown by for me, especially since last year was such a drag. That’s what more competent football can",
+   "author": "Matt Holder"
+  },
+  {
+   "id": "nhk7xz",
+   "title": "How to watch, listen to and livestream Raiders vs. Cardinals",
+   "link": "https://www.raiders.com/news/how-to-watch-listen-to-and-livestream-raiders-vs-cardinals",
+   "src": "Raiders.com",
+   "date": "2026-12-31T16:59:10.000Z",
+   "kind": "Official",
+   "cat": "Games",
+   "desc": "The Raiders host the Tennessee Titans in their Week 17 matchup.",
+   "author": null
+  },
   {
    "id": "96zwn0",
    "title": "Brock Bowers is playing at high level",
@@ -187,17 +296,6 @@
    "cat": "Games",
    "desc": "Raiders vs Cardinals TV coverage is limited to 5 markets. See the kickoff time, CBS broadcast team, coverage map and how to stream Sunday's game. The post Raiders vs Cardinals TV Coverage: Only 5 Markets Get Sunday’s Game on CBS appeared first on Raiders Beat ",
    "author": "Warren Mitchell"
-  },
-  {
-   "id": "72dvlb",
-   "title": "Raiders roster 2026: Get to know Brandon Cleveland",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-roster/150517/raiders-roster-2026-brandon-cleveland-defensive-tackle",
-   "src": "Silver & Black Pride",
-   "date": "2026-12-30T18:08:00.000Z",
-   "kind": "Opinion",
-   "cat": "Roster",
-   "desc": "The Las Vegas Raiders promoted defensive tackle Brandon Cleveland from the practice squad this week: Let’s take a closer look at Cleveland: Size: 6-4, 315 pounds. NFL experience: Cleveland has played in three games when he was elevated from the practice squad ",
-   "author": "Bill Williamson"
   },
   {
    "id": "k340sk",
@@ -6627,104 +6725,6 @@
    "kind": "Official",
    "cat": "Team",
    "desc": "For the 11th straight year, the Raiders are joining players around the league in donning customized cleats to showcase organizations and nonprofits of their choosing.",
-   "author": null
-  },
-  {
-   "id": "1t9p5in",
-   "title": "Raiders Week 12: Schwesinger, Browns defense an active and aggressive group",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/147320/raiders-2026-week-12-browns-preview-klint-kubiak",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-27T22:45:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "What’s the next step for Las Vegas Raiders rookie quarterback Fernando Mendoza? “Winning,” head coach Klint Kubiak was quick to say when asked that very question during his media availability earlier this week. A question later, however, the rookie head coach ",
-   "author": "Ray Aspuria"
-  },
-  {
-   "id": "q3d2k7",
-   "title": "Brock Bowers questionable to play Sunday for Raiders versus Browns",
-   "link": "https://www.reviewjournal.com/sports/raiders/brock-bowers-questionable-to-play-sunday-for-raiders-versus-browns-3919962/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-27T21:50:25.000Z",
-   "kind": "Reporting",
-   "cat": "Injuries",
-   "desc": "The tight end is the team’s leader in receiving yards and touchdowns despite missing three games this season with knee and ankle injuries.",
-   "author": "Adam Hill"
-  },
-  {
-   "id": "187iwco",
-   "title": "Expert Game Picks: Raiders or Browns?",
-   "link": "https://www.raiders.com/news/expert-game-picks-raiders-or-browns",
-   "src": "Raiders.com",
-   "date": "2026-11-27T21:45:00.000Z",
-   "kind": "Official",
-   "cat": "Team",
-   "desc": "Take a look at who the experts are picking to win Sunday's game.",
-   "author": null
-  },
-  {
-   "id": "1xwitkb",
-   "title": "Klint Kubiak gives Brock Bowers, defensive tackle injury updates ahead of Las Vegas Raiders-Cleveland Browns Week 12 Sunday Night Football matchup",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-injuries/147529/raiders-browns-sunday-night-football-injury-report-brock-bowers-tonka-hemingway-adam-butler",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-27T21:26:53.000Z",
-   "kind": "Opinion",
-   "cat": "Injuries",
-   "desc": "Las Vegas Raiders head coach Klint Kubiak spoke to the media ahead of the Week 12 matchup against the Cleveland Browns on Sunday Night Football, informing local reporters that tight end Brock Bowers (ankle) will be questionable for the game. Kubiak also ruled ",
-   "author": "Matt Holder"
-  },
-  {
-   "id": "1erhqo1",
-   "title": "Raiders head coach to discuss Sunday night matchup vs. Cleveland Browns",
-   "link": "https://www.reviewjournal.com/sports/raiders/raiders-head-coach-to-discuss-sunday-night-matchup-vs-cleveland-browns-3919944/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-27T20:36:12.000Z",
-   "kind": "Reporting",
-   "cat": "Coaching",
-   "desc": "Head coach Klint Kubiak talks to reporters ahead of the Las Vegas Raiders’ primetime matchup with the Cleveland Browns on Sunday night.",
-   "author": "Amanda Meagher",
-   "also": [
-    {
-     "id": "4taj5e",
-     "title": "Raiders QB, coach discuss Sunday night matchup vs. Cleveland Browns",
-     "link": "https://www.reviewjournal.com/sports/raiders/raiders-qb-coach-discuss-sunday-night-matchup-vs-cleveland-browns-3919359/",
-     "src": "Las Vegas Review-Journal",
-     "date": "2026-11-25T20:38:28.000Z",
-     "kind": "Reporting"
-    }
-   ]
-  },
-  {
-   "id": "24mu2s",
-   "title": "Treydan Stukes, Jermod McCoy, Las Vegas Raiders’ young defensive backs face Cleveland Browns’ young receiving corps in Week 12 key matchups",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147419/raiders-browns-week-12-key-matchups-treydan-stukes-jermod-mccoy",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-27T20:06:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "The Las Vegas Raiders’ playoff chances have been freefalling recently, to the point where the Week 12 Sunday Night Football contest against the Cleveland Browns is a “must-win” to keep the Raiders’ slim postseason hopes alive. That adds some extra importance t",
-   "author": "Matt Holder"
-  },
-  {
-   "id": "1yp3kkq",
-   "title": "NFL predictions: Fernando Mendoza searching for 1st win in Las Vegas Raiders-Cleveland Browns Week 12 Sunday Night Football",
-   "link": "https://www.silverandblackpride.com/las-vegas-raiders-odds/147356/raiders-vs-browns-predictions-week-12-picks",
-   "src": "Silver & Black Pride",
-   "date": "2026-11-27T19:07:00.000Z",
-   "kind": "Opinion",
-   "cat": "Games",
-   "desc": "Fernando Mendoza is searching for his first win as the Las Vegas Raiders’ starting quarterback and has a chance to pull off an upset in front of a national stage, as the Raiders take on the Cleveland Browns for the Week 12 Sunday Night Football matchup. Also, ",
-   "author": "Matt Holder"
-  },
-  {
-   "id": "5t5aok",
-   "title": "What the Cleveland Browns are saying about the Raiders leading into Sunday Night Football",
-   "link": "https://www.raiders.com/news/what-the-cleveland-browns-are-saying-about-the-raiders-leading-into-sunday-night-football",
-   "src": "Raiders.com",
-   "date": "2026-11-27T18:10:00.000Z",
-   "kind": "Official",
-   "cat": "Team",
-   "desc": "Browns praise Raiders offensive playmakers heading into the Week 12 showdown.",
    "author": null
   }
  ]
