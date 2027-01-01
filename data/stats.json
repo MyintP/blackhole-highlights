@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:15:44.226Z",
+ "updated": "2027-01-01T12:32:11.132Z",
  "season": 2026,
  "team": [
   {
@@ -28,7 +28,7 @@
    "label": "Rushing yards per game",
    "value": "92.0",
    "v": 92,
-   "rank": "29th"
+   "rank": "28th"
   },
   {
    "key": "yardsPerRushAttempt",
@@ -1534,7 +1534,7 @@
   }
  ],
  "advanced": {
-  "throughWeek": 16,
+  "throughWeek": 17,
   "teams": 32,
   "qualifiedQbs": 45,
   "minDropbacks": 100,
@@ -1546,7 +1546,7 @@
     "higher": true,
     "v": 0.001,
     "rank": 19,
-    "nfl": 0.016
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1564,7 +1564,7 @@
     "higher": true,
     "v": 0.075,
     "rank": 16,
-    "nfl": 0.056
+    "nfl": 0.057
    },
    {
     "key": "rush",
@@ -1582,7 +1582,7 @@
     "higher": false,
     "v": 0.082,
     "rank": 29,
-    "nfl": 0.016
+    "nfl": 0.017
    },
    {
     "key": "sr",
@@ -1600,7 +1600,7 @@
     "higher": false,
     "v": 0.158,
     "rank": 28,
-    "nfl": 0.056
+    "nfl": 0.057
    },
    {
     "key": "rush",
@@ -1622,10 +1622,10 @@
     "cpoeRank": 36
    }
   ],
-  "fetched": "2026-12-31T16:15:44.226Z"
+  "fetched": "2027-01-01T12:32:11.132Z"
  },
  "tendencies": {
-  "charted": 1,
+  "charted": 0.995,
   "rows": [
    {
     "key": "passRate",
@@ -1634,7 +1634,7 @@
     "fmt": "pct",
     "v": 0.63,
     "rank": 8,
-    "nfl": 0.606
+    "nfl": 0.607
    },
    {
     "key": "earlyPass",
@@ -1706,7 +1706,7 @@
     "fmt": "num",
     "v": 7.556,
     "rank": 19,
-    "nfl": 7.881
+    "nfl": 7.889
    },
    {
     "key": "blitz",

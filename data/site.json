@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T03:42:27.828Z",
- "checked": "2027-01-01T03:42:27.828Z",
+ "updated": "2027-01-01T12:32:11.132Z",
+ "checked": "2027-01-01T12:32:11.132Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -671,12 +671,12 @@
    {
     "id": "4",
     "name": "Cincinnati",
-    "w": 10,
+    "w": 11,
     "l": 5,
     "t": 0,
-    "pct": ".667",
+    "pct": ".688",
     "seed": 4,
-    "diff": "+79",
+    "diff": "+86",
     "us": false
    },
    {
@@ -760,11 +760,11 @@
     "id": "33",
     "name": "Baltimore",
     "w": 5,
-    "l": 9,
+    "l": 10,
     "t": 1,
-    "pct": ".367",
+    "pct": ".344",
     "seed": 12,
-    "diff": "-53",
+    "diff": "-60",
     "us": false
    },
    {
@@ -857,7 +857,7 @@
     "label": "Rushing offense",
     "us": {
      "v": 92,
-     "rank": "29th"
+     "rank": "28th"
     },
     "them": {
      "v": 106.7,
@@ -914,6 +914,13 @@
     "injury": "Knee",
     "status": "Injured Reserve",
     "ret": "2027-02-15"
+   },
+   {
+    "name": "Adam Butler",
+    "pos": "DT",
+    "injury": "Back",
+    "status": "Questionable",
+    "ret": "2027-01-03"
    },
    {
     "name": "Ian Thomas",
@@ -1079,69 +1086,105 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "standings": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "roster": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse play-by-play": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse charting": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse player stats": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse PFR def": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse PFR rec": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse PFR rush": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse PFR pass": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse snap counts": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
+  },
+  "nflverse player profiles": {
+   "ok": true,
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   },
   "videos": {
    "ok": false,
-   "at": "2027-01-01T03:42:27.828Z",
+   "at": "2027-01-01T12:32:11.132Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2027-01-01T03:42:27.828Z"
+   "at": "2027-01-01T12:32:11.132Z"
   }
  },
- "nflverseTried": "2026-12-31T16:15:44.226Z"
+ "nflverseTried": "2027-01-01T12:32:11.132Z"
 }
