@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T22:36:03.564Z",
- "checked": "2026-12-31T22:36:03.564Z",
+ "updated": "2027-01-01T03:42:27.828Z",
+ "checked": "2027-01-01T03:42:27.828Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -916,13 +916,6 @@
     "ret": "2027-02-15"
    },
    {
-    "name": "Folorunso Fatukasi",
-    "pos": "DT",
-    "injury": "Toe",
-    "status": "Questionable",
-    "ret": "2027-01-03"
-   },
-   {
     "name": "Ian Thomas",
     "pos": "TE",
     "injury": "Concussion",
@@ -933,6 +926,13 @@
     "name": "Mike Washington Jr.",
     "pos": "RB",
     "injury": "Concussion",
+    "status": "Questionable",
+    "ret": "2027-01-03"
+   },
+   {
+    "name": "Folorunso Fatukasi",
+    "pos": "DT",
+    "injury": "Toe",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
@@ -974,6 +974,13 @@
     "ret": "2027-02-15"
    },
    {
+    "name": "Kedon Slovis",
+    "pos": "QB",
+    "injury": "Chest",
+    "status": "Questionable",
+    "ret": "2027-01-03"
+   },
+   {
     "name": "Trey McBride",
     "pos": "TE",
     "injury": "Knee",
@@ -984,13 +991,6 @@
     "name": "Andrew Wingard",
     "pos": "S",
     "injury": "Back",
-    "status": "Questionable",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Kedon Slovis",
-    "pos": "QB",
-    "injury": "Chest",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
@@ -1079,68 +1079,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "standings": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "roster": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   },
   "videos": {
    "ok": false,
-   "at": "2026-12-31T22:36:03.564Z",
+   "at": "2027-01-01T03:42:27.828Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2026-12-31T22:36:03.564Z"
+   "at": "2027-01-01T03:42:27.828Z"
   }
  },
  "nflverseTried": "2026-12-31T16:15:44.226Z"

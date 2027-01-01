@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-31T22:36:03.564Z",
+ "updated": "2027-01-01T03:42:27.828Z",
  "items": [
+  {
+   "id": "1g8mjr6",
+   "title": "‘Everyone is shocked’: Raiders react to stunning Pro Bowl announcements",
+   "link": "https://www.reviewjournal.com/sports/raiders/everyone-is-shocked-raiders-react-to-stunning-pro-bowl-announcements-3933782/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2027-01-01T03:15:57.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "The Las Vegas Raiders celebrated the five players named to the Pro Bowl roster, but much of the focus was on a deserving defender who was left off the team.",
+   "author": "Adam Hill"
+  },
+  {
+   "id": "nuhc1w",
+   "title": "Rob Leonard, Raiders defense find validation they weren’t even seeking",
+   "link": "https://www.reviewjournal.com/sports/raiders/rob-leonard-raiders-defense-find-validation-they-werent-even-seeking-3933689/",
+   "src": "Las Vegas Review-Journal",
+   "date": "2027-01-01T01:10:07.000Z",
+   "kind": "Reporting",
+   "cat": "Team",
+   "desc": "Nobody with the Raiders has expressed doubts about the progress Rob Leonard is making with his young defense, but they got proof of concept in a win over Tennessee.",
+   "author": "Adam Hill"
+  },
   {
    "id": "18ilcac",
    "title": "Nakobe has long been the Dean of the Raiders defense at middle linebacker",
@@ -6703,28 +6725,6 @@
    "kind": "Official",
    "cat": "Team",
    "desc": "Los Malosos enfrentarán a los Cafés en domingo por la noche con la intención de aprovechar el escenario nacional y conseguir una victoria que cambie su rumbo.",
-   "author": null
-  },
-  {
-   "id": "z68cbx",
-   "title": "Brock Bowers’ availability looms large as Raiders prepare for Browns",
-   "link": "https://www.reviewjournal.com/sports/raiders/brock-bowers-availability-looms-large-as-raiders-prepare-for-browns-3919993/",
-   "src": "Las Vegas Review-Journal",
-   "date": "2026-11-27T23:11:14.000Z",
-   "kind": "Reporting",
-   "cat": "Team",
-   "desc": "As the Las Vegas Raiders prepare for their Week 12 matchup against the Cleveland Browns, they are hopeful tight end Brock Bowers will be healthy and ready to go Sunday.",
-   "author": "Donovan Hicks"
-  },
-  {
-   "id": "blmvpd",
-   "title": "Playing with Passion: Over 30 Raiders participating in 2026 My Cause My Cleats campaign",
-   "link": "https://www.raiders.com/news/playing-with-passion-30-raiders-participating-in-nfl-2026-my-cause-my-cleats-campaign",
-   "src": "Raiders.com",
-   "date": "2026-11-27T23:00:00.000Z",
-   "kind": "Official",
-   "cat": "Team",
-   "desc": "For the 11th straight year, the Raiders are joining players around the league in donning customized cleats to showcase organizations and nonprofits of their choosing.",
    "author": null
   }
  ]
