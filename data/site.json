@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T12:32:11.132Z",
- "checked": "2027-01-01T12:32:11.132Z",
+ "updated": "2027-01-01T20:46:43.243Z",
+ "checked": "2027-01-01T20:46:43.243Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -895,6 +895,34 @@
   "gameId": "401873168",
   "us": [
    {
+    "name": "Dont'e Thornton Jr.",
+    "pos": "WR",
+    "injury": "Concussion",
+    "status": "Out",
+    "ret": "2027-01-10"
+   },
+   {
+    "name": "Taron Johnson",
+    "pos": "CB",
+    "injury": "Concussion",
+    "status": "Out",
+    "ret": "2027-01-10"
+   },
+   {
+    "name": "Ian Thomas",
+    "pos": "TE",
+    "injury": "Concussion",
+    "status": "Out",
+    "ret": "2027-01-10"
+   },
+   {
+    "name": "Mike Washington Jr.",
+    "pos": "RB",
+    "injury": "Concussion",
+    "status": "Out",
+    "ret": "2027-01-10"
+   },
+   {
     "name": "Tyler Linderbaum",
     "pos": "C",
     "injury": "Biceps",
@@ -916,23 +944,16 @@
     "ret": "2027-02-15"
    },
    {
+    "name": "Jalen Nailor",
+    "pos": "WR",
+    "injury": "Undisclosed",
+    "status": "Questionable",
+    "ret": "2027-01-03"
+   },
+   {
     "name": "Adam Butler",
     "pos": "DT",
     "injury": "Back",
-    "status": "Questionable",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Ian Thomas",
-    "pos": "TE",
-    "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2027-01-03"
-   },
-   {
-    "name": "Mike Washington Jr.",
-    "pos": "RB",
-    "injury": "Concussion",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
@@ -956,13 +977,6 @@
     "injury": "Back",
     "status": "Questionable",
     "ret": "2027-01-03"
-   },
-   {
-    "name": "Taron Johnson",
-    "pos": "CB",
-    "injury": "Concussion",
-    "status": "Questionable",
-    "ret": "2027-01-03"
    }
   ],
   "them": [
@@ -981,16 +995,16 @@
     "ret": "2027-02-15"
    },
    {
-    "name": "Kedon Slovis",
-    "pos": "QB",
-    "injury": "Chest",
+    "name": "Trey McBride",
+    "pos": "TE",
+    "injury": "Knee",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
    {
-    "name": "Trey McBride",
-    "pos": "TE",
-    "injury": "Knee",
+    "name": "Kedon Slovis",
+    "pos": "QB",
+    "injury": "Chest",
     "status": "Questionable",
     "ret": "2027-01-03"
    },
@@ -1086,104 +1100,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "standings": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "roster": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   },
   "videos": {
    "ok": false,
-   "at": "2027-01-01T12:32:11.132Z",
+   "at": "2027-01-01T20:46:43.243Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2027-01-01T12:32:11.132Z"
+   "at": "2027-01-01T20:46:43.243Z"
   }
  },
  "nflverseTried": "2027-01-01T12:32:11.132Z"
