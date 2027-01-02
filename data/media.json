@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-31T22:36:03.564Z",
+ "updated": "2027-01-02T01:54:37.611Z",
  "youtube": [],
  "podcasts": [
+  {
+   "title": "Klint Kubiak and Joe DeCamillis Presser - 1.1.27",
+   "link": "https://www.raiders.com/audio/klint-kubiak-joe-decamillis-presser-nfl-week-17-2026-season",
+   "date": "2027-01-01T20:00:00.000Z",
+   "desc": "Head Coach Klint Kubiak and special teams coordinator Joe DeCamillis address the media.",
+   "src": "Raiders.com"
+  },
   {
    "title": "Rob Leonard and Andrew Janocko Presser - 12.31.26",
    "link": "https://www.raiders.com/audio/rob-leonard-andrew-janocko-presser-nfl-week-17-2026-season",
@@ -77,13 +84,6 @@
    "link": "https://www.raiders.com/audio/klint-kubiak-presser-nfl-titans-week-16-2026-season",
    "date": "2026-12-25T23:00:00.000Z",
    "desc": "Head Coach Klint Kubiak and addresses the media.",
-   "src": "Raiders.com"
-  },
-  {
-   "title": "Rob Leonard and Andrew Janocko Presser - 12.24.26",
-   "link": "https://www.raiders.com/audio/rob-leonard-andrew-janocko-presser-nfl-week-16-2026-season",
-   "date": "2026-12-24T22:00:00.000Z",
-   "desc": "Offensive coordinator Andrew Janocko and defensive coordinator Rob Leonard address the media.",
    "src": "Raiders.com"
   }
  ],
