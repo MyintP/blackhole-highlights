@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T01:54:37.611Z",
- "checked": "2027-01-02T01:54:37.611Z",
+ "updated": "2027-01-02T08:59:00.923Z",
+ "checked": "2027-01-02T08:59:00.923Z",
  "season": 2026,
  "record": "6-9",
  "divisionPlace": "3rd in AFC West",
@@ -974,13 +974,6 @@
   ],
   "them": [
    {
-    "name": "Kedon Slovis",
-    "pos": "QB",
-    "injury": "Chest",
-    "status": "Out",
-    "ret": "2027-01-10"
-   },
-   {
     "name": "Jedrick Wills Jr.",
     "pos": "OT",
     "injury": "Foot",
@@ -991,6 +984,13 @@
     "name": "Denzel Burke",
     "pos": "CB",
     "injury": "Concussion",
+    "status": "Out",
+    "ret": "2027-01-10"
+   },
+   {
+    "name": "Kedon Slovis",
+    "pos": "QB",
+    "injury": "Chest",
     "status": "Out",
     "ret": "2027-01-10"
    },
@@ -1065,104 +1065,68 @@
  "sources": {
   "schedule": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "standings": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "game preview": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "roster": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "team stats": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "player stats": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "scoreboard": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse play-by-play": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse charting": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse player stats": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse PFR def": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse PFR rec": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse PFR rush": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse PFR pass": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse snap counts": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
-  },
-  "nflverse player profiles": {
-   "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "matchup": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "injuries": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "news: Raiders.com": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "news: Las Vegas Review-Journal": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "news: Silver & Black Pride": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "news: RaidersBeat": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "news: ESPN": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   },
   "videos": {
    "ok": false,
-   "at": "2027-01-02T01:54:37.611Z",
+   "at": "2027-01-02T08:59:00.923Z",
    "error": "YouTube uploads: 0 records (last good run had 0); keeping the last good data"
   },
   "podcasts": {
    "ok": true,
-   "at": "2027-01-02T01:54:37.611Z"
+   "at": "2027-01-02T08:59:00.923Z"
   }
  },
  "nflverseTried": "2027-01-02T01:54:37.611Z"
